@@ -1,7 +1,15 @@
 # Variables available
-We are using variables derived from ground measurements (INFyS) and from remote sensors (MODIS). We did post processing of INFyS data to produce wall to wall coverage of continental Mexico at a resolution of 1 square km.  MODIS products were processed to match this resolution and the extent and projection required to produce a congruent dataset of homogeneous geographical coverage which we are sharing in dropbox. 
+We are using variables derived from ground measurements (INFyS) and from remote sensors (MODIS). We did post processing of INFyS data to produce wall to wall coverage of continental Mexico at a resolution of 1 square km.  MODIS products were processed to match this resolution and the extent and projection required to produce a congruent dataset of homogeneous geographical coverage which we are sharing in dropbox.
 
-In the following sections we detail the specifics of each INFyS variable and then we present a summary of the general quality of the wall to wall products.
+**Projections data are**:
+Geoid: "WGS 84"
+Datum: "WGS_1984"
+Spheroid: "WGS84", 6378137, 298.257223563,
+Projection: "Lambert_Conformal_Conic_2SP"
+
+**Extent????**
+
+In the following sections we detail the specifics of each INFyS variable and then we present a summary of the general quality of our wall to wall products.
 
 ## AlturaTotal_media
 ## AlturaTotal_mediana
