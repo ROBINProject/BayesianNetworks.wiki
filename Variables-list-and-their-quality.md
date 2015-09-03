@@ -34,22 +34,22 @@ In the following sections we detail the specifics of each INFyS variable and the
 
 # Quality
 
-|Variable|correlation (o-e)|rootMSE (o-e)|averageAbsError (o-e)|mean_of_variable|
-|-------|-----------------:|----------------:|------------------------:|----------------:|
-|AlturaTotal_media|**0.835**|2.079|1.401|6.958|
-|AlturaTotal_mediana|**0.811**|2.186|1.421|6.699|
-|AlturaFusteLimpio_media|**0.788**|1.306|0.820|2.957|
-|AlturaFusteLimpio_mediana|**0.757**|1.362|0.811|2.712|
-|DiametroCopa_media|**0.743**|1.133|0.805|3.231|
-|AlturaTotal_desvest|**0.737**|1.259|0.841|2.435|
-|DiametroNormal_media|**0.734**|5.361|3.397|15.049|
-|AlturaFusteLimpio_desvest|**0.729**|0.881|0.569|1.605|
-|AlturaTotal_desvabs|**0.727**|1.033|0.682|1.871|
-|ntree_fixed|**0.725**|273.335|198.676|444.336|
-|AlturaFusteLimpio_desvabs|**0.717**|0.722|0.457|1.238|
-|DiametroCopa_mediana|**0.709**|1.166|0.813|3.007|
-|DiametroNormal_desvest|**0.689**|3.444|2.384|7.103|
-|DiametroNormal_desvabs|**0.681**|2.731|1.873|5.295|
-|DiametroNormal_mediana|**0.666**|5.606|3.437|13.207|
-|DiametroCopa_desvabs|**0.657**|0.488|0.347|1.017|
-|DiametroCopa_desvest|**0.656**|0.625|0.443|1.344|
+|<sub>Variable|<sub>correlation (o-e)|<sub>rootMSE (o-e)|<sub>averageAbsError (o-e)|<sub>mean_of_variable|
+|------|---------:|------:|-------:|----:|
+|<sub>AlturaTotal_media|<sub>**0.835**|<sub>2.079|<sub>1.401|<sub>6.958|
+|<sub>AlturaTotal_mediana|<sub>**0.811**|<sub>2.186|<sub>1.421|<sub>6.699|
+|<sub>AlturaFusteLimpio_media|<sub>**0.788**|<sub>1.306|<sub>0.820|<sub>2.957|
+|<sub>AlturaFusteLimpio_mediana|<sub>**0.757**|<sub>1.362|<sub>0.811|<sub>2.712|
+|<sub>DiametroCopa_media|<sub>**0.743**|<sub>1.133|<sub>0.805|<sub>3.231|
+|<sub>AlturaTotal_desvest|<sub>**0.737**|<sub>1.259|<sub>0.841|<sub>2.435|
+|<sub>DiametroNormal_media|<sub>**0.734**|<sub>5.361|<sub>3.397|<sub>15.049|
+|<sub>AlturaFusteLimpio_desvest|<sub>**0.729**|<sub>0.881|<sub>0.569|<sub>1.605|
+|<sub>AlturaTotal_desvabs|<sub>**0.727**|<sub>1.033|<sub>0.682|<sub>1.871|
+|<sub>ntree_fixed|<sub>**0.725**|<sub>273.335|<sub>198.676|<sub>444.336|
+|<sub>AlturaFusteLimpio_desvabs|<sub>**0.717**|<sub>0.722|<sub>0.457|<sub>1.238|
+|<sub>DiametroCopa_mediana|<sub>**0.709**|<sub>1.166|<sub>0.813|<sub>3.007|
+|<sub>DiametroNormal_desvest|<sub>**0.689**|<sub>3.444|<sub>2.384|<sub>7.103|
+|<sub>DiametroNormal_desvabs|<sub>**0.681**|<sub>2.731|<sub>1.873|<sub>5.295|
+|<sub>DiametroNormal_mediana|<sub>**0.666**|<sub>5.606|<sub>3.437|<sub>13.207|
+|<sub>DiametroCopa_desvabs|<sub>**0.657**|<sub>0.488|<sub>0.347|<sub>1.017|
+|<sub>DiametroCopa_desvest|<sub>**0.656**|<sub>0.625|<sub>0.443|<sub>1.344|
