@@ -36,7 +36,7 @@ In the following sections we detail the specifics of each INFyS variable and the
 
 |<sub>Variable|<sub>correlation (o-e)|<sub>rootMSE (o-e)|<sub>averageAbsError (o-e)|<sub>mean_of_variable|
 |------|---------:|------:|-------:|----:|
-|<sub>AlturaTotal_media|<sub>**0.835**|<sub>2.079|<sub>1.401|<sub>6.958|
+|<sub>[AlturaTotal_media](prueba)|<sub>**0.835**|<sub>2.079|<sub>1.401|<sub>6.958|
 |<sub>AlturaTotal_mediana|<sub>**0.811**|<sub>2.186|<sub>1.421|<sub>6.699|
 |<sub>AlturaFusteLimpio_media|<sub>**0.788**|<sub>1.306|<sub>0.820|<sub>2.957|
 |<sub>AlturaFusteLimpio_mediana|<sub>**0.757**|<sub>1.362|<sub>0.811|<sub>2.712|
