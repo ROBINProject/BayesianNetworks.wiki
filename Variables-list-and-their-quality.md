@@ -14,24 +14,6 @@ We are using variables derived from ground measurements (INFyS) and from remote 
 
 In the following sections we detail the specifics of each INFyS variable and then we present a summary of the general quality of our wall to wall products.
 
-## AlturaTotal_media
-## AlturaTotal_mediana
-## AlturaFusteLimpio_media
-## AlturaFusteLimpio_mediana
-## DiametroCopa_media
-## AlturaTotal_desvest
-## DiametroNormal_media
-## AlturaFusteLimpio_desvest
-## AlturaTotal_desvabs
-## ntree_fixed
-## AlturaFusteLimpio_desvabs
-## DiametroCopa_mediana
-## DiametroNormal_desvest
-## DiametroNormal_desvabs
-## DiametroNormal_mediana
-## DiametroCopa_desvabs
-## DiametroCopa_desvest
-
 # Quality
 
 |<sub>Variable|<sub>correlation (o-e)|<sub>rootMSE (o-e)|<sub>averageAbsError (o-e)|<sub>mean_of_variable|
@@ -53,3 +35,23 @@ In the following sections we detail the specifics of each INFyS variable and the
 |<sub>DiametroNormal_mediana|<sub>**0.666**|<sub>5.606|<sub>3.437|<sub>13.207|
 |<sub>DiametroCopa_desvabs|<sub>**0.657**|<sub>0.488|<sub>0.347|<sub>1.017|
 |<sub>DiametroCopa_desvest|<sub>**0.656**|<sub>0.625|<sub>0.443|<sub>1.344|
+
+
+# Variables
+## AlturaTotal_media
+## AlturaTotal_mediana
+## AlturaFusteLimpio_media
+## AlturaFusteLimpio_mediana
+## DiametroCopa_media
+## AlturaTotal_desvest
+## DiametroNormal_media
+## AlturaFusteLimpio_desvest
+## AlturaTotal_desvabs
+## ntree_fixed
+## AlturaFusteLimpio_desvabs
+## DiametroCopa_mediana
+## DiametroNormal_desvest
+## DiametroNormal_desvabs
+## DiametroNormal_mediana
+## DiametroCopa_desvabs
+## DiametroCopa_desvest
