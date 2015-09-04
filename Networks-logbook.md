@@ -7,6 +7,27 @@ We did an initial exploration setting-up networks with a naive arrangement under
 |<sub>zvh|<sub> 0.575|<sub> 0.526|<sub> 0.481|<sub> 0.445|<sub> 0.329|
 |<sub>zvh_31|<sub> 0.549|<sub> 0.489|<sub> 0.442|<sub> 0.403|<sub> 0.286|
 
+**EI_TAN_zvh31_con_medias_EM - boosted_2**
+
+```javascript
+{"EI_TAN_zvh31_con_medias_EM - boosted_2":{  
+"Description":"Poner aquí la descripción del modelo en cuestión",
+"training_data_set":"data",
+"results":[
+    {"Absolute error (rms)": "1.315"},
+    {"Error rate": "6.675%"},
+    {"Logarithmic loss": "0.1698"},
+    {"Quadratic loss": "0.09447"},
+    {"Spherical payoff": "0.9454"}
+          ],
+"Variables":[  
+    "var1",
+    "var2",
+    "var3"
+        ]
+ }
+}
+```
 
 **EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4**
 
