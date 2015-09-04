@@ -1,14 +1,11 @@
 # Semi-naive exploratory arrangement
-We did an initial exploration setting-up networks with a naive arrangement under [zz_delta_vp](#zz_delta_vp). It was further conditioned by a variation of holdridge life zones as well as data of the digital elevation model ([dem30_mean1000](dem30_mean1000) & [dem30_sd1000](#dem30_sd1000)).  We did these training with the Python module called [_IE_trainer_Interface_win_](https://github.com/ROBINProject/BayesianNetworks/blob/master/Scripts/Netica_API/Python/Automation_COM/IE_trainer_Interface_win.pyw). A summary of this preliminary analysis follows.
+We did an initial exploration setting-up networks with a naive arrangement under [zz_delta_vp](#zz_delta_vp). It was further conditioned by a variation of holdridge life zones as well as data of the digital elevation model ([dem30_mean1000](dem30_mean1000) & [dem30_sd1000](#dem30_sd1000)).  We did this training with the Python module called [_IE_trainer_Interface_win_](https://github.com/ROBINProject/BayesianNetworks/blob/master/Scripts/Netica_API/Python/Automation_COM/IE_trainer_Interface_win.pyw). A summary of error rates of these preliminary analyses follows.
 
-|__________________|Number of stages in instrumental node discretization|
-|-----------------------|---|
-
-|Context conditioner of Naive BN| 2| 3| 4| 5| 10|
+|<sub>Context conditioner of Naive BN|<sub> 2 stages|<sub> 3 stages|<sub> 4 stages|<sub> 5 stages|<sub> 10 stages|
 |---|---|---|---|---|---|
-|Zvh_8ph| 0.602| 0.558| 0.520| 0.489| 0.383|
-|zvh| 0.575| 0.526| 0.481| 0.445| 0.329|
-|zvh_31| 0.549| 0.489| 0.442| 0.403| 0.286|
+|<sub>Zvh_8ph|<sub> 0.602|<sub> 0.558|<sub> 0.520|<sub> 0.489|<sub> 0.383|
+|<sub>zvh|<sub> 0.575|<sub> 0.526|<sub> 0.481|<sub> 0.445|<sub> 0.329|
+|<sub>zvh_31|<sub> 0.549|<sub> 0.489|<sub> 0.442|<sub> 0.403|<sub> 0.286|
 
 
 **EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4**
