@@ -1,5 +1,5 @@
 # Semi-naive exploratory arrangement
-We did an initial exploration setting-up networks with a naive arrangement under [zz_delta_vp](#zz_delta_vp). It was further conditioned by a variation of holdridge life zones as well as data of the digital elevation model ([dem30_mean1000](dem30_mean1000) & [dem30_sd1000](#dem30_sd1000)).  We did these training with the Python module called [_IE_trainer_Interface_win_](ie_trainer_interface_win). A summary of this preliminary analysis follows.
+We did an initial exploration setting-up networks with a naive arrangement under [zz_delta_vp](#zz_delta_vp). It was further conditioned by a variation of holdridge life zones as well as data of the digital elevation model ([dem30_mean1000](dem30_mean1000) & [dem30_sd1000](#dem30_sd1000)).  We did these training with the Python module called [_IE_trainer_Interface_win_](https://github.com/ROBINProject/BayesianNetworks/blob/master/Scripts/Netica_API/Python/Automation_COM/IE_trainer_Interface_win.pyw). A summary of this preliminary analysis follows.
 
 |__________________|Number of stages in instrumental node discretization|
 |-----------------------|---|
