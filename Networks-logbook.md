@@ -1,3 +1,16 @@
+# Semi-naive exploratory arrangement
+We did an initial exploration setting-up networks with a naive arrangement under [zz_delta_vp](#zz_delta_vp). It was further conditioned by a variation of holdridge life zones as well as data of the digital elevation model ([dem30_mean1000](dem30_mean1000) & [dem30_sd1000](#dem30_sd1000)). A summary of this preliminary analysis follows.
+
+|__________________|Number of stages in instrumental node discretization|
+|-----------------------|---|
+
+|Context conditioner of Naive BN| 2| 3| 4| 5| 10|
+|---|---|---|---|---|---|
+|Zvh_8ph| 0.602| 0.558| 0.520| 0.489| 0.383|
+|zvh| 0.575| 0.526| 0.481| 0.445| 0.329|
+|zvh_31| 0.549| 0.489| 0.442| 0.403| 0.286|
+
+
 **EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4**
 
 ```javascript
