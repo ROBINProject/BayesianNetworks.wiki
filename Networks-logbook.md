@@ -17,7 +17,7 @@ Following this preliminary analysis we selected the combination of conditioning 
 ##### EI_Naive_Step_n10_zvh31_boosted_oct3Ca
 
 ```javascript
-{"EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4":{  
+{"EI_Naive_Step_n10_zvh31_boosted_oct3Ca":{  
 "Description":"Poner aquí la descripción del modelo en cuestión",
 "training_data_set":"data",
 "results":[
@@ -37,8 +37,9 @@ Following this preliminary analysis we selected the combination of conditioning 
 ```
 
 ##### EI_Naive_Step_n10_zvh31_boosted_oct3Cb
+
 ```javascript
-{"EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4":{  
+{"EI_Naive_Step_n10_zvh31_boosted_oct3Cb":{  
 "Description":"Poner aquí la descripción del modelo en cuestión",
 "training_data_set":"data",
 "results":[
@@ -60,7 +61,7 @@ Following this preliminary analysis we selected the combination of conditioning 
 ##### EI_Naive_Step_n10_zvh31_boosted_oct3CcTAN
 
 ```javascript
-{"EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4":{  
+{"EI_Naive_Step_n10_zvh31_boosted_oct3CcTAN":{  
 "Description":"Poner aquí la descripción del modelo en cuestión",
 "training_data_set":"data",
 "results":[
@@ -82,7 +83,7 @@ Following this preliminary analysis we selected the combination of conditioning 
 ##### EI_Naive_Step_n10_zvh31_boosted_oct3CdTAN
 
 ```javascript
-{"EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4":{  
+{"EI_Naive_Step_n10_zvh31_boosted_oct3CdTAN":{  
 "Description":"Poner aquí la descripción del modelo en cuestión",
 "training_data_set":"data",
 "results":[
@@ -104,7 +105,7 @@ Following this preliminary analysis we selected the combination of conditioning 
 ##### EI_Naive_Step_n10_zvh31_boosted_oct3CeTAN
 
 ```javascript
-{"EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4":{  
+{"EI_Naive_Step_n10_zvh31_boosted_oct3CeTAN":{  
 "Description":"Poner aquí la descripción del modelo en cuestión",
 "training_data_set":"data",
 "results":[
@@ -193,7 +194,7 @@ Following this preliminary analysis we selected the combination of conditioning 
 ##### EI_TAN_zvh31_con_medias_EM_boo_1_sin_lat
 
 ```javascript
-{"EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4":{  
+{"EI_TAN_zvh31_con_medias_EM_boo_1_sin_lat":{  
 "Description":"Poner aquí la descripción del modelo en cuestión",
 "training_data_set":"data",
 "results":[
