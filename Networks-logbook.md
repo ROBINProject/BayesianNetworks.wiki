@@ -15,7 +15,7 @@ We did an initial exploration setting-up networks with a naive arrangement under
 "training_data_set":"data",
 "results":[
     {"Absolute error (rms)": "1.315"},
-    {"Error rate": "6.675%"},
+    {"Error rate %": "6.675"},
     {"Logarithmic loss": "0.1698"},
     {"Quadratic loss": "0.09447"},
     {"Spherical payoff": "0.9454"}
@@ -37,7 +37,7 @@ We did an initial exploration setting-up networks with a naive arrangement under
 "Training data set":"bn_train_20150826_sin_NA_Boosted.csv",
 "Results":[
     {"Absolute error (rms)": "2.162"},
-    {"Error rate": "23.76%"},
+    {"Error rate%": "23.76"},
     {"Logarithmic loss": "0.6453"},
     {"Quadratic loss": "0.3222"},
     {"Spherical payoff": "0.8085"}
@@ -76,11 +76,11 @@ We did an initial exploration setting-up networks with a naive arrangement under
 "Description":"Poner aquí la descripción del modelo en cuestión",
 "training_data_set":"data",
 "results":[
-    {"Absolute error (rms)": "1.315"},
-    {"Error rate": "6.675%"},
-    {"Logarithmic loss": "0.1698"},
-    {"Quadratic loss": "0.09447"},
-    {"Spherical payoff": "0.9454"}
+    {"Absolute error (rms)": "0.0"},
+    {"Error rate %": "0.0"},
+    {"Logarithmic loss": "0.0"},
+    {"Quadratic loss": "0.0"},
+    {"Spherical payoff": "0.0"}
           ],
 "Variables":[  
     "var1",
