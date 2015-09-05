@@ -61,9 +61,17 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Spherical payoff": "0.0"}
           ],
 "Variables (variance reduction)":[  
-    {"var1": "0.0"},
-    {"var2": "0.0"},
-    {"var3": "0.0"}
+    {"AlturaTotal_desvest": "0.0"},
+    {"AlturaTotal_media": "0.0"},
+    {"DiametroCopa_media": "0.0"},
+    {"Gpp_1km_wetstd": "0.0"},
+    {"PsnNet_1km_drymean": "0.0"},
+    {"dem30_mean1000": "0.0"},
+    {"latitude": "0.0"},
+    {"ntree_fixed": "0.0"},
+    {"prob_hojarasca": "0.0"},
+    {"zvh_31": "0.0"},
+    {"zz_delt_vp": "0.0"}
         ]
  }
 }
@@ -83,9 +91,19 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Spherical payoff": "0.0"}
           ],
 "Variables (variance reduction)":[  
-    {"var1": "0.0"},
-    {"var2": "0.0"},
-    {"var3": "0.0"}
+    {"AlturaTotal_media": "0.0"},
+    {"DiametroCopa_media": "0.0"},
+    {"DiametroNormal_media": "0.0"},
+    {"Gpp_1km_wetmean": "0.0"},
+    {"Gpp_1km_wetstd": "0.0"},
+    {"PsnNet_1km_drymean": "0.0"},
+    {"PsnNet_1km_std": "0.0"},
+    {"dem30_mean1000": "0.0"},
+    {"latitude": "0.0"},
+    {"ntree_fixed": "0.0"},
+    {"prob_hojarasca": "0.0"},
+    {"zvh_31": "0.0"},
+    {"zz_delt_vp": "0.0"}
         ]
  }
 }
@@ -105,9 +123,19 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Spherical payoff": "0.0"}
           ],
 "Variables (variance reduction)":[  
-    {"var1": "0.0"},
-    {"var2": "0.0"},
-    {"var3": "0.0"}
+    {"AlturaTotal_media": "0.0"},
+    {"DiametroCopa_media": "0.0"},
+    {"DiametroNormal_media": "0.0"},
+    {"Gpp_1km_wetmean": "0.0"},
+    {"Gpp_1km_wetstd": "0.0"},
+    {"PsnNet_1km_drymean": "0.0"},
+    {"PsnNet_1km_std": "0.0"},
+    {"dem30_mean1000": "0.0"},
+    {"latitude": "0.0"},
+    {"ntree_fixed": "0.0"},
+    {"prob_hojarasca": "0.0"},
+    {"zvh_31": "0.0"},
+    {"zz_delt_vp_1": "0.0"}
         ]
  }
 }
@@ -127,9 +155,19 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Spherical payoff": "0.0"}
           ],
 "Variables (variance reduction)":[  
-    {"var1": "0.0"},
-    {"var2": "0.0"},
-    {"var3": "0.0"}
+    {"AlturaTotal_media": "0.0"},
+    {"DiametroCopa_media": "0.0"},
+    {"DiametroNormal_media": "0.0"},
+    {"Gpp_1km_wetmean": "0.0"},
+    {"Gpp_1km_wetstd": "0.0"},
+    {"PsnNet_1km_drymean": "0.0"},
+    {"PsnNet_1km_std": "0.0"},
+    {"dem30_mean1000": "0.0"},
+    {"latitude": "0.0"},
+    {"ntree_fixed": "0.0"},
+    {"prob_hojarasca": "0.0"},
+    {"zvh_31": "0.0"},
+    {"zz_delt_vp": "0.0"}
         ]
  }
 }
@@ -156,24 +194,21 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"DiametroCopa_mediana": "0.0"},
     {"DiametroNormal_desvabs": "0.0"},
     {"DiametroNormal_desvest": "0.0"},
-    {"Gpp_km_mean": "0.0"},
-    {"Gpp_km_wetstd": "0.0"},
+    {"Gpp_1km_mean": "0.0"},
+    {"Gpp_1km_wetstd": "0.0"},
     {"Insectos": "0.0"},
-    {"PsnNet_km_drymean": "0.0"},
-    {"PsnNet_km_drystd": "0.0"},
-    {"PsnNet_km_mean": "0.0"},
-    {"PsnNet_km_std": "0.0"},
-    {"PsnNet_km_wetstd": "0.0"},
+    {"PsnNet_1km_drymean": "0.0"},
+    {"PsnNet_1km_drystd": "0.0"},
+    {"PsnNet_1km_mean": "0.0"},
+    {"PsnNet_1km_std": "0.0"},
+    {"PsnNet_1km_wetstd": "0.0"},
+    {"dem30_sd1000": "0.0"},
+    {"latitude": "0.0"},
     {"ntree_fixed": "0.0"},
-    {"prob_arip_pie": "0.0"},            
+    {"prob_arip_pie": "0.0"},
     {"prob_hojarasca": "0.0"},
-    {"proporcion_agricultura": "0.0"},
-    {"proporcion_asentamientos": "0.0"},
-    {"proporcion_bosques": "0.0"},
-    {"proporcion_matorrales": "0.0"},
-    {"proporcion_pastizal": "0.0"},
-    {"zz_delt_vp": "0.0"},
-    {"zvh_31": "0.0"} 
+    {"zvh_31": "0.0"},
+    {"zz_delt_vp_1": "0.0"} 
               ]
  }
 }
@@ -182,7 +217,7 @@ Following this preliminary analysis we selected the combination of conditioning 
 ##### EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB - copia
 
 ```javascript
-{"EI_TAN_zvh31_con_medias_EM - boosted_2":{  
+{"EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB - copia":{  
 "Description":"Poner aquí la descripción del modelo en cuestión",
 "training_data_set":"data",
 "results":[
@@ -193,9 +228,30 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Spherical payoff": "0.9454"}
           ],
 "Variables (variance reduction)":[  
-    {"var1": "0.0"},
-    {"var2": "0.0"},
-    {"var3": "0.0"}
+    {"AlturaFusteLimpio_desvabs": "0.0"},
+    {"AlturaFusteLimpio_mediana": "0.0"},
+    {"AlturaTotal_desvest": "0.0"},
+    {"DiametroCopa_desvest": "0.0"},
+    {"DiametroCopa_mediana": "0.0"},
+    {"DiametroNormal_desvabs": "0.0"},
+    {"DiametroNormal_desvest": "0.0"},
+    {"Gpp_1km_mean": "0.0"},
+    {"Gpp_1km_wetstd": "0.0"},
+    {"Insectos": "0.0"},
+    {"PsnNet_1km_drymean": "0.0"},
+    {"PsnNet_1km_drystd": "0.0"},
+    {"PsnNet_1km_mean": "0.0"},
+    {"PsnNet_1km_std": "0.0"},
+    {"PsnNet_1km_wetmean": "0.0"},
+    {"PsnNet_1km_wetstd": "0.0"},
+    {"dem30_sd1000": "0.0"},
+    {"latitude": "0.0"},
+    {"ntree_fixed": "0.0"},
+    {"prob_arip_pie": "0.0"},
+    {"prob_hojarasca": "0.0"},
+    {"prob_plaga": "0.0"},
+    {"zvh_31": "0.0"},
+    {"zz_delt_vp": "0.0"}
         ]
  }
 }
@@ -204,7 +260,7 @@ Following this preliminary analysis we selected the combination of conditioning 
 ##### EI_TAN_zvh31_con_medias_EM - boosted_1
 
 ```javascript
-{"EI_TAN_zvh31_con_medias_EM - boosted_2":{  
+{"EI_TAN_zvh31_con_medias_EM - boosted_1":{  
 "Description":"Poner aquí la descripción del modelo en cuestión",
 "training_data_set":"data",
 "results":[
@@ -215,9 +271,28 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Spherical payoff": "0.9454"}
           ],
 "Variables (variance reduction)":[  
-    {"var1": "0.0"},
-    {"var2": "0.0"},
-    {"var3": "0.0"}
+    {"AlturaFusteLimpio_desvabs": "0.0"},
+    {"AlturaFusteLimpio_media": "0.0"},
+    {"AlturaTotal_desvest": "0.0"},
+    {"DiametroCopa_desvest": "0.0"},
+    {"DiametroCopa_media": "0.0"},
+    {"DiametroNormal_desvabs": "0.0"},
+    {"DiametroNormal_desvest": "0.0"},
+    {"Gpp_1km_mean": "0.0"},
+    {"Gpp_1km_wetstd": "0.0"},
+    {"PsnNet_1km_drymean": "0.0"},
+    {"PsnNet_1km_drystd": "0.0"},
+    {"PsnNet_1km_mean": "0.0"},
+    {"PsnNet_1km_std": "0.0"},
+    {"PsnNet_1km_wetstd": "0.0"},
+    {"dem30_sd1000": "0.0"},
+    {"latitude": "0.0"},
+    {"ntree_fixed": "0.0"},
+    {"prob_arip_pie": "0.0"},
+    {"prob_hojarasca": "0.0"},
+    {"prob_plaga": "0.0"},
+    {"zvh_31": "0.0"},
+    {"zz_delt_vp_1": "0.0"}
         ]
  }
 }
@@ -237,9 +312,28 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Spherical payoff": "0.9454"}
           ],
 "Variables (variance reduction)":[  
-    {"var1": "0.0"},
-    {"var2": "0.0"},
-    {"var3": "0.0"}
+    {"AlturaFusteLimpio_desvabs": "0.0"},
+    {"AlturaFusteLimpio_media": "0.0"},
+    {"AlturaTotal_desvest": "0.0"},
+    {"DiametroCopa_desvest": "0.0"},
+    {"DiametroCopa_media": "0.0"},
+    {"DiametroNormal_desvabs": "0.0"},
+    {"DiametroNormal_desvest": "0.0"},
+    {"Gpp_1km_mean": "0.0"},
+    {"Gpp_1km_wetstd": "0.0"},
+    {"PsnNet_1km_drymean": "0.0"},
+    {"PsnNet_1km_drystd": "0.0"},
+    {"PsnNet_1km_mean": "0.0"},
+    {"PsnNet_1km_std": "0.0"},
+    {"PsnNet_1km_wetstd": "0.0"},
+    {"dem30_mean1000": "0.0"},
+    {"dem30_sd1000": "0.0"},
+    {"ntree_fixed": "0.0"},
+    {"prob_arip_pie": "0.0"},
+    {"prob_hojarasca": "0.0"},
+    {"prob_plaga": "0.0"},
+    {"zvh_31": "0.0"},
+    {"zz_delt_vp": "0.0"}
         ]
  }
 }
