@@ -14,21 +14,20 @@ We did this training with the Python module called [_IE_trainer_Interface_win_](
 
 Following this preliminary analysis we selected the combination of conditioning by [zvh_31](#zvh_31) and node discretized into 10 levels.  With this basic setting we conducted a step-wise search of a BN minimizing the total error rate using a scoring learning algorithm.  The resulting node selection was then used in further exploration we did manually.  These new networks were initially trained with the scoring algorithm, and once a satisfactory configuration was achieved, we trained that BN with the EM algorithm, which in all cases produced a fair reduction in the overall error rate of the BN.
 
+
 ##### EI_Naive_Step_n10_zvh31_boosted_oct3Ca
 
-```javascript
-{"EI_Naive_Step_n10_zvh31_boosted_oct3Ca":{  
-"Description":"Poner aquí la descripción del modelo en cuestión",
-"training_data_set":"data",
-"results":[
+{"EI_Naive_Step_n10_zvh31_boosted_oct3Ca":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "data",
+"Results": [
     {"Absolute error (rms)": "0.0"},
-    {"Error rate %": "0.0"},
+    {"Error rate (%)": "0.0"},
     {"Logarithmic loss": "0.0"},
     {"Quadratic loss": "0.0"},
     {"Spherical payoff": "0.0"}
-          ],
-"Variables (variance reduction)":
-          [  
+      ],
+"Variables (variance reduction)": [
     {"AlturaTotal_desvest": "0.0"},
     {"AlturaTotal_media": "0.0"},
     {"DiametroCopa_media": "0.0"},
@@ -42,25 +41,24 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"prob_hojarasca": "0.0"},
     {"zvh_31": "0.0"},
     {"zz_delt_vp": "0.0"}
-          ]
+      ]
  }
 }
-```
+
 
 ##### EI_Naive_Step_n10_zvh31_boosted_oct3Cb
 
-```javascript
-{"EI_Naive_Step_n10_zvh31_boosted_oct3Cb":{  
-"Description":"Poner aquí la descripción del modelo en cuestión",
-"training_data_set":"data",
-"results":[
+{"EI_Naive_Step_n10_zvh31_boosted_oct3Cb":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "data",
+"Results": [
     {"Absolute error (rms)": "0.0"},
-    {"Error rate %": "0.0"},
+    {"Error rate (%)": "0.0"},
     {"Logarithmic loss": "0.0"},
     {"Quadratic loss": "0.0"},
     {"Spherical payoff": "0.0"}
-          ],
-"Variables (variance reduction)":[  
+      ],
+"Variables (variance reduction)": [
     {"AlturaTotal_desvest": "0.0"},
     {"AlturaTotal_media": "0.0"},
     {"DiametroCopa_media": "0.0"},
@@ -72,25 +70,24 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"prob_hojarasca": "0.0"},
     {"zvh_31": "0.0"},
     {"zz_delt_vp": "0.0"}
-        ]
+      ]
  }
 }
-```
+
 
 ##### EI_Naive_Step_n10_zvh31_boosted_oct3CcTAN
 
-```javascript
-{"EI_Naive_Step_n10_zvh31_boosted_oct3CcTAN":{  
-"Description":"Poner aquí la descripción del modelo en cuestión",
-"training_data_set":"data",
-"results":[
+{"EI_Naive_Step_n10_zvh31_boosted_oct3CcTAN":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "data",
+"Results": [
     {"Absolute error (rms)": "0.0"},
-    {"Error rate %": "0.0"},
+    {"Error rate (%)": "0.0"},
     {"Logarithmic loss": "0.0"},
     {"Quadratic loss": "0.0"},
     {"Spherical payoff": "0.0"}
-          ],
-"Variables (variance reduction)":[  
+      ],
+"Variables (variance reduction)": [
     {"AlturaTotal_media": "0.0"},
     {"DiametroCopa_media": "0.0"},
     {"DiametroNormal_media": "0.0"},
@@ -104,25 +101,25 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"prob_hojarasca": "0.0"},
     {"zvh_31": "0.0"},
     {"zz_delt_vp": "0.0"}
-        ]
+      ]
  }
 }
-```
+
+
 
 ##### EI_Naive_Step_n10_zvh31_boosted_oct3CdTAN
 
-```javascript
-{"EI_Naive_Step_n10_zvh31_boosted_oct3CdTAN":{  
-"Description":"Poner aquí la descripción del modelo en cuestión",
-"training_data_set":"data",
-"results":[
+{"EI_Naive_Step_n10_zvh31_boosted_oct3CdTAN":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "data",
+"Results": [
     {"Absolute error (rms)": "0.0"},
-    {"Error rate %": "0.0"},
+    {"Error rate (%)": "0.0"},
     {"Logarithmic loss": "0.0"},
     {"Quadratic loss": "0.0"},
     {"Spherical payoff": "0.0"}
-          ],
-"Variables (variance reduction)":[  
+      ],
+"Variables (variance reduction)": [
     {"AlturaTotal_media": "0.0"},
     {"DiametroCopa_media": "0.0"},
     {"DiametroNormal_media": "0.0"},
@@ -136,25 +133,24 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"prob_hojarasca": "0.0"},
     {"zvh_31": "0.0"},
     {"zz_delt_vp_1": "0.0"}
-        ]
+      ]
  }
 }
-```
+
 
 ##### EI_Naive_Step_n10_zvh31_boosted_oct3CeTAN
 
-```javascript
-{"EI_Naive_Step_n10_zvh31_boosted_oct3CeTAN":{  
-"Description":"Poner aquí la descripción del modelo en cuestión",
-"training_data_set":"data",
-"results":[
+{"EI_Naive_Step_n10_zvh31_boosted_oct3CeTAN":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "data",
+"Results": [
     {"Absolute error (rms)": "0.0"},
-    {"Error rate %": "0.0"},
+    {"Error rate (%)": "0.0"},
     {"Logarithmic loss": "0.0"},
     {"Quadratic loss": "0.0"},
     {"Spherical payoff": "0.0"}
-          ],
-"Variables (variance reduction)":[  
+      ],
+"Variables (variance reduction)": [
     {"AlturaTotal_media": "0.0"},
     {"DiametroCopa_media": "0.0"},
     {"DiametroNormal_media": "0.0"},
@@ -168,15 +164,14 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"prob_hojarasca": "0.0"},
     {"zvh_31": "0.0"},
     {"zz_delt_vp": "0.0"}
-        ]
+      ]
  }
 }
-```
+
 
 ##### EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4
 
-```javascript
-{"EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4":{  
+{"EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4":{
 "Description":"Ecosystem integrity in a tree augmented network. Instrumental nodes discretized to 10 states. Context conditions given by Holdridge Live Zones with 31 classes, the standard deviation of elevation and latitude. Medians used instead of means if available",
 "Training data set":"bn_train_20150826_sin_NA_Boosted.csv",
 "Results":[
@@ -185,8 +180,8 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Logarithmic loss": "0.6453"},
     {"Quadratic loss": "0.3222"},
     {"Spherical payoff": "0.8085"}
-          ],
-"Variables (variance reduction)":[
+      ],
+"Variables (variance reduction)": [
     {"AlturaFusteLimpio_desvabs": "0.0"},
     {"AlturaFusteLimpio_mediana": "0.0"},
     {"AlturaTotal_desvest": "0.0"},
@@ -208,26 +203,25 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"prob_arip_pie": "0.0"},
     {"prob_hojarasca": "0.0"},
     {"zvh_31": "0.0"},
-    {"zz_delt_vp_1": "0.0"} 
-              ]
+    {"zz_delt_vp_1": "0.0"}
+      ]
  }
 }
-```
+
 
 ##### EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB - copia
 
-```javascript
-{"EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB - copia":{  
-"Description":"Poner aquí la descripción del modelo en cuestión",
-"training_data_set":"data",
-"results":[
-    {"Absolute error (rms)": "1.315"},
-    {"Error rate %": "6.675"},
-    {"Logarithmic loss": "0.1698"},
-    {"Quadratic loss": "0.09447"},
-    {"Spherical payoff": "0.9454"}
-          ],
-"Variables (variance reduction)":[  
+{"EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB - copia":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "data",
+"Results": [
+    {"Absolute error (rms)": "0.0"},
+    {"Error rate (%)": "0.0"},
+    {"Logarithmic loss": "0.0"},
+    {"Quadratic loss": "0.0"},
+    {"Spherical payoff": "0.0"}
+      ],
+"Variables (variance reduction)": [
     {"AlturaFusteLimpio_desvabs": "0.0"},
     {"AlturaFusteLimpio_mediana": "0.0"},
     {"AlturaTotal_desvest": "0.0"},
@@ -252,25 +246,24 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"prob_plaga": "0.0"},
     {"zvh_31": "0.0"},
     {"zz_delt_vp": "0.0"}
-        ]
+      ]
  }
 }
-```
+
 
 ##### EI_TAN_zvh31_con_medias_EM - boosted_1
 
-```javascript
-{"EI_TAN_zvh31_con_medias_EM - boosted_1":{  
-"Description":"Poner aquí la descripción del modelo en cuestión",
-"training_data_set":"data",
-"results":[
-    {"Absolute error (rms)": "1.315"},
-    {"Error rate %": "6.675"},
-    {"Logarithmic loss": "0.1698"},
-    {"Quadratic loss": "0.09447"},
-    {"Spherical payoff": "0.9454"}
-          ],
-"Variables (variance reduction)":[  
+{"EI_TAN_zvh31_con_medias_EM - boosted_1":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "data",
+"Results": [
+    {"Absolute error (rms)": "0.0"},
+    {"Error rate (%)": "0.0"},
+    {"Logarithmic loss": "0.0"},
+    {"Quadratic loss": "0.0"},
+    {"Spherical payoff": "0.0"}
+      ],
+"Variables (variance reduction)": [
     {"AlturaFusteLimpio_desvabs": "0.0"},
     {"AlturaFusteLimpio_media": "0.0"},
     {"AlturaTotal_desvest": "0.0"},
@@ -293,25 +286,24 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"prob_plaga": "0.0"},
     {"zvh_31": "0.0"},
     {"zz_delt_vp_1": "0.0"}
-        ]
+      ]
  }
 }
-```
+
 
 ##### EI_TAN_zvh31_con_medias_EM - boosted_2
 
-```javascript
-{"EI_TAN_zvh31_con_medias_EM - boosted_2":{  
-"Description":"Poner aquí la descripción del modelo en cuestión",
-"training_data_set":"data",
-"results":[
-    {"Absolute error (rms)": "1.315"},
-    {"Error rate %": "6.675"},
-    {"Logarithmic loss": "0.1698"},
-    {"Quadratic loss": "0.09447"},
-    {"Spherical payoff": "0.9454"}
-          ],
-"Variables (variance reduction)":[  
+{"EI_TAN_zvh31_con_medias_EM - boosted_2":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "data",
+"Results": [
+    {"Absolute error (rms)": "0.0"},
+    {"Error rate (%)": "0.0"},
+    {"Logarithmic loss": "0.0"},
+    {"Quadratic loss": "0.0"},
+    {"Spherical payoff": "0.0"}
+      ],
+"Variables (variance reduction)": [
     {"AlturaFusteLimpio_desvabs": "0.0"},
     {"AlturaFusteLimpio_media": "0.0"},
     {"AlturaTotal_desvest": "0.0"},
@@ -334,25 +326,24 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"prob_plaga": "0.0"},
     {"zvh_31": "0.0"},
     {"zz_delt_vp": "0.0"}
-        ]
+      ]
  }
 }
-```
+
 
 ##### EI_TAN_zvh31_con_medias_EM_boo_1_sin_lat
 
-```javascript
-{"EI_TAN_zvh31_con_medias_EM_boo_1_sin_lat":{  
-"Description":"Poner aquí la descripción del modelo en cuestión",
-"training_data_set":"data",
-"results":[
+{"EI_TAN_zvh31_con_medias_EM_boo_1_sin_lat":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "data",
+"Results": [
     {"Absolute error (rms)": "0.0"},
-    {"Error rate %": "0.0"},
+    {"Error rate (%)": "0.0"},
     {"Logarithmic loss": "0.0"},
     {"Quadratic loss": "0.0"},
     {"Spherical payoff": "0.0"}
-          ],
-"Variables (variance reduction)":[  
+      ],
+"Variables (variance reduction)": [
     {"AlturaFusteLimpio_desvabs": "0.0"},
     {"AlturaFusteLimpio_media": "0.0"},
     {"AlturaTotal_desvest": "0.0"},
@@ -374,8 +365,6 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"prob_plaga": "0.0"},
     {"zvh_31": "0.0"},
     {"zz_delt_vp": "0.0"}
-        ]
+      ]
  }
 }
-```
-
