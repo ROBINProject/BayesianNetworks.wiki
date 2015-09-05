@@ -27,20 +27,20 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Quadratic loss": "0.0"},
     {"Spherical payoff": "0.0"}
           ],
-"Variables":[  
-    "AlturaTotal_desvest",
-    "AlturaTotal_media",
-    "DiametroCopa_media",
-    "DiametroNormal_media",
-    "Gpp_1km_wetstd",
-    "PsnNet_1km_drymean",
-    "PsnNet_1km_std",
-    "dem30_mean1000",
-    "latitude",
-    "ntree_fixed",
-    "prob_hojarasca",
-    "zvh_31",
-    "zz_delt_vp"
+"Variables (variance reduction)":[  
+    {"AlturaTotal_desvest": "0.0"},
+    {"AlturaTotal_media": "0.0"},
+    {"DiametroCopa_media": "0.0"},
+    {"DiametroNormal_media": "0.0"},
+    {"Gpp_1km_wetstd": "0.0"},
+    {"PsnNet_1km_drymean": "0.0"},
+    {"PsnNet_1km_std": "0.0"},
+    {"dem30_mean1000": "0.0"},
+    {"latitude": "0.0"},
+    {"ntree_fixed": "0.0"},
+    {"prob_hojarasca": "0.0"},
+    {"zvh_31": "0.0"},
+    {"zz_delt_vp": "0.0"}
         ]
  }
 }
@@ -59,10 +59,10 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Quadratic loss": "0.0"},
     {"Spherical payoff": "0.0"}
           ],
-"Variables":[  
-    "var1",
-    "var2",
-    "var3"
+"Variables (variance reduction)":[  
+    {"var1": "0.0"},
+    {"var2": "0.0"},
+    {"var3": "0.0"}
         ]
  }
 }
@@ -81,10 +81,10 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Quadratic loss": "0.0"},
     {"Spherical payoff": "0.0"}
           ],
-"Variables":[  
-    "var1",
-    "var2",
-    "var3"
+"Variables (variance reduction)":[  
+    {"var1": "0.0"},
+    {"var2": "0.0"},
+    {"var3": "0.0"}
         ]
  }
 }
@@ -103,10 +103,10 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Quadratic loss": "0.0"},
     {"Spherical payoff": "0.0"}
           ],
-"Variables":[  
-    "var1",
-    "var2",
-    "var3"
+"Variables (variance reduction)":[  
+    {"var1": "0.0"},
+    {"var2": "0.0"},
+    {"var3": "0.0"}
         ]
  }
 }
@@ -125,10 +125,10 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Quadratic loss": "0.0"},
     {"Spherical payoff": "0.0"}
           ],
-"Variables":[  
-    "var1",
-    "var2",
-    "var3"
+"Variables (variance reduction)":[  
+    {"var1": "0.0"},
+    {"var2": "0.0"},
+    {"var3": "0.0"}
         ]
  }
 }
@@ -147,32 +147,33 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Quadratic loss": "0.3222"},
     {"Spherical payoff": "0.8085"}
           ],
-"Variables":[
-    "AlturaFusteLimpio_desvabs",
-    "AlturaFusteLimpio_mediana",
-    "AlturaTotal_desvest",
-    "DiametroCopa_desvest",
-    "DiametroCopa_mediana",
-    "DiametroNormal_desvabs",
-    "DiametroNormal_desvest",
-    "Gpp_km_mean",
-    "Gpp_km_wetstd",
-    "Insectos",
-    "PsnNet_km_drymean",
-    "PsnNet_km_drystd",
-    "PsnNet_km_mean",
-    "PsnNet_km_std",
-    "PsnNet_km_wetstd",
-    "ntree_fixed",
-    "prob_arip_pie",            
-    "prob_hojarasca",
-    "proporcion_agricultura",
-    "proporcion_asentamientos",
-    "proporcion_bosques",
-    "proporcion_matorrales",
-    "proporcion_pastizal",
-    "zz_delt_vp",
-    "zvh_31"            ]
+"Variables (variance reduction)":[
+    {"AlturaFusteLimpio_desvabs": "0.0"},
+    {"AlturaFusteLimpio_mediana": "0.0"},
+    {"AlturaTotal_desvest": "0.0"},
+    {"DiametroCopa_desvest": "0.0"},
+    {"DiametroCopa_mediana": "0.0"},
+    {"DiametroNormal_desvabs": "0.0"},
+    {"DiametroNormal_desvest": "0.0"},
+    {"Gpp_km_mean": "0.0"},
+    {"Gpp_km_wetstd": "0.0"},
+    {"Insectos": "0.0"},
+    {"PsnNet_km_drymean": "0.0"},
+    {"PsnNet_km_drystd": "0.0"},
+    {"PsnNet_km_mean": "0.0"},
+    {"PsnNet_km_std": "0.0"},
+    {"PsnNet_km_wetstd": "0.0"},
+    {"ntree_fixed": "0.0"},
+    {"prob_arip_pie": "0.0"},            
+    {"prob_hojarasca": "0.0"},
+    {"proporcion_agricultura": "0.0"},
+    {"proporcion_asentamientos": "0.0"},
+    {"proporcion_bosques": "0.0"},
+    {"proporcion_matorrales": "0.0"},
+    {"proporcion_pastizal": "0.0"},
+    {"zz_delt_vp": "0.0"},
+    {"zvh_31": "0.0"} 
+              ]
  }
 }
 ```
@@ -190,10 +191,10 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Quadratic loss": "0.09447"},
     {"Spherical payoff": "0.9454"}
           ],
-"Variables":[  
-    "var1",
-    "var2",
-    "var3"
+"Variables (variance reduction)":[  
+    {"var1": "0.0"},
+    {"var2": "0.0"},
+    {"var3": "0.0"}
         ]
  }
 }
@@ -212,10 +213,10 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Quadratic loss": "0.09447"},
     {"Spherical payoff": "0.9454"}
           ],
-"Variables":[  
-    "var1",
-    "var2",
-    "var3"
+"Variables (variance reduction)":[  
+    {"var1": "0.0"},
+    {"var2": "0.0"},
+    {"var3": "0.0"}
         ]
  }
 }
@@ -234,10 +235,10 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Quadratic loss": "0.09447"},
     {"Spherical payoff": "0.9454"}
           ],
-"Variables":[  
-    "var1",
-    "var2",
-    "var3"
+"Variables (variance reduction)":[  
+    {"var1": "0.0"},
+    {"var2": "0.0"},
+    {"var3": "0.0"}
         ]
  }
 }
@@ -256,10 +257,28 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Quadratic loss": "0.0"},
     {"Spherical payoff": "0.0"}
           ],
-"Variables":[  
-    "var1",
-    "var2",
-    "var3"
+"Variables (variance reduction)":[  
+    {"AlturaFusteLimpio_desvabs": "0.0"},
+    {"AlturaFusteLimpio_media": "0.0"},
+    {"AlturaTotal_desvest": "0.0"},
+    {"DiametroCopa_desvest": "0.0"},
+    {"DiametroCopa_media": "0.0"},
+    {"DiametroNormal_desvabs": "0.0"},
+    {"DiametroNormal_desvest": "0.0"},
+    {"Gpp_1km_mean": "0.0"},
+    {"Gpp_1km_wetstd": "0.0"},
+    {"PsnNet_1km_drymean": "0.0"},
+    {"PsnNet_1km_drystd": "0.0"},
+    {"PsnNet_1km_mean": "0.0"},
+    {"PsnNet_1km_std": "0.0"},
+    {"PsnNet_1km_wetstd": "0.0"},
+    {"dem30_mean1000": "0.0"},
+    {"ntree_fixed": "0.0"},
+    {"prob_arip_pie": "0.0"},
+    {"prob_hojarasca": "0.0"},
+    {"prob_plaga": "0.0"},
+    {"zvh_31": "0.0"},
+    {"zz_delt_vp": "0.0"}
         ]
  }
 }
