@@ -28,9 +28,19 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Spherical payoff": "0.0"}
           ],
 "Variables":[  
-    "var1",
-    "var2",
-    "var3"
+    "AlturaTotal_desvest",
+    "AlturaTotal_media",
+    "DiametroCopa_media",
+    "DiametroNormal_media",
+    "Gpp_1km_wetstd",
+    "PsnNet_1km_drymean",
+    "PsnNet_1km_std",
+    "dem30_mean1000",
+    "latitude",
+    "ntree_fixed",
+    "prob_hojarasca",
+    "zvh_31",
+    "zz_delt_vp"
         ]
  }
 }
