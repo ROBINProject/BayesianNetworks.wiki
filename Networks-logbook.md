@@ -27,7 +27,8 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"Quadratic loss": "0.0"},
     {"Spherical payoff": "0.0"}
           ],
-"Variables (variance reduction)":[  
+"Variables (variance reduction)":
+          [  
     {"AlturaTotal_desvest": "0.0"},
     {"AlturaTotal_media": "0.0"},
     {"DiametroCopa_media": "0.0"},
@@ -41,7 +42,7 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"prob_hojarasca": "0.0"},
     {"zvh_31": "0.0"},
     {"zz_delt_vp": "0.0"}
-        ]
+          ]
  }
 }
 ```
