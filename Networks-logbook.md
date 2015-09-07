@@ -19,6 +19,8 @@ Following this preliminary analysis we selected the combination of conditioning 
 
 ##### EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4
 
+![EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4.png)
+
 ```javascript 
 {"EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4":{
 "Description": "Ecosystem integrity in a tree augmented network. Instrumental nodes discretized to 10 states. Context conditions given by Holdridge Live Zones with 31 classes, the standard deviation of elevation and latitude. Medians used instead of means if available. Latitude was linked to zvh_31. Some links from zvh_31 and dem30_sd1000 were deleted",
@@ -65,6 +67,8 @@ Following this preliminary analysis we selected the combination of conditioning 
 
 
 ##### EI_TAN_zvh31_con_medias_EM - boosted_2
+
+![EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_TAN_zvh31_con_medias_EM%20-%20boosted_2.png)
 
 ```javascript 
 {"EI_TAN_zvh31_con_medias_EM - boosted_2":{
@@ -115,7 +119,9 @@ Following this preliminary analysis we selected the combination of conditioning 
 ```
 
 
-##### EI_TAN_zvh31_con_medias_EM - boosted_1
+##### ![EI_TAN_zvh31_con_medias_EM - boosted_1]
+
+(https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_TAN_zvh31_con_medias_EM%20-%20boosted_1.png)
 
 ```javascript 
 {"EI_TAN_zvh31_con_medias_EM - boosted_1":{
@@ -164,6 +170,8 @@ Following this preliminary analysis we selected the combination of conditioning 
 
 ##### EI_Naive_Step_n10_zvh31_boosted_oct3CdTAN
 
+![EI_Naive_Step_n10_zvh31_boosted_oct3CdTAN](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_Naive_Step_n10_zvh31_boosted_oct3CdTAN.png)
+
 ```javascript 
 {"EI_Naive_Step_n10_zvh31_boosted_oct3CdTAN":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
@@ -200,7 +208,9 @@ Following this preliminary analysis we selected the combination of conditioning 
 ```
 
 
-##### EI_Naive_Step_n10_zvh31_boosted_oct3CeTAN
+##### ![EI_Naive_Step_n10_zvh31_boosted_oct3CeTAN]
+
+(https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_Naive_Step_n10_zvh31_boosted_oct3CeTAN.png)
 
 ```javascript 
 {"EI_Naive_Step_n10_zvh31_boosted_oct3CeTAN":{
@@ -239,6 +249,8 @@ Following this preliminary analysis we selected the combination of conditioning 
 
 
 ##### EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB - copia
+
+![EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB - copia](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB%20-%20copia.png)
 
 ```javascript 
 {"EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB - copia":{
@@ -284,6 +296,8 @@ Following this preliminary analysis we selected the combination of conditioning 
 
 ##### EI_Naive_Step_n10_zvh31_boosted_oct3Ca
 
+![EI_Naive_Step_n10_zvh31_boosted_oct3Ca](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_Naive_Step_n10_zvh31_boosted_oct3Ca.png)
+
 ```javascript 
 {"EI_Naive_Step_n10_zvh31_boosted_oct3Ca":{
 "Description": "Ecosystem integrity in a tree augmented network. Instrumental nodes discretized to 10 states. Entering nodes to zz_delt_vp_1: proporcion_asentamientos, proporcion_bosques, proporcion_matorrales, proporcion_agricultura and proporcion_pastizal discretized to 5 states.Context conditions given by Holdridge Live Zones with 31 classes, elevation and latitude. Medians used instead of means if available.",
@@ -322,6 +336,8 @@ Following this preliminary analysis we selected the combination of conditioning 
 
 ##### EI_Naive_Step_n10_zvh31_boosted_oct3Cb
 
+![EI_Naive_Step_n10_zvh31_boosted_oct3Cb](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_Naive_Step_n10_zvh31_boosted_oct3Cb.png)
+
 ```javascript 
 {"EI_Naive_Step_n10_zvh31_boosted_oct3Cb":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
@@ -357,6 +373,8 @@ Following this preliminary analysis we selected the combination of conditioning 
 
 
 ##### EI_TAN_zvh31_con_medias_EM_boo_1_sin_lat
+
+![EI_TAN_zvh31_con_medias_EM_boo_1_sin_lat](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_TAN_zvh31_con_medias_EM_boo_1_sin_lat.png)
 
 ```javascript 
 {"EI_TAN_zvh31_con_medias_EM_boo_1_sin_lat":{
@@ -403,6 +421,8 @@ Following this preliminary analysis we selected the combination of conditioning 
 
 
 ##### EI_Naive_Step_n10_zvh31_boosted_oct3CcTAN
+
+![EI_Naive_Step_n10_zvh31_boosted_oct3CcTAN](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_Naive_Step_n10_zvh31_boosted_oct3CcTAN.png)
 
 ```javascript 
 {"EI_Naive_Step_n10_zvh31_boosted_oct3CcTAN":{
