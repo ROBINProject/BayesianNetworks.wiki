@@ -12,7 +12,7 @@ We did this training with the Python module called [_IE_trainer_Interface_win_](
 |<sub>zvh|<sub> 0.575|<sub> 0.526|<sub> 0.481|<sub> 0.445|<sub> 0.329|
 |<sub>zvh_31|<sub> 0.549|<sub> 0.489|<sub> 0.442|<sub> 0.403|<sub> 0.286|
 
-Following this preliminary analysis we selected the combination of conditioning by [zvh_31](#zvh_31) and node discretized into 10 levels.  With this basic setting we conducted a step-wise search of a BN minimizing the total error rate using a scoring learning algorithm.  The resulting node selection was then used in further exploration we did manually.  These new networks were initially trained with the scoring algorithm, and once a satisfactory configuration was achieved, we trained that BN with the EM algorithm, which in all cases produced a fair reduction in the overall error rate of the BN. All maps illustrating Ecosystem Integrity below are in the range 0 (red) to 100 (green)
+Following this preliminary analysis we selected the combination of conditioning by [zvh_31](Variables-list-and-their-quality#zvh_31) and node discretized into 10 levels.  With this basic setting we conducted a step-wise search of a BN minimizing the total error rate using a scoring learning algorithm.  The resulting node selection was then used in further exploration we did manually.  These new networks were initially trained with the scoring algorithm, and once a satisfactory configuration was achieved, we trained that BN with the EM algorithm, which in all cases produced a fair reduction in the overall error rate of the BN. All maps illustrating Ecosystem Integrity below are in the range 0 (red) to 100 (green)
 
 
 
@@ -23,10 +23,9 @@ Following this preliminary analysis we selected the combination of conditioning 
 
 ```javascript 
 {"EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4":{
-"Description: TAN modified"
-"Nodes: discretized to 10 states"
-"Context conditions given by Holdridge Live Zones with 31 classes, the standard deviation of elevation and latitude. Latitude was linked to zvh_31. Some links from zvh_31 and dem30_sd1000 were deleted",
-"Some nodes were deleted"  
+"Description: TAN modified",
+"Nodes": "Discretized to 10 states",
+"Context conditions": "zvh_31, the standard deviation of elevation and latitude. Latitude was linked to zvh_31. Some links from zvh_31 and dem30_sd1000 to instrumental nodes were deleted."  
 "Training_data_set": "bn_train_20150830_sin_NA_Boosted.csv",
 "Results": [
     {"Absolute error (rms)": "2.132"},
