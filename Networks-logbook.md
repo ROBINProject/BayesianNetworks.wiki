@@ -241,7 +241,7 @@ Following this preliminary analysis we selected the combination of conditioning 
 "Nodes: discretized to 5 states."  
 "Context conditions: Holdridge Live Zones with 31 classes, Mean of elevation and latitude"  
 "In case of chains of nodes, all the links were connected"  
-"precondition nodes: (Proporciones of asentamiento, bosques, matorrales, agricultura, and pastizal were not included"): present and linked to zz_delt_vp_1
+"precondition nodes: (Proporciones of asentamiento, bosques, matorrales, agricultura, and pastizal were not included"): present and linked to zz_delt_vp_1"   
 "Some nodes were deleted", I (Octavio) think this network is equal to EI_Naive_Step_n10_zvh31_boosted_oct3CdTAN-2",  
 "Training_data_set": "bn_train_20150830_sin_NA_Boosted.csv",
 "Results": [
