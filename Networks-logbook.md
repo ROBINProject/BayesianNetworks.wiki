@@ -415,12 +415,12 @@ Following this preliminary analysis we selected the combination of conditioning 
 ```javascript 
 {"EI_TAN_zvh31_con_medias_EM_boo_1_sin_lat":{
 "Description":  
-"Structure: TAN modified."   
-"Nodes: discretized to 10 states",    
-"Context conditions: Holdridge Live Zones with 31 classes and Mean of elevation",    
-"In case of chains of nodes, some links were deleted.",  
-"precondition nodes: (Proporciones of asentamiento, bosques, matorrales, agricultura, and pastizal"): present and linked to zz_delt_vp_",    
-"Some nodes were deleted.",   
+"Structure: TAN modified"   
+"Nodes: discretized to 10 states"    
+"Context conditions: Holdridge Live Zones with 31 classes and Mean of elevation"  
+"In case of chains of nodes, some links were deleted"  
+"precondition nodes: (Proporciones of asentamiento, bosques, matorrales, agricultura, and pastizal): present and linked to zz_delt_vp_"  
+"Some nodes were deleted."  
 "Training_data_set": "bn_train_20150830_sin_NA_Boosted.csv",
 "Results": [
     {"Absolute error (rms)": "2.309"},
@@ -471,14 +471,13 @@ Following this preliminary analysis we selected the combination of conditioning 
 ```javascript 
 {"EI_Naive_Step_n10_zvh31_boosted_oct3CcTAN":{
 "Description": 
-"Structure: TAN modified."   
-"Nodes: discretized to 10 states",    
-"Context conditions: Holdridge Live Zones with 31 classes, Mean of elevation and latitude",    
+"Structure: TAN modified"  
+"Nodes: discretized to 10 states"  
+"Context conditions: Holdridge Live Zones with 31 classes, Mean of elevation and latitude"  
 "In case of chains of nodes, all the links were connected"  
-"precondition nodes: (Proporciones of asentamiento, bosques, matorrales, agricultura, and pastizal"): present and linked to zz_delt_vp_",    
-"Some nodes were deleted.",   
-,
-"Training_data_set": "bn_train_20150830_sin_NA_Boosted.csv",
+"precondition nodes: (Proporciones of asentamiento, bosques, matorrales, agricultura, and pastizal): present and linked to zz_delt_vp_"  
+"Some nodes were deleted"  
+"Training_data_set": "bn_train_20150830_sin_NA_Boosted.csv"  
 "Results": [
     {"Absolute error (rms)": "1.515"},
     {"Error rate (%)": "11.78"},
