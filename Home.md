@@ -1,1 +1,3 @@
-Welcome to the BayesianNetworks wiki!
+Welcome to our BayesianNetworks wiki!
+
+We are annotating most of what could be of relevance to understand the development and production of the Ecosystem Integrity maps based on our Bayesian networks approach under the framework of the Three Tier Ecosystem Integrity (3T-EI). The actual NETICA networks and associated files are stored here.  We have also explore ways to do some scripting for automatic NETICA processing using the API of this product. The code for doing that is also included here. In order to facilitate the use of all this information we are commenting as much as we can in this wiki. Please share with thought.
