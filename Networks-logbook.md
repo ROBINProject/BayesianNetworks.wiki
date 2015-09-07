@@ -68,7 +68,8 @@ Following this preliminary analysis we selected the combination of conditioning 
 
 ```javascript 
 {"EI_TAN_zvh31_con_medias_EM - boosted_2":{
-"Description": "Poner aquí la descripción del modelo en cuestión",
+"Description": 
+"Structure: TAN modified.",
 "Training_data_set": "bn_train_20150830_sin_NA_Boosted.csv",
 "Results": [
     {"Absolute error (rms)": "2.69"},
