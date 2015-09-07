@@ -179,7 +179,7 @@ Following this preliminary analysis we selected the combination of conditioning 
 
 ```javascript
 {"EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4":{
-"Description":"Ecosystem integrity in a tree augmented network. Instrumental nodes discretized to 10 states. Context conditions given by Holdridge Live Zones with 31 classes, the standard deviation of elevation and latitude. Medians used instead of means if available",
+"Description":"Ecosystem integrity in a tree augmented network. Instrumental nodes discretized to 10 states. Context conditions given by Holdridge Live Zones with 31 classes, the standard deviation of elevation and latitude. Medians used instead of means if available", latitude was linked to zvh_31. Some links from zvh_31 and dem30_sd1000 were deleted.
 "Training data set":"bn_train_20150826_sin_NA_Boosted.csv",
 "Results":[
     {"Absolute error (rms)": "2.162"},
