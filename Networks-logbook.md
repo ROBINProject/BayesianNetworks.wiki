@@ -12,7 +12,7 @@ We did this training with the Python module called [_IE_trainer_Interface_win_](
 |<sub>zvh|<sub> 0.575|<sub> 0.526|<sub> 0.481|<sub> 0.445|<sub> 0.329|
 |<sub>zvh_31|<sub> 0.549|<sub> 0.489|<sub> 0.442|<sub> 0.403|<sub> 0.286|
 
-Following this preliminary analysis we selected the combination of conditioning by [zvh_31](#zvh_31) and node discretized into 10 levels.  With this basic setting we conducted a step-wise search of a BN minimizing the total error rate using a scoring learning algorithm.  The resulting node selection was then used in further exploration we did manually.  These new networks were initially trained with the scoring algorithm, and once a satisfactory configuration was achieved, we trained that BN with the EM algorithm, which in all cases produced a fair reduction in the overall error rate of the BN.
+Following this preliminary analysis we selected the combination of conditioning by [zvh_31](#zvh_31) and node discretized into 10 levels.  With this basic setting we conducted a step-wise search of a BN minimizing the total error rate using a scoring learning algorithm.  The resulting node selection was then used in further exploration we did manually.  These new networks were initially trained with the scoring algorithm, and once a satisfactory configuration was achieved, we trained that BN with the EM algorithm, which in all cases produced a fair reduction in the overall error rate of the BN. All maps illustrating Ecosystem Integrity below are in the range 0 (red) to 100 (green)
 
 
 
