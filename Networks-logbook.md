@@ -225,7 +225,7 @@ Following this preliminary analysis we selected the combination of conditioning 
 
 ```javascript
 {"EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB - copia":{
-"Description": "Poner aquí la descripción del modelo en cuestión",
+"Description": "Ecosystem integrity in a tree augmented network. Instrumental nodes discretized to 5 states.Both dem30_sd1000 and latitude were linked to each one of the nodes.",
 "Training_data_set": "data",
 "Results": [
     {"Absolute error (rms)": "0.0"},
