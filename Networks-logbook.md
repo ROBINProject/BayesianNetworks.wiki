@@ -136,7 +136,7 @@ Following this preliminary analysis we selected the combination of conditioning 
 "Nodes: discretized to 10 states."  
 "Context conditions: Holdridge Live Zones with 31 classes, standard deviation of elevation"  
 "In case of chains of nodes, some links were deleted"  
-"Some nodes were deleted"  ",
+"Some nodes were deleted"  ",  
 "Training_data_set": "bn_train_20150830_sin_NA_Boosted.csv",
 "Results": [
     {"Absolute error (rms)": "1.533"},
