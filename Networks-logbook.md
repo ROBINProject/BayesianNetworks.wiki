@@ -374,7 +374,12 @@ Following this preliminary analysis we selected the combination of conditioning 
 
 ```javascript 
 {"EI_Naive_Step_n10_zvh31_boosted_oct3Cb":{
-"Description": "Poner aquí la descripción del modelo en cuestión",
+"Description": 
+"Structure: Naive"   
+"Nodes: discretized to 10 states"    
+"Context conditions: Holdridge Live Zones with 31 classes Mean of elevation and latitude"  
+"precondition nodes: (Proporciones of asentamiento, bosques, matorrales, agricultura, and pastizal): present and linked to zz_delt_vp_"  
+"Some nodes were deleted."  
 "Training_data_set": "bn_train_20150830_sin_NA_Boosted.csv",
 "Results": [
     {"Absolute error (rms)": "2.609"},
