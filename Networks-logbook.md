@@ -193,7 +193,7 @@ Following this preliminary analysis we selected the combination of conditioning 
 "Context conditions: Holdridge Live Zones with 31 classes, Mean of elevation and latitude"  
 "In case of chains of nodes, all the links were connected"  
 "precondition nodes: (Proporciones of asentamiento, bosques, matorrales, agricultura, and pastizal were not included"): present
-"Some nodes were deleted"",
+"Some nodes were deleted",  
 "Training_data_set": "bn_train_20150830_sin_NA_Boosted.csv",
 "Results": [
     {"Absolute error (rms)": "2.248"},
