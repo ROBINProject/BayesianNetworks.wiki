@@ -1,5 +1,5 @@
 ### Semi-naive exploratory arrangement
-We did an initial exploration setting-up networks with a naive arrangement under [zz_delt_vp](https://github.com/ROBINProject/BayesianNetworks/wiki/Variables-list-and-their-quality#zz_delt_vp). It was further conditioned by a variation of holdridge life zones as well as data of the digital elevation model ([dem30_mean1000](dem30_mean1000) & [dem30_sd1000](#dem30_sd1000)). The general graph of these BNs is shown in the following figure.
+We did an initial exploration setting-up networks with a naive arrangement under [zz_delt_vp](Variables-list-and-their-quality#zz_delt_vp). It was further conditioned by a variation of holdridge life zones as well as data of the digital elevation model ([dem30_mean1000](dem30_mean1000) & [dem30_sd1000](#dem30_sd1000)). The general graph of these BNs is shown in the following figure.
 
 ![Generic semi-naive BN arrangement 3T-EI](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/generic_BN.png)
 
