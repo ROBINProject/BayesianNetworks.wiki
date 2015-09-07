@@ -14,7 +14,56 @@ We did this training with the Python module called [_IE_trainer_Interface_win_](
 
 Following this preliminary analysis we selected the combination of conditioning by [zvh_31](Variables-list-and-their-quality#zvh_31) and node discretized into 10 levels.  With this basic setting we conducted a step-wise search of a BN minimizing the total error rate using a scoring learning algorithm.  The resulting node selection was then used in further exploration we did manually.  These new networks were initially trained with the scoring algorithm, and once a satisfactory configuration was achieved, we trained that BN with the EM algorithm, which in all cases produced a fair reduction in the overall error rate of the BN. All maps illustrating Ecosystem Integrity below are in the range 0 (red) to 100 (green)
 
+#### Network without preconditioning
 
+##### EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB - copia
+
+![EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB - copia](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB%20-%20copia.png)
+
+```javascript 
+{"EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB - copia":{
+"Description": "Ecosystem integrity in a tree augmented network. Instrumental nodes discretized to 5 states.Both dem30_sd1000 and latitude were linked to each one of the nodes.Proporciones of asentamiento, bosques, matorrales, agricultura, and pastizal were not included",
+"Training_data_set": "bn_train_20150830_sin_NA_Boosted.csv",
+"Results": [
+    {"Absolute error (rms)": "1.706"},
+    {"Error rate (%)": "13.62"},
+    {"Logarithmic loss": "0.3343"},
+    {"Quadratic loss": "0.188"},
+    {"Spherical payoff": "0.8901"}
+      ],
+"Variables (variance reduction)": [
+    {"ntree_fixed": "0.08216"},
+    {"PsnNet_1km_std": "0.09541"},
+    {"PsnNet_1km_wetmean": "0.05674"},
+    {"DiametroNormal_desvabs": "0.09741"},
+    {"Gpp_1km_mean": "0.0447"},
+    {"PsnNet_1km_mean": "0.006137"},
+    {"zz_delt_vp": "15.34"},
+    {"PsnNet_1km_wetstd": "0.08113"},
+    {"prob_plaga": "0.008015"},
+    {"Gpp_1km_wetstd": "0.1042"},
+    {"latitude": "0"},
+    {"dem30_sd1000": "0"},
+    {"AlturaFusteLimpio_median": "0.1113"},
+    {"PsnNet_1km_drystd": "0.07842"},
+    {"DiametroNormal_desvest": "0.08044"},
+    {"AlturaFusteLimpio_desvab": "0.1591"},
+    {"zvh_31": "0"},
+    {"prob_arip_pie": "0.1837"},
+    {"AlturaTotal_desvest": "0.1183"},
+    {"Insectos": "0.009728"},
+    {"PsnNet_1km_drymean": "0.04817"},
+    {"prob_hojarasca": "0.2037"},
+    {"DiametroCopa_mediana": "0.02889"},
+    {"DiametroCopa_desvest": "0.05384"}
+      ]
+ }
+}
+```
+
+
+
+#### Preconditioned by natural vegetation coverage
 
 
 ##### EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4
@@ -272,54 +321,6 @@ Following this preliminary analysis we selected the combination of conditioning 
     {"proporcion_matorrales": "0.213"},
     {"proporcion_asentamientos": "0.2621"},
     {"DiametroNormal_media": "0.06867"}
-      ]
- }
-}
-```
-
-
-
-
-##### EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB - copia
-
-![EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB - copia](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB%20-%20copia.png)
-
-```javascript 
-{"EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB - copia":{
-"Description": "Ecosystem integrity in a tree augmented network. Instrumental nodes discretized to 5 states.Both dem30_sd1000 and latitude were linked to each one of the nodes.Proporciones of asentamiento, bosques, matorrales, agricultura, and pastizal were not included",
-"Training_data_set": "bn_train_20150830_sin_NA_Boosted.csv",
-"Results": [
-    {"Absolute error (rms)": "1.706"},
-    {"Error rate (%)": "13.62"},
-    {"Logarithmic loss": "0.3343"},
-    {"Quadratic loss": "0.188"},
-    {"Spherical payoff": "0.8901"}
-      ],
-"Variables (variance reduction)": [
-    {"ntree_fixed": "0.08216"},
-    {"PsnNet_1km_std": "0.09541"},
-    {"PsnNet_1km_wetmean": "0.05674"},
-    {"DiametroNormal_desvabs": "0.09741"},
-    {"Gpp_1km_mean": "0.0447"},
-    {"PsnNet_1km_mean": "0.006137"},
-    {"zz_delt_vp": "15.34"},
-    {"PsnNet_1km_wetstd": "0.08113"},
-    {"prob_plaga": "0.008015"},
-    {"Gpp_1km_wetstd": "0.1042"},
-    {"latitude": "0"},
-    {"dem30_sd1000": "0"},
-    {"AlturaFusteLimpio_median": "0.1113"},
-    {"PsnNet_1km_drystd": "0.07842"},
-    {"DiametroNormal_desvest": "0.08044"},
-    {"AlturaFusteLimpio_desvab": "0.1591"},
-    {"zvh_31": "0"},
-    {"prob_arip_pie": "0.1837"},
-    {"AlturaTotal_desvest": "0.1183"},
-    {"Insectos": "0.009728"},
-    {"PsnNet_1km_drymean": "0.04817"},
-    {"prob_hojarasca": "0.2037"},
-    {"DiametroCopa_mediana": "0.02889"},
-    {"DiametroCopa_desvest": "0.05384"}
       ]
  }
 }
