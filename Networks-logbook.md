@@ -1,7 +1,7 @@
 ### Semi-naive exploratory arrangement
 We did an initial exploration setting-up networks with a naive arrangement under [zz_delta_vp](#zz_delta_vp). It was further conditioned by a variation of holdridge life zones as well as data of the digital elevation model ([dem30_mean1000](dem30_mean1000) & [dem30_sd1000](#dem30_sd1000)). The general graph of these BNs is shown in the following figure.
 
-![Generic semi-naive BN arrangement](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/generic_BN.png)
+![Generic semi-naive BN arrangement 3T-EI](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/generic_BN.png)
 
 
 We did this training with the Python module called [_IE_trainer_Interface_win_](https://github.com/ROBINProject/BayesianNetworks/blob/master/Scripts/Netica_API/Python/Automation_COM/IE_trainer_Interface_win.pyw). A summary of error rates of these preliminary analyses follows.
