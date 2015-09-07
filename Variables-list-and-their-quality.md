@@ -12,6 +12,10 @@ We are using variables derived from ground measurements (INFyS) and from remote 
 
 **Extent????**
 
+# Hidden variable
+
+## zz_delt_vp
+
 # Context variables
 
 In the following sections we detail the specifics of each INFyS variable and then we present a summary of the general quality of our wall to wall products.
