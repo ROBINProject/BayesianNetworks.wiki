@@ -25,7 +25,7 @@ Following this preliminary analysis we selected the combination of conditioning 
 {"EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4":{
 "Description: TAN modified",
 "Nodes": "Discretized to 10 states",
-"Context conditions": "zvh_31, the standard deviation of elevation and latitude. Latitude was linked to zvh_31. Some links from zvh_31 and dem30_sd1000 to instrumental nodes were deleted."  
+"Context conditions": "zvh_31, the standard deviation of elevation and latitude. Latitude was linked to zvh_31. Some links from zvh_31 and dem30_sd1000 to instrumental nodes were deleted.",
 "Training_data_set": "bn_train_20150830_sin_NA_Boosted.csv",
 "Results": [
     {"Absolute error (rms)": "2.132"},
