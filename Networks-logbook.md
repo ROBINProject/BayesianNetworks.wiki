@@ -66,6 +66,8 @@ Following this preliminary analysis we selected the combination of conditioning 
 ```
 
 
+
+
 ##### EI_TAN_zvh31_con_medias_EM - boosted_2
 
 ![EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_TAN_zvh31_con_medias_EM%20-%20boosted_2.png)
@@ -119,6 +121,8 @@ Following this preliminary analysis we selected the combination of conditioning 
 ```
 
 
+
+
 ##### ![EI_TAN_zvh31_con_medias_EM - boosted_1]
 
 (https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_TAN_zvh31_con_medias_EM%20-%20boosted_1.png)
@@ -168,6 +172,8 @@ Following this preliminary analysis we selected the combination of conditioning 
 ```
 
 
+
+
 ##### EI_Naive_Step_n10_zvh31_boosted_oct3CdTAN
 
 ![EI_Naive_Step_n10_zvh31_boosted_oct3CdTAN](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_Naive_Step_n10_zvh31_boosted_oct3CdTAN.png)
@@ -208,8 +214,11 @@ Following this preliminary analysis we selected the combination of conditioning 
 ```
 
 
-##### ![EI_Naive_Step_n10_zvh31_boosted_oct3CeTAN]
 
+
+##### EI_Naive_Step_n10_zvh31_boosted_oct3CeTAN
+
+![EI_Naive_Step_n10_zvh31_boosted_oct3CeTAN]
 (https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_Naive_Step_n10_zvh31_boosted_oct3CeTAN.png)
 
 ```javascript 
@@ -246,6 +255,8 @@ Following this preliminary analysis we selected the combination of conditioning 
  }
 }
 ```
+
+
 
 
 ##### EI_Naive_Step_n5_zvh31_peinada_sin_medias_oct2_EMBB - copia
@@ -294,6 +305,8 @@ Following this preliminary analysis we selected the combination of conditioning 
 ```
 
 
+
+
 ##### EI_Naive_Step_n10_zvh31_boosted_oct3Ca
 
 ![EI_Naive_Step_n10_zvh31_boosted_oct3Ca](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_Naive_Step_n10_zvh31_boosted_oct3Ca.png)
@@ -334,6 +347,8 @@ Following this preliminary analysis we selected the combination of conditioning 
 ```
 
 
+
+
 ##### EI_Naive_Step_n10_zvh31_boosted_oct3Cb
 
 ![EI_Naive_Step_n10_zvh31_boosted_oct3Cb](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_Naive_Step_n10_zvh31_boosted_oct3Cb.png)
@@ -370,6 +385,8 @@ Following this preliminary analysis we selected the combination of conditioning 
  }
 }
 ```
+
+
 
 
 ##### EI_TAN_zvh31_con_medias_EM_boo_1_sin_lat
@@ -418,6 +435,8 @@ Following this preliminary analysis we selected the combination of conditioning 
  }
 }
 ```
+
+
 
 
 ##### EI_Naive_Step_n10_zvh31_boosted_oct3CcTAN
