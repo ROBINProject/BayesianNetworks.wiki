@@ -68,6 +68,8 @@ Following this preliminary analysis we selected the combination of conditioning 
 
 ##### EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4
 
+![BN_EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/BN_EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4.png)
+
 ![EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_Naive_Step_n10_zvh31_peinada_sin_medias_oct4.png)
 
 ```javascript 
