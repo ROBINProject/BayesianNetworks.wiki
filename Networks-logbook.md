@@ -332,7 +332,12 @@ Following this preliminary analysis we selected the combination of conditioning 
 
 ```javascript 
 {"EI_Naive_Step_n10_zvh31_boosted_oct3Ca":{
-"Description": "Ecosystem integrity in a tree augmented network. Instrumental nodes discretized to 10 states. Entering nodes to zz_delt_vp_1: proporcion_asentamientos, proporcion_bosques, proporcion_matorrales, proporcion_agricultura and proporcion_pastizal discretized to 5 states.Context conditions given by Holdridge Live Zones with 31 classes, elevation and latitude. Medians used instead of means if available.",
+"Description":  
+"Structure: Naive"  
+"Nodes: discretized to 10 states"  
+"Context conditions given by Holdridge Live Zones with 31 classes, elevation and latitude. Medians used instead of means if available"  
+"precondition nodes: (proporcion_asentamientos, proporcion_bosques, proporcion_matorrales, proporcion_agricultura and proporcion_pastizal) present and linked to zz_delt_vp_1.
+
 "Training_data_set": "bn_train_20150830_sin_NA_Boosted.csv",
 "Results": [
     {"Absolute error (rms)": "2.557"},
