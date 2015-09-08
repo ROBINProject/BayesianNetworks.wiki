@@ -29,6 +29,8 @@ We shall consider the benefit of using the following variables from INFyS
 
 ##### Stage2_TAN_mean_n5_mez1
 
+![Stage2_TAN_mean_n5_mez1](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/Stage2_TAN_mean_n5_mez1.png)
+
 ```javascript 
 {"Stage2_TAN_mean_n5_mez1":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
@@ -76,6 +78,9 @@ We shall consider the benefit of using the following variables from INFyS
 
 
 ##### Stage2_TAN_mean_n5_mez2
+
+
+![Stage2_TAN_mean_n5_mez2](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/Stage2_TAN_mean_n5_mez2.png)
 
 ```javascript 
 {"Stage2_TAN_mean_n5_mez2":{
