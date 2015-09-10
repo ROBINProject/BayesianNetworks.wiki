@@ -1,52 +1,52 @@
-We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/ROBINProject/BayesianNetworks/wiki/Networks-logbook#ei_tan_zvh31_con_medias_em---boosted_2) as the best representation so far of Mexican Ecosystem Integrity. We then carried out an spatial cross validation of this network.
+We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/ROBINProject/BayesianNetworks/wiki/Networks-logbook#ei_tan_zvh31_con_medias_em---boosted_2) as the best representation so far of Mexican Ecosystem Integrity. We did a selective elimination of nodes based on conceptual criteria. We also found that latitude was not relevant in this configuration so we eliminated it. This way we produced to further configurations labeled "A" and "B". We then carried out an spatial cross validation of these networks (data for this is in drop box in folder (_CrossValidation_data/Results_).
 
 
-### Summary of results per test
+### Candidate networks
 
 
 
-##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV1
+
+##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A
 
 ```javascript 
-{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV1":{
+{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_1_20150830.csv.csv",
+"Training_data_set": "train_20150830_sin_NA_Boosted.csv,
 "Results": [
-    {"Absolute error (rms)": "2.732"},
-    {"Error rate (%)": "38.97"},
-    {"Logarithmic loss": "1.062"},
-    {"Quadratic loss": "0.5222"},
-    {"Spherical payoff": "0.6804"}
+    {"Absolute error (rms)": "2.571"},
+    {"Error rate (%)": "35.57"},
+    {"Logarithmic loss": "0.9264"},
+    {"Quadratic loss": "0.4748"},
+    {"Spherical payoff": "0.7113"}
       ],
 "Variables (variance reduction) on zz_delt_vp": [
-    {"zz_delt_vp": "16.53"},
-    {"proporcion_agricultura": "0.3982"},
-    {"proporcion_pastizal": "0.3205"},
-    {"proporcion_bosques": "0.3186"},
-    {"proporcion_asentamientos": "0.2064"},
-    {"AlturaFusteLimpio_media": "0.07027"},
-    {"DiametroNormal_media": "0.06743"},
-    {"AlturaTotal_media": "0.06582"},
-    {"Gpp_1km_wetstd": "0.04183"},
-    {"prob_hojarasca": "0.02644"},
-    {"AlturaFusteLimpio_desvab": "0.02252"},
-    {"PsnNet_1km_drymean": "0.01827"},
-    {"AlturaTotal_desvest": "0.01221"},
-    {"PsnNet_1km_std": "0.008721"},
-    {"DiametroNormal_desvabs": "0.005702"},
-    {"DiametroNormal_desvest": "0.005311"},
-    {"PsnNet_1km_wetstd": "0.005134"},
-    {"PsnNet_1km_mean": "0.004559"},
-    {"PsnNet_1km_drystd": "0.00301"},
-    {"DiametroCopa_desvest": "0.002687"},
-    {"DiametroCopa_media": "0.001692"},
-    {"proporcion_matorrales": "0.001414"},
-    {"Gpp_1km_mean": "0.00132"},
-    {"ntree_fixed": "0.0006378"},
-    {"prob_arip_pie": "6.652e-05"},
-    {"prob_plaga": "3.497e-05"},
+    {"zz_delt_vp": "24.56"},
+    {"proporcion_pastizal": "0.9815"},
+    {"proporcion_agricultura": "0.804"},
+    {"proporcion_asentamientos": "0.228"},
+    {"DiametroNormal_media": "0.1448"},
+    {"proporcion_bosques": "0.1431"},
+    {"proporcion_matorrales": "0.1373"},
+    {"AlturaFusteLimpio_media": "0.1333"},
+    {"AlturaTotal_media": "0.1294"},
+    {"AlturaFusteLimpio_desvab": "0.06362"},
+    {"Gpp_1km_wetstd": "0.05883"},
+    {"AlturaTotal_desvest": "0.04099"},
+    {"PsnNet_1km_drymean": "0.03056"},
+    {"DiametroNormal_desvabs": "0.02718"},
+    {"DiametroNormal_desvest": "0.02629"},
+    {"prob_hojarasca": "0.02098"},
+    {"DiametroCopa_desvest": "0.01987"},
+    {"DiametroCopa_media": "0.01633"},
+    {"ntree_fixed": "0.009229"},
+    {"PsnNet_1km_mean": "0.005015"},
+    {"PsnNet_1km_std": "0.003296"},
+    {"PsnNet_1km_drystd": "0.002"},
+    {"prob_arip_pie": "0.001878"},
+    {"PsnNet_1km_wetstd": "0.001847"},
+    {"prob_plaga": "0.0003818"},
+    {"Gpp_1km_mean": "0.0002273"},
     {"zvh_31": "0"},
-    {"latitude": "0"},
     {"dem30_sd1000": "0"},
     {"dem30_mean1000": "0"},
     {"dem30_mean1000": "0"}
@@ -56,48 +56,100 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```
 
 
-##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV10
+##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_B
 
 ```javascript 
-{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV10":{
+{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_10_20150830.csv.csv",
+"Training_data_set": "train_20150830_sin_NA_Boosted.csv,
 "Results": [
-    {"Absolute error (rms)": "3.841"},
-    {"Error rate (%)": "63.66"},
-    {"Logarithmic loss": "7.421"},
-    {"Quadratic loss": "0.938"},
-    {"Spherical payoff": "0.4255"}
+    {"Absolute error (rms)": "2.69"},
+    {"Error rate (%)": "40.26"},
+    {"Logarithmic loss": "1.01"},
+    {"Quadratic loss": "0.5216"},
+    {"Spherical payoff": "0.6765"}
       ],
 "Variables (variance reduction) on zz_delt_vp": [
-    {"zz_delt_vp": "20.52"},
-    {"proporcion_pastizal": "0.6785"},
-    {"proporcion_agricultura": "0.56"},
-    {"proporcion_asentamientos": "0.2216"},
-    {"proporcion_bosques": "0.1968"},
-    {"AlturaTotal_media": "0.1305"},
-    {"AlturaFusteLimpio_media": "0.1275"},
-    {"DiametroNormal_media": "0.1029"},
-    {"AlturaFusteLimpio_desvab": "0.06259"},
-    {"PsnNet_1km_drymean": "0.05974"},
-    {"prob_hojarasca": "0.05263"},
-    {"Gpp_1km_wetstd": "0.04996"},
-    {"AlturaTotal_desvest": "0.03764"},
-    {"proporcion_matorrales": "0.02448"},
-    {"DiametroNormal_desvabs": "0.02392"},
-    {"DiametroNormal_desvest": "0.02305"},
-    {"DiametroCopa_desvest": "0.01708"},
-    {"DiametroCopa_media": "0.01387"},
-    {"PsnNet_1km_mean": "0.01166"},
-    {"PsnNet_1km_std": "0.01036"},
-    {"ntree_fixed": "0.008186"},
-    {"PsnNet_1km_wetstd": "0.006133"},
-    {"PsnNet_1km_drystd": "0.006045"},
-    {"Gpp_1km_mean": "0.002262"},
-    {"prob_arip_pie": "0.001776"},
-    {"prob_plaga": "0.0003448"},
+    {"zz_delt_vp": "17.3"},
+    {"proporcion_bosques": "0.4716"},
+    {"proporcion_asentamientos": "0.2847"},
+    {"proporcion_pastizal": "0.2561"},
+    {"proporcion_agricultura": "0.2557"},
+    {"AlturaFusteLimpio_media": "0.09525"},
+    {"Gpp_1km_wetstd": "0.04871"},
+    {"AlturaFusteLimpio_desvab": "0.03795"},
+    {"prob_hojarasca": "0.03123"},
+    {"AlturaTotal_desvest": "0.0227"},
+    {"PsnNet_1km_drymean": "0.01589"},
+    {"DiametroNormal_desvabs": "0.01423"},
+    {"DiametroNormal_desvest": "0.0137"},
+    {"PsnNet_1km_std": "0.01142"},
+    {"DiametroCopa_desvest": "0.01022"},
+    {"DiametroCopa_media": "0.008365"},
+    {"PsnNet_1km_wetstd": "0.00685"},
+    {"ntree_fixed": "0.005116"},
+    {"PsnNet_1km_mean": "0.003735"},
+    {"proporcion_matorrales": "0.003018"},
+    {"PsnNet_1km_drystd": "0.002259"},
+    {"Gpp_1km_mean": "0.001923"},
+    {"prob_arip_pie": "0.001256"},
+    {"prob_plaga": "0.0002036"},
     {"zvh_31": "0"},
-    {"latitude": "0"},
+    {"dem30_sd1000": "0"},
+    {"dem30_mean1000": "0"},
+    {"dem30_mean1000": "0"}
+      ]
+ }
+}
+```
+
+
+### Summary of results per test
+
+
+
+
+##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV10_A
+
+```javascript 
+{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV10_A":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_10_20150830.csv,
+"Results": [
+    {"Absolute error (rms)": "3.865"},
+    {"Error rate (%)": "63.61"},
+    {"Logarithmic loss": "7.434"},
+    {"Quadratic loss": "0.9392"},
+    {"Spherical payoff": "0.4254"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "24.43"},
+    {"proporcion_pastizal": "1.017"},
+    {"proporcion_agricultura": "0.7545"},
+    {"proporcion_asentamientos": "0.2382"},
+    {"proporcion_bosques": "0.1642"},
+    {"DiametroNormal_media": "0.1511"},
+    {"AlturaFusteLimpio_media": "0.1469"},
+    {"proporcion_matorrales": "0.1342"},
+    {"AlturaTotal_media": "0.1316"},
+    {"AlturaFusteLimpio_desvab": "0.07257"},
+    {"Gpp_1km_wetstd": "0.05271"},
+    {"AlturaTotal_desvest": "0.04461"},
+    {"PsnNet_1km_drymean": "0.03276"},
+    {"DiametroNormal_desvabs": "0.02972"},
+    {"DiametroNormal_desvest": "0.02877"},
+    {"prob_hojarasca": "0.02792"},
+    {"DiametroCopa_desvest": "0.02219"},
+    {"DiametroCopa_media": "0.01837"},
+    {"ntree_fixed": "0.01125"},
+    {"PsnNet_1km_mean": "0.006087"},
+    {"PsnNet_1km_std": "0.00453"},
+    {"PsnNet_1km_drystd": "0.003338"},
+    {"PsnNet_1km_wetstd": "0.002617"},
+    {"prob_arip_pie": "0.002607"},
+    {"prob_plaga": "0.0004602"},
+    {"Gpp_1km_mean": "0.0003224"},
+    {"zvh_31": "0"},
     {"dem30_sd1000": "0"},
     {"dem30_mean1000": "0"},
     {"dem30_mean1000": "0"}
@@ -112,7 +164,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV10_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_10_20150830.csv.csv",
+"Training_data_set": "train_10_20150830.csv,
 "Results": [
     {"Absolute error (rms)": "3.649"},
     {"Error rate (%)": "62.58"},
@@ -155,12 +207,62 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```
 
 
+##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV1_A
+
+```javascript 
+{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV1_A":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_1_20150830.csv,
+"Results": [
+    {"Absolute error (rms)": "3.861"},
+    {"Error rate (%)": "63.85"},
+    {"Logarithmic loss": "7.798"},
+    {"Quadratic loss": "0.9554"},
+    {"Spherical payoff": "0.4187"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "25.12"},
+    {"proporcion_pastizal": "1.295"},
+    {"proporcion_agricultura": "1.147"},
+    {"proporcion_matorrales": "0.2779"},
+    {"proporcion_bosques": "0.2541"},
+    {"proporcion_asentamientos": "0.225"},
+    {"DiametroNormal_media": "0.1483"},
+    {"AlturaFusteLimpio_media": "0.1314"},
+    {"AlturaTotal_media": "0.1309"},
+    {"Gpp_1km_wetstd": "0.06342"},
+    {"AlturaFusteLimpio_desvab": "0.05883"},
+    {"AlturaTotal_desvest": "0.03628"},
+    {"PsnNet_1km_drymean": "0.03251"},
+    {"prob_hojarasca": "0.02346"},
+    {"DiametroNormal_desvabs": "0.02198"},
+    {"DiametroNormal_desvest": "0.02109"},
+    {"DiametroCopa_desvest": "0.01459"},
+    {"DiametroCopa_media": "0.01147"},
+    {"ntree_fixed": "0.005994"},
+    {"PsnNet_1km_mean": "0.004828"},
+    {"PsnNet_1km_std": "0.003912"},
+    {"PsnNet_1km_wetstd": "0.0022"},
+    {"PsnNet_1km_drystd": "0.001828"},
+    {"prob_arip_pie": "0.000951"},
+    {"Gpp_1km_mean": "0.0003106"},
+    {"prob_plaga": "0.0002789"},
+    {"zvh_31": "0"},
+    {"dem30_sd1000": "0"},
+    {"dem30_mean1000": "0"},
+    {"dem30_mean1000": "0"}
+      ]
+ }
+}
+```
+
+
 ##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV1_B
 
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV1_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_1_20150830.csv.csv",
+"Training_data_set": "train_1_20150830.csv,
 "Results": [
     {"Absolute error (rms)": "3.663"},
     {"Error rate (%)": "64.28"},
@@ -203,48 +305,47 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```
 
 
-##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV2
+##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV2_A
 
 ```javascript 
-{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV2":{
+{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV2_A":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_2_20150830.csv.csv",
+"Training_data_set": "train_2_20150830.csv,
 "Results": [
-    {"Absolute error (rms)": "3.761"},
+    {"Absolute error (rms)": "3.719"},
     {"Error rate (%)": "64.75"},
-    {"Logarithmic loss": "7.952"},
-    {"Quadratic loss": "0.9466"},
-    {"Spherical payoff": "0.4243"}
+    {"Logarithmic loss": "7.953"},
+    {"Quadratic loss": "0.9457"},
+    {"Spherical payoff": "0.4244"}
       ],
 "Variables (variance reduction) on zz_delt_vp": [
-    {"zz_delt_vp": "20.59"},
-    {"proporcion_pastizal": "0.7366"},
-    {"proporcion_agricultura": "0.5508"},
-    {"proporcion_asentamientos": "0.1942"},
-    {"proporcion_bosques": "0.1745"},
-    {"AlturaTotal_media": "0.1308"},
-    {"AlturaFusteLimpio_media": "0.1219"},
-    {"DiametroNormal_media": "0.09966"},
-    {"AlturaFusteLimpio_desvab": "0.06319"},
-    {"PsnNet_1km_drymean": "0.05933"},
-    {"Gpp_1km_wetstd": "0.05282"},
-    {"prob_hojarasca": "0.05171"},
-    {"AlturaTotal_desvest": "0.03966"},
-    {"proporcion_matorrales": "0.03711"},
-    {"DiametroNormal_desvabs": "0.02646"},
-    {"DiametroNormal_desvest": "0.02561"},
-    {"DiametroCopa_desvest": "0.01995"},
-    {"DiametroCopa_media": "0.0167"},
-    {"PsnNet_1km_mean": "0.01186"},
-    {"ntree_fixed": "0.01011"},
-    {"PsnNet_1km_std": "0.009307"},
-    {"PsnNet_1km_wetstd": "0.005538"},
-    {"PsnNet_1km_drystd": "0.005484"},
-    {"prob_arip_pie": "0.002411"},
-    {"Gpp_1km_mean": "0.001833"},
-    {"prob_plaga": "0.0003839"},
+    {"zz_delt_vp": "24.49"},
+    {"proporcion_pastizal": "1.046"},
+    {"proporcion_agricultura": "0.7679"},
+    {"proporcion_asentamientos": "0.2075"},
+    {"proporcion_bosques": "0.1532"},
+    {"DiametroNormal_media": "0.1491"},
+    {"AlturaTotal_media": "0.1331"},
+    {"proporcion_matorrales": "0.1279"},
+    {"AlturaFusteLimpio_media": "0.1247"},
+    {"AlturaFusteLimpio_desvab": "0.06086"},
+    {"Gpp_1km_wetstd": "0.06048"},
+    {"AlturaTotal_desvest": "0.0398"},
+    {"PsnNet_1km_drymean": "0.03019"},
+    {"DiametroNormal_desvabs": "0.02681"},
+    {"prob_hojarasca": "0.02636"},
+    {"DiametroNormal_desvest": "0.02597"},
+    {"DiametroCopa_desvest": "0.02002"},
+    {"DiametroCopa_media": "0.01664"},
+    {"ntree_fixed": "0.009505"},
+    {"PsnNet_1km_mean": "0.005452"},
+    {"PsnNet_1km_std": "0.004627"},
+    {"PsnNet_1km_wetstd": "0.002639"},
+    {"PsnNet_1km_drystd": "0.002585"},
+    {"prob_arip_pie": "0.002064"},
+    {"prob_plaga": "0.0003609"},
+    {"Gpp_1km_mean": "0.0003202"},
     {"zvh_31": "0"},
-    {"latitude": "0"},
     {"dem30_sd1000": "0"},
     {"dem30_mean1000": "0"},
     {"dem30_mean1000": "0"}
@@ -259,7 +360,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV2_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_2_20150830.csv.csv",
+"Training_data_set": "train_2_20150830.csv,
 "Results": [
     {"Absolute error (rms)": "3.589"},
     {"Error rate (%)": "64.19"},
@@ -302,48 +403,47 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```
 
 
-##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV3
+##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV3_A
 
 ```javascript 
-{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV3":{
+{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV3_A":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_3_20150830.csv.csv",
+"Training_data_set": "train_3_20150830.csv,
 "Results": [
-    {"Absolute error (rms)": "3.766"},
-    {"Error rate (%)": "63.54"},
-    {"Logarithmic loss": "7.494"},
-    {"Quadratic loss": "0.9372"},
-    {"Spherical payoff": "0.4291"}
+    {"Absolute error (rms)": "3.774"},
+    {"Error rate (%)": "63.68"},
+    {"Logarithmic loss": "7.482"},
+    {"Quadratic loss": "0.9377"},
+    {"Spherical payoff": "0.4281"}
       ],
 "Variables (variance reduction) on zz_delt_vp": [
-    {"zz_delt_vp": "23.81"},
-    {"proporcion_pastizal": "0.6639"},
-    {"proporcion_agricultura": "0.5525"},
-    {"proporcion_asentamientos": "0.2231"},
-    {"proporcion_bosques": "0.1686"},
-    {"AlturaFusteLimpio_media": "0.1386"},
-    {"AlturaTotal_media": "0.1261"},
-    {"DiametroNormal_media": "0.09801"},
-    {"Gpp_1km_wetstd": "0.05589"},
-    {"AlturaFusteLimpio_desvab": "0.04921"},
-    {"PsnNet_1km_drymean": "0.03033"},
-    {"AlturaTotal_desvest": "0.02705"},
-    {"proporcion_matorrales": "0.02638"},
-    {"prob_hojarasca": "0.02624"},
-    {"DiametroNormal_desvabs": "0.01685"},
-    {"DiametroNormal_desvest": "0.01625"},
-    {"DiametroCopa_desvest": "0.01266"},
-    {"DiametroCopa_media": "0.01064"},
-    {"PsnNet_1km_std": "0.008462"},
-    {"PsnNet_1km_mean": "0.008004"},
-    {"ntree_fixed": "0.007532"},
-    {"PsnNet_1km_wetstd": "0.004971"},
-    {"PsnNet_1km_drystd": "0.004297"},
-    {"prob_arip_pie": "0.002293"},
-    {"Gpp_1km_mean": "0.0007759"},
-    {"prob_plaga": "0.0002774"},
+    {"zz_delt_vp": "30.93"},
+    {"proporcion_pastizal": "1.098"},
+    {"proporcion_agricultura": "0.8488"},
+    {"proporcion_asentamientos": "0.236"},
+    {"AlturaTotal_media": "0.1974"},
+    {"proporcion_matorrales": "0.1814"},
+    {"DiametroNormal_media": "0.1808"},
+    {"AlturaFusteLimpio_media": "0.1805"},
+    {"proporcion_bosques": "0.1601"},
+    {"Gpp_1km_wetstd": "0.0841"},
+    {"AlturaFusteLimpio_desvab": "0.0783"},
+    {"AlturaTotal_desvest": "0.04693"},
+    {"PsnNet_1km_drymean": "0.04654"},
+    {"DiametroNormal_desvabs": "0.03372"},
+    {"DiametroNormal_desvest": "0.0329"},
+    {"DiametroCopa_desvest": "0.02767"},
+    {"DiametroCopa_media": "0.02393"},
+    {"prob_hojarasca": "0.02084"},
+    {"ntree_fixed": "0.01732"},
+    {"PsnNet_1km_mean": "0.01038"},
+    {"prob_arip_pie": "0.005114"},
+    {"PsnNet_1km_drystd": "0.004745"},
+    {"PsnNet_1km_std": "0.003305"},
+    {"PsnNet_1km_wetstd": "0.001858"},
+    {"prob_plaga": "0.0006669"},
+    {"Gpp_1km_mean": "9.906e-05"},
     {"zvh_31": "0"},
-    {"latitude": "0"},
     {"dem30_sd1000": "0"},
     {"dem30_mean1000": "0"},
     {"dem30_mean1000": "0"}
@@ -358,7 +458,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV3_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_3_20150830.csv.csv",
+"Training_data_set": "train_3_20150830.csv,
 "Results": [
     {"Absolute error (rms)": "3.583"},
     {"Error rate (%)": "62.79"},
@@ -401,48 +501,47 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```
 
 
-##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV4
+##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV4_A
 
 ```javascript 
-{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV4":{
+{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV4_A":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_4_20150830.csv.csv",
+"Training_data_set": "train_4_20150830.csv,
 "Results": [
-    {"Absolute error (rms)": "3.717"},
-    {"Error rate (%)": "64.17"},
-    {"Logarithmic loss": "7.94"},
-    {"Quadratic loss": "0.9509"},
-    {"Spherical payoff": "0.4209"}
+    {"Absolute error (rms)": "3.699"},
+    {"Error rate (%)": "64.22"},
+    {"Logarithmic loss": "7.954"},
+    {"Quadratic loss": "0.9528"},
+    {"Spherical payoff": "0.4206"}
       ],
 "Variables (variance reduction) on zz_delt_vp": [
-    {"zz_delt_vp": "27.32"},
-    {"proporcion_agricultura": "1.444"},
-    {"proporcion_pastizal": "1.332"},
-    {"proporcion_matorrales": "0.3489"},
-    {"proporcion_asentamientos": "0.25"},
-    {"proporcion_bosques": "0.2275"},
-    {"AlturaTotal_media": "0.16"},
-    {"DiametroNormal_media": "0.1317"},
-    {"AlturaFusteLimpio_media": "0.1085"},
-    {"Gpp_1km_wetstd": "0.07604"},
-    {"AlturaFusteLimpio_desvab": "0.05267"},
-    {"PsnNet_1km_drymean": "0.03521"},
-    {"AlturaTotal_desvest": "0.034"},
-    {"prob_hojarasca": "0.02478"},
-    {"DiametroNormal_desvabs": "0.02318"},
-    {"DiametroNormal_desvest": "0.0225"},
-    {"DiametroCopa_desvest": "0.01765"},
-    {"DiametroCopa_media": "0.01489"},
-    {"PsnNet_1km_mean": "0.01057"},
-    {"ntree_fixed": "0.008581"},
-    {"PsnNet_1km_std": "0.006755"},
-    {"PsnNet_1km_drystd": "0.0066"},
-    {"PsnNet_1km_wetstd": "0.003906"},
-    {"prob_arip_pie": "0.001961"},
-    {"Gpp_1km_mean": "0.0005139"},
-    {"prob_plaga": "0.0003399"},
+    {"zz_delt_vp": "31.27"},
+    {"proporcion_pastizal": "2.234"},
+    {"proporcion_agricultura": "2.14"},
+    {"proporcion_matorrales": "0.741"},
+    {"proporcion_bosques": "0.6227"},
+    {"proporcion_asentamientos": "0.268"},
+    {"AlturaTotal_media": "0.216"},
+    {"DiametroNormal_media": "0.2142"},
+    {"AlturaFusteLimpio_media": "0.1836"},
+    {"AlturaFusteLimpio_desvab": "0.1034"},
+    {"Gpp_1km_wetstd": "0.09808"},
+    {"AlturaTotal_desvest": "0.06947"},
+    {"DiametroNormal_desvabs": "0.04984"},
+    {"DiametroNormal_desvest": "0.04858"},
+    {"PsnNet_1km_drymean": "0.04728"},
+    {"DiametroCopa_desvest": "0.03892"},
+    {"DiametroCopa_media": "0.0331"},
+    {"prob_hojarasca": "0.02503"},
+    {"ntree_fixed": "0.01905"},
+    {"PsnNet_1km_mean": "0.01309"},
+    {"PsnNet_1km_drystd": "0.005758"},
+    {"prob_arip_pie": "0.003959"},
+    {"PsnNet_1km_std": "0.002886"},
+    {"PsnNet_1km_wetstd": "0.001612"},
+    {"prob_plaga": "0.0008012"},
+    {"Gpp_1km_mean": "0.0002213"},
     {"zvh_31": "0"},
-    {"latitude": "0"},
     {"dem30_sd1000": "0"},
     {"dem30_mean1000": "0"},
     {"dem30_mean1000": "0"}
@@ -457,7 +556,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV4_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_4_20150830.csv.csv",
+"Training_data_set": "train_4_20150830.csv,
 "Results": [
     {"Absolute error (rms)": "3.657"},
     {"Error rate (%)": "63.56"},
@@ -500,48 +599,47 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```
 
 
-##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV5
+##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV5_A
 
 ```javascript 
-{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV5":{
+{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV5_A":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_5_20150830.csv.csv",
+"Training_data_set": "train_5_20150830.csv,
 "Results": [
-    {"Absolute error (rms)": "3.671"},
-    {"Error rate (%)": "62.95"},
-    {"Logarithmic loss": "7.747"},
-    {"Quadratic loss": "0.9409"},
-    {"Spherical payoff": "0.4278"}
+    {"Absolute error (rms)": "3.664"},
+    {"Error rate (%)": "62.81"},
+    {"Logarithmic loss": "7.748"},
+    {"Quadratic loss": "0.9403"},
+    {"Spherical payoff": "0.4287"}
       ],
 "Variables (variance reduction) on zz_delt_vp": [
-    {"zz_delt_vp": "19.23"},
-    {"proporcion_pastizal": "0.6154"},
-    {"proporcion_agricultura": "0.5705"},
-    {"proporcion_asentamientos": "0.2531"},
-    {"proporcion_bosques": "0.1824"},
-    {"AlturaTotal_media": "0.1049"},
-    {"AlturaFusteLimpio_media": "0.09832"},
-    {"DiametroNormal_media": "0.08511"},
-    {"Gpp_1km_wetstd": "0.0527"},
-    {"AlturaFusteLimpio_desvab": "0.04061"},
-    {"proporcion_matorrales": "0.03672"},
-    {"prob_hojarasca": "0.03527"},
-    {"PsnNet_1km_drymean": "0.02545"},
-    {"AlturaTotal_desvest": "0.02425"},
-    {"DiametroNormal_desvabs": "0.01442"},
-    {"DiametroNormal_desvest": "0.0138"},
-    {"PsnNet_1km_std": "0.01183"},
-    {"DiametroCopa_desvest": "0.009577"},
-    {"PsnNet_1km_mean": "0.008094"},
-    {"DiametroCopa_media": "0.007527"},
-    {"PsnNet_1km_wetstd": "0.006994"},
-    {"PsnNet_1km_drystd": "0.005039"},
-    {"ntree_fixed": "0.003955"},
-    {"Gpp_1km_mean": "0.001763"},
-    {"prob_arip_pie": "0.0008146"},
-    {"prob_plaga": "0.0001578"},
+    {"zz_delt_vp": "25.01"},
+    {"proporcion_pastizal": "1.36"},
+    {"proporcion_agricultura": "1.029"},
+    {"proporcion_bosques": "0.2751"},
+    {"proporcion_matorrales": "0.2393"},
+    {"proporcion_asentamientos": "0.2065"},
+    {"AlturaTotal_media": "0.1567"},
+    {"AlturaFusteLimpio_media": "0.1453"},
+    {"DiametroNormal_media": "0.1416"},
+    {"AlturaFusteLimpio_desvab": "0.07564"},
+    {"Gpp_1km_wetstd": "0.05717"},
+    {"AlturaTotal_desvest": "0.04962"},
+    {"DiametroNormal_desvabs": "0.03356"},
+    {"DiametroNormal_desvest": "0.03251"},
+    {"DiametroCopa_desvest": "0.02471"},
+    {"PsnNet_1km_drymean": "0.02235"},
+    {"prob_hojarasca": "0.02145"},
+    {"DiametroCopa_media": "0.02028"},
+    {"ntree_fixed": "0.0112"},
+    {"PsnNet_1km_std": "0.003641"},
+    {"PsnNet_1km_mean": "0.003535"},
+    {"prob_arip_pie": "0.002168"},
+    {"PsnNet_1km_wetstd": "0.002045"},
+    {"PsnNet_1km_drystd": "0.001373"},
+    {"prob_plaga": "0.0004634"},
+    {"Gpp_1km_mean": "0.0002716"},
     {"zvh_31": "0"},
-    {"latitude": "0"},
     {"dem30_sd1000": "0"},
     {"dem30_mean1000": "0"},
     {"dem30_mean1000": "0"}
@@ -556,7 +654,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV5_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_5_20150830.csv.csv",
+"Training_data_set": "train_5_20150830.csv,
 "Results": [
     {"Absolute error (rms)": "3.497"},
     {"Error rate (%)": "63.28"},
@@ -599,48 +697,47 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```
 
 
-##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV6
+##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV6_A
 
 ```javascript 
-{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV6":{
+{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV6_A":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_6_20150830.csv.csv",
+"Training_data_set": "train_6_20150830.csv,
 "Results": [
-    {"Absolute error (rms)": "3.819"},
-    {"Error rate (%)": "62.78"},
+    {"Absolute error (rms)": "3.875"},
+    {"Error rate (%)": "62.73"},
     {"Logarithmic loss": "INFINITY"},
-    {"Quadratic loss": "0.9347"},
-    {"Spherical payoff": "0.4329"}
+    {"Quadratic loss": "0.9335"},
+    {"Spherical payoff": "0.4325"}
       ],
 "Variables (variance reduction) on zz_delt_vp": [
-    {"zz_delt_vp": "35.68"},
-    {"proporcion_pastizal": "3.824"},
-    {"proporcion_agricultura": "2.756"},
-    {"proporcion_bosques": "1.748"},
-    {"proporcion_matorrales": "1.316"},
-    {"DiametroNormal_media": "0.3127"},
-    {"proporcion_asentamientos": "0.2492"},
-    {"AlturaFusteLimpio_media": "0.2156"},
-    {"AlturaTotal_media": "0.1976"},
-    {"AlturaFusteLimpio_desvab": "0.1133"},
-    {"PsnNet_1km_drymean": "0.08413"},
-    {"AlturaTotal_desvest": "0.08063"},
-    {"Gpp_1km_wetstd": "0.06947"},
-    {"DiametroNormal_desvabs": "0.06833"},
-    {"DiametroNormal_desvest": "0.06746"},
-    {"DiametroCopa_desvest": "0.0618"},
-    {"DiametroCopa_media": "0.0554"},
-    {"ntree_fixed": "0.04158"},
-    {"PsnNet_1km_mean": "0.03016"},
-    {"prob_hojarasca": "0.02436"},
-    {"prob_arip_pie": "0.01315"},
-    {"PsnNet_1km_drystd": "0.006713"},
-    {"PsnNet_1km_std": "0.003276"},
-    {"PsnNet_1km_wetstd": "0.001825"},
-    {"prob_plaga": "0.001414"},
-    {"Gpp_1km_mean": "0.0002732"},
+    {"zz_delt_vp": "25.21"},
+    {"proporcion_pastizal": "2.234"},
+    {"proporcion_agricultura": "1.65"},
+    {"proporcion_bosques": "0.6122"},
+    {"proporcion_matorrales": "0.5786"},
+    {"proporcion_asentamientos": "0.2478"},
+    {"DiametroNormal_media": "0.2387"},
+    {"AlturaFusteLimpio_media": "0.1647"},
+    {"AlturaTotal_media": "0.1242"},
+    {"AlturaFusteLimpio_desvab": "0.08444"},
+    {"AlturaTotal_desvest": "0.05651"},
+    {"Gpp_1km_wetstd": "0.05421"},
+    {"DiametroNormal_desvabs": "0.04313"},
+    {"DiametroNormal_desvest": "0.04223"},
+    {"DiametroCopa_desvest": "0.03627"},
+    {"PsnNet_1km_drymean": "0.03463"},
+    {"DiametroCopa_media": "0.03167"},
+    {"ntree_fixed": "0.02121"},
+    {"prob_hojarasca": "0.01549"},
+    {"PsnNet_1km_mean": "0.008415"},
+    {"prob_arip_pie": "0.005969"},
+    {"PsnNet_1km_drystd": "0.001503"},
+    {"Gpp_1km_mean": "0.001091"},
+    {"prob_plaga": "0.0007694"},
+    {"PsnNet_1km_std": "0.0003492"},
+    {"PsnNet_1km_wetstd": "0.0001554"},
     {"zvh_31": "0"},
-    {"latitude": "0"},
     {"dem30_sd1000": "0"},
     {"dem30_mean1000": "0"},
     {"dem30_mean1000": "0"}
@@ -655,7 +752,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV6_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_6_20150830.csv.csv",
+"Training_data_set": "train_6_20150830.csv,
 "Results": [
     {"Absolute error (rms)": "3.603"},
     {"Error rate (%)": "62.35"},
@@ -698,48 +795,47 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```
 
 
-##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV7
+##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV7_A
 
 ```javascript 
-{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV7":{
+{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV7_A":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_7_20150830.csv.csv",
+"Training_data_set": "train_7_20150830.csv,
 "Results": [
-    {"Absolute error (rms)": "3.774"},
-    {"Error rate (%)": "63.99"},
-    {"Logarithmic loss": "7.463"},
-    {"Quadratic loss": "0.954"},
-    {"Spherical payoff": "0.4196"}
+    {"Absolute error (rms)": "3.792"},
+    {"Error rate (%)": "63.76"},
+    {"Logarithmic loss": "7.459"},
+    {"Quadratic loss": "0.9524"},
+    {"Spherical payoff": "0.421"}
       ],
 "Variables (variance reduction) on zz_delt_vp": [
-    {"zz_delt_vp": "20.35"},
-    {"proporcion_agricultura": "0.4212"},
-    {"proporcion_pastizal": "0.4116"},
-    {"proporcion_asentamientos": "0.2239"},
-    {"proporcion_bosques": "0.22"},
-    {"AlturaTotal_media": "0.1217"},
-    {"DiametroNormal_media": "0.1166"},
-    {"AlturaFusteLimpio_media": "0.104"},
-    {"AlturaFusteLimpio_desvab": "0.05352"},
-    {"Gpp_1km_wetstd": "0.05043"},
-    {"PsnNet_1km_drymean": "0.0382"},
-    {"AlturaTotal_desvest": "0.03242"},
-    {"prob_hojarasca": "0.02843"},
-    {"DiametroNormal_desvabs": "0.01889"},
-    {"DiametroNormal_desvest": "0.01803"},
-    {"DiametroCopa_desvest": "0.01176"},
-    {"proporcion_matorrales": "0.009319"},
-    {"DiametroCopa_media": "0.008948"},
-    {"PsnNet_1km_mean": "0.007449"},
-    {"PsnNet_1km_std": "0.00529"},
-    {"ntree_fixed": "0.00467"},
-    {"PsnNet_1km_drystd": "0.003206"},
-    {"PsnNet_1km_wetstd": "0.003019"},
-    {"Gpp_1km_mean": "0.001694"},
-    {"prob_arip_pie": "0.0006845"},
-    {"prob_plaga": "0.0002256"},
+    {"zz_delt_vp": "30.94"},
+    {"proporcion_pastizal": "1.137"},
+    {"proporcion_agricultura": "0.9259"},
+    {"DiametroNormal_media": "0.2453"},
+    {"proporcion_asentamientos": "0.2389"},
+    {"proporcion_matorrales": "0.1925"},
+    {"AlturaTotal_media": "0.1803"},
+    {"proporcion_bosques": "0.1393"},
+    {"AlturaFusteLimpio_media": "0.1352"},
+    {"Gpp_1km_wetstd": "0.08458"},
+    {"AlturaFusteLimpio_desvab": "0.06474"},
+    {"PsnNet_1km_drymean": "0.04369"},
+    {"AlturaTotal_desvest": "0.04335"},
+    {"DiametroNormal_desvabs": "0.02986"},
+    {"DiametroNormal_desvest": "0.02897"},
+    {"DiametroCopa_desvest": "0.02217"},
+    {"DiametroCopa_media": "0.01836"},
+    {"prob_hojarasca": "0.01649"},
+    {"ntree_fixed": "0.01035"},
+    {"PsnNet_1km_mean": "0.009511"},
+    {"PsnNet_1km_drystd": "0.004386"},
+    {"PsnNet_1km_std": "0.002245"},
+    {"prob_arip_pie": "0.00194"},
+    {"PsnNet_1km_wetstd": "0.00112"},
+    {"prob_plaga": "0.0004418"},
+    {"Gpp_1km_mean": "0.0004299"},
     {"zvh_31": "0"},
-    {"latitude": "0"},
     {"dem30_sd1000": "0"},
     {"dem30_mean1000": "0"},
     {"dem30_mean1000": "0"}
@@ -754,7 +850,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV7_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_7_20150830.csv.csv",
+"Training_data_set": "train_7_20150830.csv,
 "Results": [
     {"Absolute error (rms)": "3.683"},
     {"Error rate (%)": "63.57"},
@@ -797,48 +893,47 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```
 
 
-##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV8
+##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV8_A
 
 ```javascript 
-{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV8":{
+{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV8_A":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_8_20150830.csv.csv",
+"Training_data_set": "train_8_20150830.csv,
 "Results": [
-    {"Absolute error (rms)": "3.76"},
+    {"Absolute error (rms)": "3.759"},
     {"Error rate (%)": "63.56"},
-    {"Logarithmic loss": "7.431"},
-    {"Quadratic loss": "0.9455"},
-    {"Spherical payoff": "0.4265"}
+    {"Logarithmic loss": "7.434"},
+    {"Quadratic loss": "0.9464"},
+    {"Spherical payoff": "0.4267"}
       ],
 "Variables (variance reduction) on zz_delt_vp": [
-    {"zz_delt_vp": "27.5"},
-    {"proporcion_agricultura": "0.5761"},
-    {"proporcion_pastizal": "0.4579"},
-    {"proporcion_asentamientos": "0.4314"},
-    {"proporcion_bosques": "0.3641"},
-    {"AlturaTotal_media": "0.1248"},
-    {"AlturaFusteLimpio_media": "0.1073"},
-    {"DiametroNormal_media": "0.1051"},
-    {"proporcion_matorrales": "0.1019"},
-    {"Gpp_1km_wetstd": "0.07477"},
-    {"PsnNet_1km_drymean": "0.05795"},
-    {"prob_hojarasca": "0.03732"},
-    {"AlturaFusteLimpio_desvab": "0.01986"},
-    {"PsnNet_1km_std": "0.0147"},
-    {"PsnNet_1km_mean": "0.01467"},
-    {"AlturaTotal_desvest": "0.01176"},
-    {"PsnNet_1km_wetstd": "0.008719"},
-    {"PsnNet_1km_drystd": "0.00783"},
-    {"DiametroNormal_desvabs": "0.005735"},
-    {"DiametroNormal_desvest": "0.005379"},
-    {"DiametroCopa_desvest": "0.002761"},
-    {"Gpp_1km_mean": "0.002316"},
-    {"DiametroCopa_media": "0.00174"},
-    {"ntree_fixed": "0.001652"},
-    {"prob_arip_pie": "0.0006949"},
-    {"prob_plaga": "6.009e-05"},
+    {"zz_delt_vp": "31.14"},
+    {"proporcion_agricultura": "0.8691"},
+    {"proporcion_bosques": "0.7418"},
+    {"proporcion_asentamientos": "0.7391"},
+    {"proporcion_matorrales": "0.7228"},
+    {"proporcion_pastizal": "0.6404"},
+    {"AlturaFusteLimpio_media": "0.119"},
+    {"AlturaTotal_media": "0.1166"},
+    {"DiametroNormal_media": "0.1092"},
+    {"Gpp_1km_wetstd": "0.05466"},
+    {"prob_hojarasca": "0.04957"},
+    {"PsnNet_1km_drymean": "0.04833"},
+    {"AlturaFusteLimpio_desvab": "0.02928"},
+    {"AlturaTotal_desvest": "0.01722"},
+    {"DiametroNormal_desvabs": "0.008272"},
+    {"DiametroNormal_desvest": "0.007742"},
+    {"PsnNet_1km_mean": "0.007099"},
+    {"PsnNet_1km_std": "0.005776"},
+    {"DiametroCopa_desvest": "0.003853"},
+    {"PsnNet_1km_wetstd": "0.003529"},
+    {"DiametroCopa_media": "0.002359"},
+    {"ntree_fixed": "0.002192"},
+    {"PsnNet_1km_drystd": "0.001807"},
+    {"Gpp_1km_mean": "0.001476"},
+    {"prob_arip_pie": "0.000924"},
+    {"prob_plaga": "7.985e-05"},
     {"zvh_31": "0"},
-    {"latitude": "0"},
     {"dem30_sd1000": "0"},
     {"dem30_mean1000": "0"},
     {"dem30_mean1000": "0"}
@@ -853,7 +948,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV8_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_8_20150830.csv.csv",
+"Training_data_set": "train_8_20150830.csv,
 "Results": [
     {"Absolute error (rms)": "3.656"},
     {"Error rate (%)": "63.98"},
@@ -896,48 +991,47 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```
 
 
-##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV9
+##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV9_A
 
 ```javascript 
-{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV9":{
+{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV9_A":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_9_20150830.csv.csv",
+"Training_data_set": "train_9_20150830.csv,
 "Results": [
-    {"Absolute error (rms)": "3.854"},
-    {"Error rate (%)": "65.26"},
-    {"Logarithmic loss": "7.729"},
+    {"Absolute error (rms)": "3.849"},
+    {"Error rate (%)": "65.4"},
+    {"Logarithmic loss": "7.732"},
     {"Quadratic loss": "0.9706"},
-    {"Spherical payoff": "0.4099"}
+    {"Spherical payoff": "0.4094"}
       ],
 "Variables (variance reduction) on zz_delt_vp": [
-    {"zz_delt_vp": "20.26"},
-    {"proporcion_agricultura": "0.6191"},
-    {"proporcion_pastizal": "0.5222"},
-    {"proporcion_asentamientos": "0.2189"},
-    {"proporcion_bosques": "0.1652"},
-    {"AlturaTotal_media": "0.08186"},
-    {"DiametroNormal_media": "0.0674"},
-    {"AlturaFusteLimpio_media": "0.06543"},
-    {"Gpp_1km_wetstd": "0.06114"},
-    {"prob_hojarasca": "0.05301"},
-    {"PsnNet_1km_drymean": "0.04817"},
-    {"AlturaFusteLimpio_desvab": "0.03232"},
-    {"proporcion_matorrales": "0.02555"},
-    {"AlturaTotal_desvest": "0.02088"},
-    {"PsnNet_1km_std": "0.01492"},
-    {"DiametroNormal_desvabs": "0.0148"},
-    {"DiametroNormal_desvest": "0.01441"},
-    {"PsnNet_1km_mean": "0.01272"},
-    {"DiametroCopa_desvest": "0.01179"},
-    {"DiametroCopa_media": "0.01008"},
-    {"PsnNet_1km_wetstd": "0.008929"},
-    {"PsnNet_1km_drystd": "0.008236"},
-    {"ntree_fixed": "0.006354"},
-    {"Gpp_1km_mean": "0.002294"},
-    {"prob_arip_pie": "0.001601"},
-    {"prob_plaga": "0.0002449"},
+    {"zz_delt_vp": "24.32"},
+    {"proporcion_pastizal": "0.8296"},
+    {"proporcion_agricultura": "0.8176"},
+    {"proporcion_asentamientos": "0.2343"},
+    {"proporcion_bosques": "0.1578"},
+    {"proporcion_matorrales": "0.1297"},
+    {"DiametroNormal_media": "0.1061"},
+    {"AlturaTotal_media": "0.08139"},
+    {"AlturaFusteLimpio_media": "0.07672"},
+    {"Gpp_1km_wetstd": "0.0634"},
+    {"AlturaFusteLimpio_desvab": "0.03626"},
+    {"PsnNet_1km_drymean": "0.02754"},
+    {"AlturaTotal_desvest": "0.02516"},
+    {"prob_hojarasca": "0.02279"},
+    {"DiametroNormal_desvabs": "0.01899"},
+    {"DiametroNormal_desvest": "0.01858"},
+    {"DiametroCopa_desvest": "0.01563"},
+    {"DiametroCopa_media": "0.0135"},
+    {"ntree_fixed": "0.008467"},
+    {"PsnNet_1km_mean": "0.004976"},
+    {"PsnNet_1km_std": "0.004733"},
+    {"PsnNet_1km_wetstd": "0.002736"},
+    {"PsnNet_1km_drystd": "0.002287"},
+    {"prob_arip_pie": "0.002067"},
+    {"prob_plaga": "0.0003296"},
+    {"Gpp_1km_mean": "0.0001574"},
     {"zvh_31": "0"},
-    {"latitude": "0"},
     {"dem30_sd1000": "0"},
     {"dem30_mean1000": "0"},
     {"dem30_mean1000": "0"}
@@ -952,7 +1046,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV9_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_9_20150830.csv.csv",
+"Training_data_set": "train_9_20150830.csv,
 "Results": [
     {"Absolute error (rms)": "3.705"},
     {"Error rate (%)": "64.84"},
