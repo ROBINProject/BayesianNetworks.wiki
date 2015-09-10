@@ -10,7 +10,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV1":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_1_20150830.csv.csv",
+"Training_data_set": "train_1_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "2.732"},
     {"Error rate (%)": "38.97"},
@@ -61,7 +61,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV10":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_10_20150830.csv.csv",
+"Training_data_set": "train_10_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.841"},
     {"Error rate (%)": "63.66"},
@@ -112,7 +112,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV10_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_10_20150830.csv.csv",
+"Training_data_set": "train_10_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.649"},
     {"Error rate (%)": "62.58"},
@@ -160,7 +160,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV1_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_1_20150830.csv.csv",
+"Training_data_set": "train_1_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.663"},
     {"Error rate (%)": "64.28"},
@@ -208,7 +208,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV2":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_2_20150830.csv.csv",
+"Training_data_set": "train_2_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.761"},
     {"Error rate (%)": "64.75"},
@@ -259,7 +259,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV2_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_2_20150830.csv.csv",
+"Training_data_set": "train_2_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.589"},
     {"Error rate (%)": "64.19"},
@@ -307,7 +307,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV3":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_3_20150830.csv.csv",
+"Training_data_set": "train_3_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.766"},
     {"Error rate (%)": "63.54"},
@@ -358,7 +358,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV3_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_3_20150830.csv.csv",
+"Training_data_set": "train_3_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.583"},
     {"Error rate (%)": "62.79"},
@@ -406,7 +406,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV4":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_4_20150830.csv.csv",
+"Training_data_set": "train_4_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.717"},
     {"Error rate (%)": "64.17"},
@@ -457,7 +457,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV4_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_4_20150830.csv.csv",
+"Training_data_set": "train_4_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.657"},
     {"Error rate (%)": "63.56"},
@@ -505,7 +505,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV5":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_5_20150830.csv.csv",
+"Training_data_set": "train_5_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.671"},
     {"Error rate (%)": "62.95"},
@@ -556,7 +556,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV5_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_5_20150830.csv.csv",
+"Training_data_set": "train_5_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.497"},
     {"Error rate (%)": "63.28"},
@@ -604,7 +604,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV6":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_6_20150830.csv.csv",
+"Training_data_set": "train_6_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.819"},
     {"Error rate (%)": "62.78"},
@@ -655,7 +655,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV6_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_6_20150830.csv.csv",
+"Training_data_set": "train_6_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.603"},
     {"Error rate (%)": "62.35"},
@@ -703,7 +703,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV7":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_7_20150830.csv.csv",
+"Training_data_set": "train_7_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.774"},
     {"Error rate (%)": "63.99"},
@@ -754,7 +754,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV7_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_7_20150830.csv.csv",
+"Training_data_set": "train_7_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.683"},
     {"Error rate (%)": "63.57"},
@@ -802,7 +802,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV8":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_8_20150830.csv.csv",
+"Training_data_set": "train_8_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.76"},
     {"Error rate (%)": "63.56"},
@@ -853,7 +853,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV8_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_8_20150830.csv.csv",
+"Training_data_set": "train_8_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.656"},
     {"Error rate (%)": "63.98"},
@@ -901,7 +901,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV9":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_9_20150830.csv.csv",
+"Training_data_set": "train_9_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.854"},
     {"Error rate (%)": "65.26"},
@@ -952,7 +952,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV9_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "test_9_20150830.csv.csv",
+"Training_data_set": "train_9_20150830.csv.csv",
 "Results": [
     {"Absolute error (rms)": "3.705"},
     {"Error rate (%)": "64.84"},
