@@ -66,7 +66,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
-"Training_data_set": "train_20150830_sin_NA_Boosted.csv"",
+"Training_data_set": "train_20150830_sin_NA_Boosted.csv",
 "Results": [
     {"Absolute error (rms)": "2.69"},
     {"Error rate (%)": "40.26"},
