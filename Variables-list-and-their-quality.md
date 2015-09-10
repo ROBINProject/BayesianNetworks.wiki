@@ -18,14 +18,51 @@ We are using variables derived from ground measurements (INFyS) and from remote 
 
 # Context variables
 
-In the following sections we detail the specifics of each INFyS variable and then we present a summary of the general quality of our wall to wall products.
-
-# Instrumental variables
-
 ## Holdridge life zones
 
 ### zvh_31
 
+|id|Holdridge life zones|
+|---|:---:|
+|1|Desierto alvar [Templado - Lluvioso]|
+|2|Desierto alvar [Templado - Muy Lluvioso]|
+|3|Desierto alvar [Cálido - Muy Lluvioso]|
+|4|Desierto Templado Cálido [Templado - Seco]|
+|5|Desierto Subtropical [Cálido - Seco]|
+|6|Tundra Húmeda subalpina [Templado - Lluvioso]|
+|7|Tundra Húmeda alpina [Templado - Subhúmedo]|
+|8|Estepa Espinosa prermontana [Templado - Seco]|
+|9|Estepa montana [Templado - Seco]|
+|10|Matorral Desértico [Cálido - Seco]|
+|11|Matorral Desértico premontano [Cálido - Seco]|
+|12|Matorral Desértico montano bajo [Templado - Seco]|
+|13|Bosque Espinoso [Cálido - Seco]|
+|14|Bosque Muy Seco [Cálido - Subhúmedo]|
+|15|Bosque Seco premontano [Cálido - Subhúmedo]|
+|16|Bosque Seco montano bajo [Templado - Subhúmedo]|
+|17|Bosque Subhúmedo [Cálido - Lluvioso]|
+|18|Bosque Subhúmedo premontano [Cálido - Lluvioso]|
+|19|Bosque Subhúmedo montano [Templado - Subhúmedo]|
+|20|Bosque Subhúmedo subalpino [Templado - Seco]|
+|21|Bosque Subhúmedo subalpino [Templado - Subhúmedo]|
+|22|Bosque Húmedo premontano [Cálido - Lluvioso]|
+|23|Bosque Húmedo montano bajo [Templado - Lluvioso]|
+|24|Bosque Húmedo montano [Templado - Lluvioso]|
+|25|Bosque Húmedo subalpino [Templado - Lluvioso]|
+|26|Bosque Lluvioso [Cálido - Muy Lluvioso]|
+|27|Bosque Lluvioso premontano [Cálido - Muy Lluvioso]|
+|28|Bosque Lluvioso montano bajo [Cálido - Muy Lluvioso]|
+|29|Bosque Lluvioso montano bajo [Templado - Muy Lluvioso]|
+|30|Bosque Lluvioso montano [Cálido - Muy Lluvioso]|
+|31|Bosque Lluvioso montano [Templado - Muy Lluvioso]|
+
+
+
+# Instrumental variables
+
+In this sections we detail the specifics of each INFyS variable.  All of them were sampled in conglomerates of the national inventory grid. To produce a map of these variables over Mexican territory we did an extrapolation modelling using random forests and cubist....   In the table we present a summary of the general quality of our wall to wall products  **TODO: JULS**  
+
+ 
 ## Quality
 
 |<sub>Variable|<sub>correlation (o-e)|<sub>rootMSE (o-e)|<sub>averageAbsError (o-e)|<sub>mean_of_variable|
