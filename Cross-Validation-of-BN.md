@@ -65,6 +65,9 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 
 ![Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_B](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_B.png)
 
+
+![Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_B_net](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_B_net.png)
+
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_B":{
 "Description": "Poner aquí la descripción del modelo en cuestión",
