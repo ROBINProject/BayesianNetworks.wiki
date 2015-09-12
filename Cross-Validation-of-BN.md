@@ -5,9 +5,14 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 
 ##### naiveA_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A
 
+![naiveA_Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_A](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/naiveA_Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_A.png)
+
+![naiveA_Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_A](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/naiveA_Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_A_net.png)
+
+
 ```javascript 
 {"naiveA_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A":{
-"Description": "Poner aquí la descripción del modelo en cuestión",
+"Description": "Almost fully NAIVE except for the preconditioning on zz_delt_vp",
 "Training_data_set": "train_20150830_sin_NA_Boosted.csv",
 "Results": [
     {"Absolute error (rms)": "4.886"},
@@ -55,9 +60,14 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 
 ##### naiveB_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A
 
+![naiveB_Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_A](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/naiveB_Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_A.png)
+
+![naiveB_Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_A](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/naiveB_Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_A_net.png)
+
+
 ```javascript 
 {"naiveB_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A":{
-"Description": "Poner aquí la descripción del modelo en cuestión",
+"Description": "Semi-NAIVE on three layers, preconditioning of zz_delt_vp and and context variables conditioning the instrumental variables",
 "Training_data_set": "train_20150830_sin_NA_Boosted.csv",
 "Results": [
     {"Absolute error (rms)": "3.086"},
