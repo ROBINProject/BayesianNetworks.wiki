@@ -3,9 +3,107 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 
 ### Candidate networks
 
+##### naiveA_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A
+
+```javascript 
+{"naiveA_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_20150830_sin_NA_Boosted.csv",
+"Results": [
+    {"Absolute error (rms)": "4.886"},
+    {"Error rate (%)": "68.91"},
+    {"Logarithmic loss": "3.933"},
+    {"Quadratic loss": "1.072"},
+    {"Spherical payoff": "0.3658"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "31.56"},
+    {"zvh_31": "9.708"},
+    {"dem30_mean1000": "7.969"},
+    {"PsnNet_1km_std": "7.822"},
+    {"PsnNet_1km_wetstd": "7.004"},
+    {"prob_plaga": "6.51"},
+    {"prob_hojarasca": "6.456"},
+    {"dem30_sd1000": "6.454"},
+    {"prob_arip_pie": "6.278"},
+    {"AlturaFusteLimpio_desvab": "6.247"},
+    {"PsnNet_1km_drymean": "5.633"},
+    {"Gpp_1km_wetstd": "5.48"},
+    {"Gpp_1km_mean": "4.908"},
+    {"PsnNet_1km_drystd": "3.931"},
+    {"DiametroCopa_media": "3.898"},
+    {"DiametroNormal_media": "3.662"},
+    {"PsnNet_1km_mean": "3.312"},
+    {"AlturaTotal_media": "3.153"},
+    {"DiametroCopa_desvest": "2.849"},
+    {"DiametroNormal_desvest": "2.737"},
+    {"DiametroNormal_desvabs": "2.656"},
+    {"AlturaFusteLimpio_media": "2.539"},
+    {"ntree_fixed": "2.444"},
+    {"AlturaTotal_desvest": "1.971"},
+    {"proporcion_pastizal": "1.907"},
+    {"proporcion_agricultura": "1.55"},
+    {"proporcion_matorrales": "0.5608"},
+    {"proporcion_bosques": "0.4866"},
+    {"proporcion_asentamientos": "0.2701"},
+    {"proporcion_asentamientos": "0.2701"}
+      ]
+ }
+}
+```
 
 
-##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A
+##### naiveB_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A
+
+```javascript 
+{"naiveB_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_20150830_sin_NA_Boosted.csv",
+"Results": [
+    {"Absolute error (rms)": "3.086"},
+    {"Error rate (%)": "41.15"},
+    {"Logarithmic loss": "1.695"},
+    {"Quadratic loss": "0.6148"},
+    {"Spherical payoff": "0.6398"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "16.07"},
+    {"proporcion_pastizal": "0.5267"},
+    {"proporcion_agricultura": "0.5076"},
+    {"AlturaFusteLimpio_media": "0.4095"},
+    {"DiametroNormal_media": "0.3896"},
+    {"DiametroNormal_desvest": "0.3639"},
+    {"DiametroCopa_media": "0.344"},
+    {"DiametroNormal_desvabs": "0.3318"},
+    {"AlturaTotal_desvest": "0.2843"},
+    {"AlturaFusteLimpio_desvab": "0.2522"},
+    {"AlturaTotal_media": "0.2483"},
+    {"proporcion_asentamientos": "0.2194"},
+    {"DiametroCopa_desvest": "0.2165"},
+    {"proporcion_bosques": "0.2117"},
+    {"Gpp_1km_wetstd": "0.1751"},
+    {"ntree_fixed": "0.1563"},
+    {"PsnNet_1km_drystd": "0.1176"},
+    {"PsnNet_1km_std": "0.1155"},
+    {"prob_arip_pie": "0.0983"},
+    {"PsnNet_1km_wetstd": "0.09487"},
+    {"prob_hojarasca": "0.07982"},
+    {"PsnNet_1km_mean": "0.07536"},
+    {"PsnNet_1km_drymean": "0.0542"},
+    {"Gpp_1km_mean": "0.0457"},
+    {"prob_plaga": "0.03473"},
+    {"proporcion_matorrales": "0.03169"},
+    {"zvh_31": "0"},
+    {"dem30_sd1000": "0"},
+    {"dem30_mean1000": "0"},
+    {"dem30_mean1000": "0"}
+      ]
+ }
+}
+```
+
+
+##### Network variant A
 
 ![Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_A.png)
 
@@ -59,7 +157,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```
 
 
-##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_B
+##### Network variant B
 
 
 ![Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_B](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_B.png)
@@ -69,7 +167,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_B":{
-"Description": "Poner aquí la descripción del modelo en cuestión",
+"Description": "Variations from Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2 by deleting links and nodes",
 "Training_data_set": "train_20150830_sin_NA_Boosted.csv",
 "Results": [
     {"Absolute error (rms)": "2.69"},
@@ -113,7 +211,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```
 
 
-##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_C
+##### Network variant C
 
 
 ![Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_C](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_C.png)
@@ -125,7 +223,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 
 ```javascript 
 {"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_C":{
-"Description": "Poner aquí la descripción del modelo en cuestión",
+"Description": "Variations from Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2 by deleting links and nodes",
 "Training_data_set": "train_20150830_sin_NA_Boosted.csv",
 "Results": [
     {"Absolute error (rms)": "2.689"},
@@ -173,7 +271,1012 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 
 ## Summary of results per test
 
+### Network naive_A
+
+##### naiveA_CV1_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveA_CV1_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_1_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "4.89"},
+    {"Error rate (%)": "71.03"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "1.124"},
+    {"Spherical payoff": "0.3372"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "28.77"},
+    {"zvh_31": "10.63"},
+    {"dem30_mean1000": "9.313"},
+    {"PsnNet_1km_wetstd": "9.101"},
+    {"PsnNet_1km_std": "8.969"},
+    {"prob_hojarasca": "8.928"},
+    {"prob_arip_pie": "8.82"},
+    {"PsnNet_1km_drymean": "8.658"},
+    {"Gpp_1km_wetstd": "8.29"},
+    {"Gpp_1km_mean": "8.268"},
+    {"prob_plaga": "7.036"},
+    {"AlturaFusteLimpio_desvab": "6.785"},
+    {"dem30_sd1000": "6.196"},
+    {"DiametroCopa_media": "5.666"},
+    {"PsnNet_1km_drystd": "5.623"},
+    {"DiametroNormal_media": "5.593"},
+    {"PsnNet_1km_mean": "5.175"},
+    {"DiametroCopa_desvest": "4.429"},
+    {"DiametroNormal_desvabs": "3.983"},
+    {"AlturaTotal_media": "3.972"},
+    {"AlturaFusteLimpio_media": "3.918"},
+    {"ntree_fixed": "3.804"},
+    {"DiametroNormal_desvest": "3.803"},
+    {"AlturaTotal_desvest": "2.887"},
+    {"proporcion_pastizal": "1.572"},
+    {"proporcion_agricultura": "1.418"},
+    {"proporcion_matorrales": "0.4106"},
+    {"proporcion_bosques": "0.3803"},
+    {"proporcion_asentamientos": "0.2547"},
+    {"proporcion_asentamientos": "0.2547"}
+      ]
+ }
+}
+```
+
+
+##### naiveA_CV2_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveA_CV2_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_2_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "4.809"},
+    {"Error rate (%)": "69.66"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "1.091"},
+    {"Spherical payoff": "0.3552"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "31.42"},
+    {"zvh_31": "8.214"},
+    {"PsnNet_1km_std": "7.762"},
+    {"dem30_mean1000": "7.678"},
+    {"dem30_sd1000": "6.804"},
+    {"PsnNet_1km_wetstd": "6.547"},
+    {"prob_plaga": "6.465"},
+    {"prob_hojarasca": "6.461"},
+    {"AlturaFusteLimpio_desvab": "6.02"},
+    {"prob_arip_pie": "5.93"},
+    {"Gpp_1km_wetstd": "5.219"},
+    {"PsnNet_1km_drystd": "5.143"},
+    {"PsnNet_1km_drymean": "5.042"},
+    {"PsnNet_1km_mean": "4.779"},
+    {"DiametroNormal_desvest": "4.752"},
+    {"DiametroNormal_desvabs": "4.552"},
+    {"Gpp_1km_mean": "4.217"},
+    {"AlturaTotal_media": "4.072"},
+    {"DiametroNormal_media": "3.63"},
+    {"AlturaFusteLimpio_media": "3.541"},
+    {"AlturaTotal_desvest": "2.992"},
+    {"DiametroCopa_desvest": "2.835"},
+    {"DiametroCopa_media": "2.749"},
+    {"ntree_fixed": "2.604"},
+    {"proporcion_pastizal": "1.964"},
+    {"proporcion_agricultura": "1.468"},
+    {"proporcion_matorrales": "0.5234"},
+    {"proporcion_bosques": "0.4501"},
+    {"proporcion_asentamientos": "0.2485"},
+    {"proporcion_asentamientos": "0.2485"}
+      ]
+ }
+}
+```
+
+
+##### naiveA_CV3_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveA_CV3_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_3_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "4.852"},
+    {"Error rate (%)": "69.17"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "1.091"},
+    {"Spherical payoff": "0.3584"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "32.26"},
+    {"zvh_31": "9.565"},
+    {"dem30_mean1000": "8.59"},
+    {"PsnNet_1km_std": "8.335"},
+    {"PsnNet_1km_wetstd": "7.516"},
+    {"dem30_sd1000": "7.099"},
+    {"prob_plaga": "7.095"},
+    {"prob_hojarasca": "6.813"},
+    {"AlturaFusteLimpio_desvab": "6.61"},
+    {"prob_arip_pie": "6.433"},
+    {"PsnNet_1km_drymean": "6.148"},
+    {"Gpp_1km_wetstd": "5.822"},
+    {"Gpp_1km_mean": "5.211"},
+    {"DiametroNormal_media": "4.332"},
+    {"PsnNet_1km_drystd": "4.14"},
+    {"PsnNet_1km_mean": "3.606"},
+    {"DiametroCopa_desvest": "3.394"},
+    {"DiametroNormal_desvest": "3.241"},
+    {"AlturaTotal_media": "3.158"},
+    {"DiametroNormal_desvabs": "3.149"},
+    {"DiametroCopa_media": "3.089"},
+    {"AlturaFusteLimpio_media": "3.024"},
+    {"ntree_fixed": "3.007"},
+    {"AlturaTotal_desvest": "2.385"},
+    {"proporcion_pastizal": "1.946"},
+    {"proporcion_agricultura": "1.541"},
+    {"proporcion_matorrales": "0.5739"},
+    {"proporcion_bosques": "0.4834"},
+    {"proporcion_asentamientos": "0.2753"},
+    {"proporcion_asentamientos": "0.2753"}
+      ]
+ }
+}
+```
+
+
+##### naiveA_CV4_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveA_CV4_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_4_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "5.011"},
+    {"Error rate (%)": "71.23"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "1.117"},
+    {"Spherical payoff": "0.3426"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "31.75"},
+    {"zvh_31": "9.837"},
+    {"dem30_mean1000": "8.105"},
+    {"PsnNet_1km_std": "7.874"},
+    {"PsnNet_1km_wetstd": "7.019"},
+    {"prob_plaga": "6.648"},
+    {"dem30_sd1000": "6.547"},
+    {"prob_hojarasca": "6.442"},
+    {"prob_arip_pie": "6.441"},
+    {"AlturaFusteLimpio_desvab": "6.344"},
+    {"PsnNet_1km_drymean": "5.633"},
+    {"Gpp_1km_wetstd": "5.558"},
+    {"Gpp_1km_mean": "5.016"},
+    {"PsnNet_1km_drystd": "4.018"},
+    {"DiametroCopa_media": "3.967"},
+    {"DiametroNormal_media": "3.822"},
+    {"PsnNet_1km_mean": "3.389"},
+    {"AlturaTotal_media": "3.193"},
+    {"DiametroCopa_desvest": "2.913"},
+    {"DiametroNormal_desvest": "2.848"},
+    {"DiametroNormal_desvabs": "2.731"},
+    {"AlturaFusteLimpio_media": "2.584"},
+    {"ntree_fixed": "2.47"},
+    {"AlturaTotal_desvest": "1.995"},
+    {"proporcion_pastizal": "1.763"},
+    {"proporcion_agricultura": "1.675"},
+    {"proporcion_matorrales": "0.4999"},
+    {"proporcion_bosques": "0.3816"},
+    {"proporcion_asentamientos": "0.2535"},
+    {"proporcion_asentamientos": "0.2535"}
+      ]
+ }
+}
+```
+
+
+##### naiveA_CV5_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveA_CV5_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_5_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "4.88"},
+    {"Error rate (%)": "70.59"},
+    {"Logarithmic loss": "4.171"},
+    {"Quadratic loss": "1.087"},
+    {"Spherical payoff": "0.351"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "31.92"},
+    {"zvh_31": "9.487"},
+    {"dem30_mean1000": "8.493"},
+    {"PsnNet_1km_std": "8.279"},
+    {"PsnNet_1km_wetstd": "7.473"},
+    {"dem30_sd1000": "7.097"},
+    {"prob_plaga": "7.079"},
+    {"AlturaFusteLimpio_desvab": "6.829"},
+    {"prob_hojarasca": "6.785"},
+    {"prob_arip_pie": "6.574"},
+    {"PsnNet_1km_drymean": "6.051"},
+    {"Gpp_1km_wetstd": "5.962"},
+    {"Gpp_1km_mean": "5.388"},
+    {"DiametroNormal_media": "4.422"},
+    {"PsnNet_1km_drystd": "4.365"},
+    {"PsnNet_1km_mean": "3.681"},
+    {"DiametroCopa_desvest": "3.533"},
+    {"DiametroNormal_desvest": "3.397"},
+    {"AlturaTotal_media": "3.386"},
+    {"DiametroNormal_desvabs": "3.262"},
+    {"DiametroCopa_media": "3.124"},
+    {"ntree_fixed": "3.05"},
+    {"AlturaFusteLimpio_media": "3.026"},
+    {"proporcion_pastizal": "2.451"},
+    {"AlturaTotal_desvest": "2.4"},
+    {"proporcion_agricultura": "1.933"},
+    {"proporcion_bosques": "0.8707"},
+    {"proporcion_matorrales": "0.8268"},
+    {"proporcion_asentamientos": "0.2637"},
+    {"proporcion_asentamientos": "0.2637"}
+      ]
+ }
+}
+```
+
+
+##### naiveA_CV6_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveA_CV6_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_6_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "4.667"},
+    {"Error rate (%)": "68.17"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "1.061"},
+    {"Spherical payoff": "0.3678"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "31.96"},
+    {"zvh_31": "8.449"},
+    {"dem30_sd1000": "7.934"},
+    {"dem30_mean1000": "7.008"},
+    {"prob_arip_pie": "5.711"},
+    {"PsnNet_1km_wetstd": "5.577"},
+    {"prob_hojarasca": "5.231"},
+    {"PsnNet_1km_std": "5.088"},
+    {"prob_plaga": "5.025"},
+    {"AlturaFusteLimpio_desvab": "4.988"},
+    {"DiametroNormal_media": "3.911"},
+    {"ntree_fixed": "3.892"},
+    {"Gpp_1km_wetstd": "3.733"},
+    {"proporcion_pastizal": "3.502"},
+    {"DiametroCopa_media": "3.474"},
+    {"DiametroNormal_desvest": "3.322"},
+    {"PsnNet_1km_drymean": "3.292"},
+    {"DiametroNormal_desvabs": "3.239"},
+    {"AlturaTotal_media": "3.105"},
+    {"AlturaFusteLimpio_media": "3.034"},
+    {"DiametroCopa_desvest": "2.934"},
+    {"proporcion_agricultura": "2.775"},
+    {"Gpp_1km_mean": "2.617"},
+    {"PsnNet_1km_drystd": "2.384"},
+    {"AlturaTotal_desvest": "2.301"},
+    {"PsnNet_1km_mean": "1.783"},
+    {"proporcion_bosques": "1.512"},
+    {"proporcion_matorrales": "1.303"},
+    {"proporcion_asentamientos": "0.2884"},
+    {"proporcion_asentamientos": "0.2884"}
+      ]
+ }
+}
+```
+
+
+##### naiveA_CV7_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveA_CV7_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_7_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "4.744"},
+    {"Error rate (%)": "68.87"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "1.071"},
+    {"Spherical payoff": "0.367"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "31.1"},
+    {"zvh_31": "7.666"},
+    {"dem30_mean1000": "6.445"},
+    {"dem30_sd1000": "6.207"},
+    {"prob_arip_pie": "5.188"},
+    {"prob_hojarasca": "4.522"},
+    {"PsnNet_1km_wetstd": "4.417"},
+    {"PsnNet_1km_std": "4.319"},
+    {"prob_plaga": "4.192"},
+    {"AlturaFusteLimpio_desvab": "3.725"},
+    {"DiametroNormal_media": "2.991"},
+    {"ntree_fixed": "2.911"},
+    {"Gpp_1km_wetstd": "2.87"},
+    {"PsnNet_1km_drymean": "2.737"},
+    {"DiametroCopa_media": "2.597"},
+    {"DiametroNormal_desvest": "2.47"},
+    {"DiametroNormal_desvabs": "2.356"},
+    {"DiametroCopa_desvest": "2.102"},
+    {"AlturaFusteLimpio_media": "2.061"},
+    {"AlturaTotal_media": "2.056"},
+    {"PsnNet_1km_drystd": "1.951"},
+    {"proporcion_pastizal": "1.915"},
+    {"Gpp_1km_mean": "1.86"},
+    {"AlturaTotal_desvest": "1.612"},
+    {"proporcion_agricultura": "1.601"},
+    {"PsnNet_1km_mean": "1.32"},
+    {"proporcion_matorrales": "0.608"},
+    {"proporcion_bosques": "0.4752"},
+    {"proporcion_asentamientos": "0.2989"},
+    {"proporcion_asentamientos": "0.2989"}
+      ]
+ }
+}
+```
+
+
+##### naiveA_CV8_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveA_CV8_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_8_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "4.811"},
+    {"Error rate (%)": "72.47"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "1.119"},
+    {"Spherical payoff": "0.337"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "17.13"},
+    {"zvh_31": "2.78"},
+    {"prob_arip_pie": "1.997"},
+    {"prob_hojarasca": "1.226"},
+    {"dem30_mean1000": "1.124"},
+    {"proporcion_bosques": "1.074"},
+    {"dem30_sd1000": "0.7104"},
+    {"PsnNet_1km_drystd": "0.709"},
+    {"prob_plaga": "0.6879"},
+    {"PsnNet_1km_std": "0.5734"},
+    {"PsnNet_1km_wetstd": "0.5588"},
+    {"PsnNet_1km_drymean": "0.4141"},
+    {"PsnNet_1km_mean": "0.394"},
+    {"DiametroNormal_media": "0.3772"},
+    {"DiametroNormal_desvabs": "0.3315"},
+    {"DiametroNormal_desvest": "0.3108"},
+    {"AlturaFusteLimpio_desvab": "0.2714"},
+    {"DiametroCopa_media": "0.257"},
+    {"ntree_fixed": "0.2567"},
+    {"AlturaTotal_media": "0.25"},
+    {"AlturaTotal_desvest": "0.2403"},
+    {"DiametroCopa_desvest": "0.2226"},
+    {"proporcion_asentamientos": "0.1973"},
+    {"Gpp_1km_wetstd": "0.195"},
+    {"AlturaFusteLimpio_media": "0.186"},
+    {"Gpp_1km_mean": "0.1504"},
+    {"proporcion_matorrales": "0.1407"},
+    {"proporcion_agricultura": "0.06504"},
+    {"proporcion_pastizal": "0.02055"},
+    {"proporcion_pastizal": "0.02055"}
+      ]
+ }
+}
+```
+
+
+##### naiveA_CV9_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveA_CV9_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_9_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "4.757"},
+    {"Error rate (%)": "70.5"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "1.104"},
+    {"Spherical payoff": "0.3477"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "31.19"},
+    {"zvh_31": "9.103"},
+    {"dem30_mean1000": "8.047"},
+    {"PsnNet_1km_std": "8.006"},
+    {"PsnNet_1km_wetstd": "7.062"},
+    {"dem30_sd1000": "6.568"},
+    {"prob_hojarasca": "6.526"},
+    {"AlturaFusteLimpio_desvab": "6.484"},
+    {"prob_plaga": "6.436"},
+    {"prob_arip_pie": "6.368"},
+    {"PsnNet_1km_drymean": "5.668"},
+    {"Gpp_1km_wetstd": "5.526"},
+    {"Gpp_1km_mean": "4.973"},
+    {"DiametroNormal_media": "4.024"},
+    {"PsnNet_1km_drystd": "3.989"},
+    {"PsnNet_1km_mean": "3.303"},
+    {"DiametroCopa_desvest": "3.227"},
+    {"AlturaTotal_media": "3.007"},
+    {"DiametroNormal_desvest": "2.975"},
+    {"DiametroNormal_desvabs": "2.95"},
+    {"DiametroCopa_media": "2.866"},
+    {"AlturaFusteLimpio_media": "2.737"},
+    {"ntree_fixed": "2.686"},
+    {"AlturaTotal_desvest": "2.104"},
+    {"proporcion_pastizal": "1.792"},
+    {"proporcion_agricultura": "1.643"},
+    {"proporcion_matorrales": "0.5837"},
+    {"proporcion_bosques": "0.5327"},
+    {"proporcion_asentamientos": "0.2779"},
+    {"proporcion_asentamientos": "0.2779"}
+      ]
+ }
+}
+```
+
+
+##### naiveA_CV10_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveA_CV10_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_10_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "4.998"},
+    {"Error rate (%)": "70.77"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "1.103"},
+    {"Spherical payoff": "0.3468"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "26.42"},
+    {"zvh_31": "6.358"},
+    {"dem30_mean1000": "4.581"},
+    {"prob_arip_pie": "4.082"},
+    {"dem30_sd1000": "3.838"},
+    {"prob_hojarasca": "3.741"},
+    {"PsnNet_1km_std": "3.574"},
+    {"PsnNet_1km_wetstd": "3.486"},
+    {"prob_plaga": "3.097"},
+    {"AlturaFusteLimpio_desvab": "2.689"},
+    {"Gpp_1km_wetstd": "2.3"},
+    {"PsnNet_1km_drymean": "2.213"},
+    {"Gpp_1km_mean": "1.91"},
+    {"DiametroNormal_media": "1.755"},
+    {"DiametroCopa_media": "1.71"},
+    {"PsnNet_1km_drystd": "1.637"},
+    {"ntree_fixed": "1.636"},
+    {"DiametroNormal_desvest": "1.434"},
+    {"DiametroNormal_desvabs": "1.332"},
+    {"AlturaTotal_media": "1.273"},
+    {"AlturaFusteLimpio_media": "1.239"},
+    {"proporcion_pastizal": "1.21"},
+    {"DiametroCopa_desvest": "1.176"},
+    {"PsnNet_1km_mean": "1.168"},
+    {"proporcion_agricultura": "0.9165"},
+    {"AlturaTotal_desvest": "0.9128"},
+    {"proporcion_asentamientos": "0.2621"},
+    {"proporcion_matorrales": "0.2337"},
+    {"proporcion_bosques": "0.2127"},
+    {"proporcion_bosques": "0.2127"}
+      ]
+ }
+}
+```
+
+
+### Network naive_B
+
+
+##### naiveB_CV1_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveB_CV1_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_1_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "4.03"},
+    {"Error rate (%)": "63.1"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "1.012"},
+    {"Spherical payoff": "0.4135"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "20.06"},
+    {"proporcion_pastizal": "1.019"},
+    {"proporcion_agricultura": "0.9561"},
+    {"DiametroNormal_media": "0.422"},
+    {"AlturaFusteLimpio_media": "0.3546"},
+    {"DiametroNormal_desvest": "0.3003"},
+    {"proporcion_asentamientos": "0.2916"},
+    {"DiametroCopa_media": "0.2846"},
+    {"DiametroCopa_desvest": "0.277"},
+    {"Gpp_1km_wetstd": "0.2456"},
+    {"DiametroNormal_desvabs": "0.2378"},
+    {"ntree_fixed": "0.2185"},
+    {"AlturaTotal_media": "0.2074"},
+    {"proporcion_bosques": "0.2039"},
+    {"proporcion_matorrales": "0.1966"},
+    {"AlturaTotal_desvest": "0.1919"},
+    {"AlturaFusteLimpio_desvab": "0.1491"},
+    {"PsnNet_1km_drystd": "0.1265"},
+    {"PsnNet_1km_drymean": "0.108"},
+    {"PsnNet_1km_std": "0.1047"},
+    {"PsnNet_1km_wetstd": "0.09474"},
+    {"PsnNet_1km_mean": "0.09128"},
+    {"prob_arip_pie": "0.08802"},
+    {"prob_hojarasca": "0.07756"},
+    {"Gpp_1km_mean": "0.06365"},
+    {"prob_plaga": "0.04071"},
+    {"zvh_31": "0"},
+    {"dem30_sd1000": "0"},
+    {"dem30_mean1000": "0"},
+    {"dem30_mean1000": "0"}
+      ]
+ }
+}
+```
+
+
+##### naiveB_CV2_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveB_CV2_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_2_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "3.851"},
+    {"Error rate (%)": "63.72"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "1.003"},
+    {"Spherical payoff": "0.414"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "15.99"},
+    {"proporcion_pastizal": "0.5795"},
+    {"proporcion_agricultura": "0.4845"},
+    {"AlturaFusteLimpio_media": "0.3926"},
+    {"DiametroNormal_media": "0.3507"},
+    {"DiametroNormal_desvest": "0.3367"},
+    {"DiametroNormal_desvabs": "0.315"},
+    {"DiametroCopa_media": "0.3066"},
+    {"AlturaTotal_desvest": "0.2762"},
+    {"proporcion_bosques": "0.237"},
+    {"AlturaTotal_media": "0.2317"},
+    {"AlturaFusteLimpio_desvab": "0.2227"},
+    {"DiametroCopa_desvest": "0.2073"},
+    {"proporcion_asentamientos": "0.2006"},
+    {"Gpp_1km_wetstd": "0.1789"},
+    {"ntree_fixed": "0.168"},
+    {"PsnNet_1km_std": "0.127"},
+    {"PsnNet_1km_drystd": "0.1085"},
+    {"PsnNet_1km_wetstd": "0.09749"},
+    {"prob_hojarasca": "0.08378"},
+    {"prob_arip_pie": "0.08125"},
+    {"PsnNet_1km_mean": "0.06693"},
+    {"PsnNet_1km_drymean": "0.0511"},
+    {"Gpp_1km_mean": "0.0486"},
+    {"prob_plaga": "0.0399"},
+    {"proporcion_matorrales": "0.0294"},
+    {"zvh_31": "0"},
+    {"dem30_sd1000": "0"},
+    {"dem30_mean1000": "0"},
+    {"dem30_mean1000": "0"}
+      ]
+ }
+}
+```
+
+
+##### naiveB_CV3_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveB_CV3_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_3_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "3.896"},
+    {"Error rate (%)": "62.7"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "0.9994"},
+    {"Spherical payoff": "0.4189"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "16.58"},
+    {"AlturaFusteLimpio_media": "0.4155"},
+    {"proporcion_pastizal": "0.3887"},
+    {"DiametroNormal_media": "0.3816"},
+    {"proporcion_agricultura": "0.3724"},
+    {"DiametroNormal_desvest": "0.3716"},
+    {"DiametroNormal_desvabs": "0.3376"},
+    {"DiametroCopa_media": "0.3253"},
+    {"proporcion_bosques": "0.2962"},
+    {"AlturaTotal_desvest": "0.2492"},
+    {"AlturaFusteLimpio_desvab": "0.232"},
+    {"AlturaTotal_media": "0.2252"},
+    {"proporcion_asentamientos": "0.2098"},
+    {"DiametroCopa_desvest": "0.1971"},
+    {"Gpp_1km_wetstd": "0.1828"},
+    {"ntree_fixed": "0.1416"},
+    {"PsnNet_1km_std": "0.1336"},
+    {"PsnNet_1km_drystd": "0.1327"},
+    {"PsnNet_1km_wetstd": "0.118"},
+    {"prob_arip_pie": "0.09856"},
+    {"PsnNet_1km_mean": "0.09531"},
+    {"prob_hojarasca": "0.06745"},
+    {"PsnNet_1km_drymean": "0.06492"},
+    {"Gpp_1km_mean": "0.06422"},
+    {"prob_plaga": "0.04621"},
+    {"proporcion_matorrales": "0.007707"},
+    {"zvh_31": "0"},
+    {"dem30_sd1000": "0"},
+    {"dem30_mean1000": "0"},
+    {"dem30_mean1000": "0"}
+      ]
+ }
+}
+```
+
+
+##### naiveB_CV4_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveB_CV4_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_4_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "3.794"},
+    {"Error rate (%)": "63.42"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "1.001"},
+    {"Spherical payoff": "0.4152"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "26.34"},
+    {"proporcion_pastizal": "1.769"},
+    {"proporcion_agricultura": "1.73"},
+    {"DiametroNormal_desvabs": "0.7837"},
+    {"DiametroNormal_media": "0.7799"},
+    {"DiametroNormal_desvest": "0.7645"},
+    {"AlturaFusteLimpio_media": "0.7435"},
+    {"DiametroCopa_media": "0.6553"},
+    {"AlturaTotal_media": "0.5953"},
+    {"AlturaFusteLimpio_desvab": "0.5651"},
+    {"AlturaTotal_desvest": "0.5336"},
+    {"DiametroCopa_desvest": "0.5238"},
+    {"proporcion_matorrales": "0.5197"},
+    {"ntree_fixed": "0.4898"},
+    {"proporcion_bosques": "0.3738"},
+    {"Gpp_1km_wetstd": "0.3099"},
+    {"proporcion_asentamientos": "0.2683"},
+    {"PsnNet_1km_drystd": "0.2652"},
+    {"PsnNet_1km_std": "0.2423"},
+    {"PsnNet_1km_wetstd": "0.208"},
+    {"PsnNet_1km_mean": "0.1694"},
+    {"Gpp_1km_mean": "0.1547"},
+    {"PsnNet_1km_drymean": "0.1451"},
+    {"prob_arip_pie": "0.1122"},
+    {"prob_hojarasca": "0.1088"},
+    {"prob_plaga": "0.08616"},
+    {"zvh_31": "0"},
+    {"dem30_sd1000": "0"},
+    {"dem30_mean1000": "0"},
+    {"dem30_mean1000": "0"}
+      ]
+ }
+}
+```
+
+
+##### naiveB_CV5_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveB_CV5_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_5_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "3.83"},
+    {"Error rate (%)": "62.58"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "0.9874"},
+    {"Spherical payoff": "0.4232"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "18.12"},
+    {"proporcion_pastizal": "0.7725"},
+    {"proporcion_agricultura": "0.6821"},
+    {"AlturaFusteLimpio_media": "0.3742"},
+    {"DiametroNormal_desvabs": "0.355"},
+    {"DiametroCopa_media": "0.3407"},
+    {"DiametroNormal_desvest": "0.324"},
+    {"DiametroNormal_media": "0.3134"},
+    {"AlturaTotal_desvest": "0.3055"},
+    {"proporcion_asentamientos": "0.2947"},
+    {"AlturaFusteLimpio_desvab": "0.2834"},
+    {"AlturaTotal_media": "0.2654"},
+    {"proporcion_bosques": "0.1837"},
+    {"ntree_fixed": "0.1751"},
+    {"DiametroCopa_desvest": "0.166"},
+    {"Gpp_1km_wetstd": "0.1624"},
+    {"prob_arip_pie": "0.1156"},
+    {"proporcion_matorrales": "0.115"},
+    {"PsnNet_1km_drystd": "0.102"},
+    {"PsnNet_1km_std": "0.1002"},
+    {"PsnNet_1km_wetstd": "0.08768"},
+    {"prob_hojarasca": "0.08058"},
+    {"PsnNet_1km_mean": "0.04301"},
+    {"PsnNet_1km_drymean": "0.04157"},
+    {"Gpp_1km_mean": "0.03803"},
+    {"prob_plaga": "0.01954"},
+    {"zvh_31": "0"},
+    {"dem30_sd1000": "0"},
+    {"dem30_mean1000": "0"},
+    {"dem30_mean1000": "0"}
+      ]
+ }
+}
+```
+
+
+##### naiveB_CV6_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveB_CV6_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_6_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "3.987"},
+    {"Error rate (%)": "61.65"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "0.9772"},
+    {"Spherical payoff": "0.4304"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "15.31"},
+    {"proporcion_pastizal": "0.853"},
+    {"proporcion_agricultura": "0.7184"},
+    {"AlturaFusteLimpio_media": "0.3719"},
+    {"DiametroNormal_media": "0.3109"},
+    {"DiametroCopa_media": "0.3084"},
+    {"DiametroNormal_desvest": "0.3029"},
+    {"DiametroNormal_desvabs": "0.2798"},
+    {"proporcion_asentamientos": "0.2516"},
+    {"AlturaTotal_desvest": "0.2278"},
+    {"AlturaFusteLimpio_desvab": "0.2195"},
+    {"AlturaTotal_media": "0.2004"},
+    {"DiametroCopa_desvest": "0.18"},
+    {"proporcion_bosques": "0.1634"},
+    {"Gpp_1km_wetstd": "0.1421"},
+    {"ntree_fixed": "0.1336"},
+    {"proporcion_matorrales": "0.1022"},
+    {"PsnNet_1km_std": "0.09046"},
+    {"PsnNet_1km_drystd": "0.08679"},
+    {"PsnNet_1km_wetstd": "0.07917"},
+    {"prob_arip_pie": "0.07547"},
+    {"prob_hojarasca": "0.068"},
+    {"PsnNet_1km_mean": "0.06484"},
+    {"PsnNet_1km_drymean": "0.0498"},
+    {"Gpp_1km_mean": "0.03488"},
+    {"prob_plaga": "0.02723"},
+    {"zvh_31": "0"},
+    {"dem30_sd1000": "0"},
+    {"dem30_mean1000": "0"},
+    {"dem30_mean1000": "0"}
+      ]
+ }
+}
+```
+
+
+##### naiveB_CV7_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveB_CV7_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_7_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "3.951"},
+    {"Error rate (%)": "62.07"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "0.9924"},
+    {"Spherical payoff": "0.4247"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "16.34"},
+    {"AlturaFusteLimpio_media": "0.4701"},
+    {"DiametroNormal_desvest": "0.457"},
+    {"DiametroNormal_media": "0.4334"},
+    {"proporcion_agricultura": "0.4334"},
+    {"DiametroNormal_desvabs": "0.4165"},
+    {"proporcion_pastizal": "0.4145"},
+    {"DiametroCopa_media": "0.3339"},
+    {"AlturaTotal_desvest": "0.3164"},
+    {"AlturaTotal_media": "0.3058"},
+    {"DiametroCopa_desvest": "0.2762"},
+    {"AlturaFusteLimpio_desvab": "0.2742"},
+    {"proporcion_bosques": "0.2366"},
+    {"proporcion_asentamientos": "0.2158"},
+    {"ntree_fixed": "0.1818"},
+    {"Gpp_1km_wetstd": "0.1668"},
+    {"PsnNet_1km_std": "0.1513"},
+    {"PsnNet_1km_drystd": "0.1388"},
+    {"PsnNet_1km_wetstd": "0.132"},
+    {"PsnNet_1km_mean": "0.1056"},
+    {"prob_arip_pie": "0.09123"},
+    {"prob_hojarasca": "0.08405"},
+    {"PsnNet_1km_drymean": "0.08168"},
+    {"Gpp_1km_mean": "0.06858"},
+    {"prob_plaga": "0.03673"},
+    {"proporcion_matorrales": "0.012"},
+    {"zvh_31": "0"},
+    {"dem30_sd1000": "0"},
+    {"dem30_mean1000": "0"},
+    {"dem30_mean1000": "0"}
+      ]
+ }
+}
+```
+
+
+##### naiveB_CV8_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveB_CV8_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_8_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "3.967"},
+    {"Error rate (%)": "63.56"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "1.005"},
+    {"Spherical payoff": "0.4118"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "24.13"},
+    {"AlturaTotal_media": "0.7112"},
+    {"DiametroNormal_desvabs": "0.6646"},
+    {"DiametroNormal_media": "0.6422"},
+    {"AlturaFusteLimpio_media": "0.6335"},
+    {"DiametroNormal_desvest": "0.572"},
+    {"DiametroCopa_media": "0.5711"},
+    {"DiametroCopa_desvest": "0.5"},
+    {"AlturaTotal_desvest": "0.4934"},
+    {"AlturaFusteLimpio_desvab": "0.4372"},
+    {"ntree_fixed": "0.3903"},
+    {"proporcion_bosques": "0.3858"},
+    {"proporcion_agricultura": "0.3702"},
+    {"proporcion_pastizal": "0.3425"},
+    {"Gpp_1km_wetstd": "0.3214"},
+    {"proporcion_asentamientos": "0.3118"},
+    {"PsnNet_1km_drystd": "0.2691"},
+    {"prob_arip_pie": "0.263"},
+    {"PsnNet_1km_std": "0.2534"},
+    {"PsnNet_1km_wetstd": "0.2526"},
+    {"prob_hojarasca": "0.236"},
+    {"PsnNet_1km_drymean": "0.2019"},
+    {"PsnNet_1km_mean": "0.1762"},
+    {"Gpp_1km_mean": "0.1331"},
+    {"prob_plaga": "0.1258"},
+    {"proporcion_matorrales": "0.01231"},
+    {"zvh_31": "0"},
+    {"dem30_sd1000": "0"},
+    {"dem30_mean1000": "0"},
+    {"dem30_mean1000": "0"}
+      ]
+ }
+}
+```
+
+
+##### naiveB_CV9_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveB_CV9_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_9_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "3.998"},
+    {"Error rate (%)": "64.05"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "1.028"},
+    {"Spherical payoff": "0.4028"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "15.81"},
+    {"proporcion_agricultura": "0.5839"},
+    {"proporcion_pastizal": "0.4788"},
+    {"DiametroNormal_media": "0.3923"},
+    {"AlturaFusteLimpio_media": "0.3923"},
+    {"DiametroCopa_media": "0.3583"},
+    {"DiametroNormal_desvest": "0.3572"},
+    {"DiametroNormal_desvabs": "0.3302"},
+    {"AlturaTotal_desvest": "0.2974"},
+    {"AlturaTotal_media": "0.2471"},
+    {"AlturaFusteLimpio_desvab": "0.2347"},
+    {"proporcion_asentamientos": "0.2254"},
+    {"DiametroCopa_desvest": "0.2157"},
+    {"proporcion_bosques": "0.2023"},
+    {"Gpp_1km_wetstd": "0.1845"},
+    {"ntree_fixed": "0.1644"},
+    {"PsnNet_1km_drystd": "0.1313"},
+    {"PsnNet_1km_std": "0.1214"},
+    {"prob_arip_pie": "0.09396"},
+    {"prob_hojarasca": "0.0899"},
+    {"PsnNet_1km_wetstd": "0.08816"},
+    {"PsnNet_1km_mean": "0.07857"},
+    {"PsnNet_1km_drymean": "0.05122"},
+    {"Gpp_1km_mean": "0.04452"},
+    {"proporcion_matorrales": "0.04174"},
+    {"prob_plaga": "0.03376"},
+    {"zvh_31": "0"},
+    {"dem30_sd1000": "0"},
+    {"dem30_mean1000": "0"},
+    {"dem30_mean1000": "0"}
+      ]
+ }
+}
+```
+
+
+##### naiveB_CV10_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA
+
+```javascript 
+{"naiveB_CV10_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_naiveA":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_10_20150830.csv",
+"Results": [
+    {"Absolute error (rms)": "3.93"},
+    {"Error rate (%)": "61.41"},
+    {"Logarithmic loss": "INFINITY"},
+    {"Quadratic loss": "0.9679"},
+    {"Spherical payoff": "0.4323"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "30.45"},
+    {"proporcion_pastizal": "1.873"},
+    {"DiametroNormal_media": "1.43"},
+    {"proporcion_agricultura": "1.378"},
+    {"DiametroNormal_desvest": "1.304"},
+    {"DiametroNormal_desvabs": "1.235"},
+    {"AlturaTotal_desvest": "1.215"},
+    {"DiametroCopa_desvest": "1.208"},
+    {"DiametroCopa_media": "1.186"},
+    {"AlturaFusteLimpio_media": "1.11"},
+    {"AlturaTotal_media": "1.089"},
+    {"AlturaFusteLimpio_desvab": "0.9036"},
+    {"ntree_fixed": "0.6195"},
+    {"proporcion_matorrales": "0.5747"},
+    {"proporcion_bosques": "0.4604"},
+    {"PsnNet_1km_drystd": "0.3796"},
+    {"PsnNet_1km_wetstd": "0.3405"},
+    {"PsnNet_1km_std": "0.3119"},
+    {"proporcion_asentamientos": "0.308"},
+    {"PsnNet_1km_mean": "0.2635"},
+    {"prob_hojarasca": "0.2486"},
+    {"Gpp_1km_wetstd": "0.2125"},
+    {"prob_arip_pie": "0.209"},
+    {"PsnNet_1km_drymean": "0.1955"},
+    {"prob_plaga": "0.1595"},
+    {"Gpp_1km_mean": "0.1358"},
+    {"zvh_31": "0"},
+    {"dem30_sd1000": "0"},
+    {"dem30_mean1000": "0"},
+    {"dem30_mean1000": "0"}
+      ]
+ }
+}
+```
+
 ### Network A
+
 
 ##### A_CV1_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2
 
@@ -625,6 +1728,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```
 
 
+
 ##### A_CV10_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2
 
 ```javascript 
@@ -675,6 +1779,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 ```
 
 ### Network B
+
 
 ##### B_CV1_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2
 
@@ -1157,6 +2262,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 
 ### Network C
 
+
 ##### C_CV1_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2
 
 ```javascript 
@@ -1596,6 +2702,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
  }
 }
 ```
+
 
 ##### C_CV10_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2
 
