@@ -1,4 +1,11 @@
-We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/ROBINProject/BayesianNetworks/wiki/Networks-logbook#ei_tan_zvh31_con_medias_em---boosted_2) as the best representation so far of Mexican Ecosystem Integrity. We did a selective elimination of nodes based on conceptual criteria. We also found that latitude was not relevant in this configuration so we eliminated it. This way we produced to further configurations labeled "A" and "B". We then carried out an spatial cross validation of these networks (data for this is in drop box in folder (_CrossValidation_data/Results_).
+We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/ROBINProject/BayesianNetworks/wiki/Networks-logbook#ei_tan_zvh31_con_medias_em---boosted_2) as the best representation so far of Mexican Ecosystem Integrity. We did a selective elimination of nodes based on conceptual criteria. We also found that latitude was not relevant in this configuration so we eliminated it. This way we produced to further configurations labeled "A", "B" and "C".  To further test the quality of the networks we produce a couple of naive configurations labeled "naiveA" and "naiveB". We then carried out an spatial cross validation of all these networks. Data for these results are in drop box in the folders indicated in the following table.
+
+| Expectation values | Probability by stage|
+|---|---|
+|CrossValidation_data/Results_exp|CrossValidation_data/Results_bel_vec|
+
+
+The network configurations and the resulting maps produced by training them with the full conglomerates dataset are shown below. 
 
 
 ### Candidate networks
