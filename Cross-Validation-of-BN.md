@@ -5,7 +5,6 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 
 
 
-
 ##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A
 
 ![Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_A.png)
@@ -112,6 +111,18 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
  }
 }
 ```
+
+
+##### Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_C
+
+
+![Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_C](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_C.png)
+
+
+![Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_C](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_C_net.png)
+
+
+
 
 
 ### Summary of results per test
