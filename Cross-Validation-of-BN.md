@@ -123,6 +123,52 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 
 
 
+```javascript 
+{"Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_C":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_20150830_sin_NA_Boosted.csv",
+"Results": [
+    {"Absolute error (rms)": "2.689"},
+    {"Error rate (%)": "39.58"},
+    {"Logarithmic loss": "1.004"},
+    {"Quadratic loss": "0.5168"},
+    {"Spherical payoff": "0.6803"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "29.94"},
+    {"DiametroNormal_media": "4.347"},
+    {"proporcion_pastizal": "1.217"},
+    {"proporcion_agricultura": "1.056"},
+    {"proporcion_asentamientos": "0.2578"},
+    {"proporcion_matorrales": "0.2491"},
+    {"proporcion_bosques": "0.215"},
+    {"AlturaFusteLimpio_media": "0.1434"},
+    {"Gpp_1km_wetstd": "0.08375"},
+    {"AlturaFusteLimpio_desvab": "0.07002"},
+    {"PsnNet_1km_drymean": "0.04936"},
+    {"AlturaTotal_desvest": "0.04746"},
+    {"DiametroNormal_desvabs": "0.03431"},
+    {"DiametroNormal_desvest": "0.03344"},
+    {"prob_hojarasca": "0.02797"},
+    {"DiametroCopa_desvest": "0.02738"},
+    {"DiametroCopa_media": "0.02337"},
+    {"ntree_fixed": "0.0143"},
+    {"PsnNet_1km_mean": "0.01154"},
+    {"PsnNet_1km_std": "0.01101"},
+    {"PsnNet_1km_wetstd": "0.006484"},
+    {"PsnNet_1km_drystd": "0.006216"},
+    {"prob_arip_pie": "0.003581"},
+    {"Gpp_1km_mean": "0.001168"},
+    {"prob_plaga": "0.000528"},
+    {"zvh_31": "0"},
+    {"dem30_sd1000": "0"},
+    {"dem30_mean1000": "0"},
+    {"dem30_mean1000": "0"}
+      ]
+ }
+}
+```
+
 
 
 ### Summary of results per test
