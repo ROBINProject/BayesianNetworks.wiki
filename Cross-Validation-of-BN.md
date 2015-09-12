@@ -171,9 +171,9 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 
 
 
-### Summary of results per test
+## Summary of results per test
 
-
+### Network A
 
 ##### A_CV1_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2
 
@@ -674,7 +674,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 }
 ```
 
-
+### Network B
 
 ##### B_CV1_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2
 
@@ -1155,7 +1155,7 @@ We selected network [EI_TAN_zvh31_con_medias_EM - boosted_2](https://github.com/
 }
 ```
 
-
+### Network C
 
 ##### C_CV1_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2
 
