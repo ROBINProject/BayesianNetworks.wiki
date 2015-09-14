@@ -16,6 +16,56 @@ The network configurations and the resulting maps produced by training them with
 
 ![full__naive_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_net.png](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/full__naive_Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_A_net.png)
 
+##### full__naive_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A
+
+```javascript 
+{"full__naive_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train_20150830_sin_NA_Boosted.csv",
+"Results": [
+    {"Absolute error (rms)": "5.035"},
+    {"Error rate (%)": "70.05"},
+    {"Logarithmic loss": "4.223"},
+    {"Quadratic loss": "1.095"},
+    {"Spherical payoff": "0.3535"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "15.35"},
+    {"proporcion_agricultura": "2.16"},
+    {"zvh_31": "1.651"},
+    {"proporcion_bosques": "1.408"},
+    {"prob_arip_pie": "1.212"},
+    {"proporcion_pastizal": "1.2"},
+    {"proporcion_asentamientos": "1.14"},
+    {"prob_hojarasca": "1.116"},
+    {"proporcion_matorrales": "0.7991"},
+    {"PsnNet_1km_std": "0.6893"},
+    {"dem30_mean1000": "0.6545"},
+    {"PsnNet_1km_wetstd": "0.5743"},
+    {"PsnNet_1km_mean": "0.5374"},
+    {"Gpp_1km_mean": "0.4509"},
+    {"prob_plaga": "0.4419"},
+    {"Gpp_1km_wetstd": "0.4063"},
+    {"dem30_sd1000": "0.3907"},
+    {"DiametroNormal_media": "0.2654"},
+    {"DiametroNormal_desvabs": "0.2642"},
+    {"PsnNet_1km_drymean": "0.2638"},
+    {"DiametroNormal_desvest": "0.2558"},
+    {"AlturaFusteLimpio_desvab": "0.1919"},
+    {"PsnNet_1km_drystd": "0.1837"},
+    {"AlturaTotal_desvest": "0.1709"},
+    {"AlturaFusteLimpio_media": "0.1255"},
+    {"AlturaTotal_media": "0.1209"},
+    {"ntree_fixed": "0.09222"},
+    {"DiametroCopa_media": "0.06268"},
+    {"DiametroCopa_desvest": "0.05759"},
+    {"DiametroCopa_desvest": "0.05759"}
+      ]
+ }
+}
+```
+
+
 ##### naiveA_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A
 
 ![naiveA_Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_A](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/naiveA_Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_A.png)
