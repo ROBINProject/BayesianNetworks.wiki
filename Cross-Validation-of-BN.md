@@ -10,6 +10,12 @@ The network configurations and the resulting maps produced by training them with
 
 ### Candidate networks
 
+#### full__naive_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A
+
+![full__naive_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/full__naive_Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_A.png)
+
+![full__naive_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A_net.png](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/full__naive_Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_A_net.png)
+
 ##### naiveA_Stage2_EI_TAN_zvh31_con_medias_EM - boosted_2_CV_A
 
 ![naiveA_Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_A](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/naiveA_Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_A.png)
