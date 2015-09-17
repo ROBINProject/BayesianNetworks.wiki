@@ -1,7 +1,7 @@
-# Variables available
-We are using variables derived from ground measurements (INFyS) and from remote sensors (MODIS). We did post processing of INFyS data to produce wall to wall coverage of continental Mexico at a resolution of 1 square km.  MODIS products were processed to match this resolution and the extent and projection required to produce a congruent dataset of homogeneous geographical coverage which we are sharing in dropbox.
+# Bayesian Network Nodes
+Covariates (Nodes) for inference on and prediction of EI come from four different sources. The first block of covariates are produced by interpolating INFyS in situ measurements. The second block are simply MODIS products distributed by NASA. The third are based on MAD-Mex land cover classification maps. The third are based on topographic data distributed by INEGI.  
 
-**Projections data**
+All variables (maps) mantain the same metadata: 
 
 |Data|value|
 |---|---|
@@ -9,8 +9,12 @@ We are using variables derived from ground measurements (INFyS) and from remote 
 |Datum| WGS_1984| 
 |Spheroid|WGS84, 6378137, 298.257223563| 
 |Projection|Lambert_Conformal_Conic_2SP|
+|Extent|850000, 250000: 4150000, 2410000|
 
-**Extent????**
+**INFyS based maps: **
+**Projections data**
+
+
 
 # Hidden variable
 
