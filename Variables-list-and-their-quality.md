@@ -55,13 +55,20 @@ _Probability of litter 2004_
 ![Probability of litter 2004](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/probability_of_litter_2004.png)
 
 
-**Projections data**
+**Modis product MOD17A2 composites**
 
+The Terra/MODIS Gross Primary Productivity (GPP) product (MOD17A2) is a cumulative composite of GPP values based on the radiation-use efficiency concept that is potentially used as inputs to data models to calculate terrestrial energy, carbon, water cycle processes, and biogeochemistry of vegetation.  MOD17A2 is an 8-day composite at 1-km spatial resolution delivered as a gridded level-4 product.
 
+It consists of three Science data sets:
+|<sub>HDF Layers|<sub>Unites |<sub>BIT Type (o-e)|
+|------|---------:|------:|-------:|----:|
+|<sub>Gpp_1km: Gross Primary Production|<sub>kg_C/m2|<sub>16-bit signed integer|
+|<sub>PsnNet_1km: Net Photosynthesis (GPP – maintenance respiration)|<sub>kg_C/m2|<sub>16-bit signed integer|
+|<sub>PSN_QC_1km: QC for GPP/PSN|<sub>Bit|<sub>8-bit unsigned integer|
 
-# Hidden variable
-
-## zz_delt_vp
+Science Data Sets (HDF Layers) (3)	UNITS	BIT TYPE	FILL	VALID RANGE	SCALE FACTOR
+	kg_C/m2	16-bit signed integer	32761–32767	0–30000	0.0001
+	kg_C/m2	16-bit signed integer	32761–32767	-30000–30000	0.00
 
 # Context variables
 
@@ -103,50 +110,3 @@ _Probability of litter 2004_
 |30|Bosque Lluvioso montano [Cálido - Muy Lluvioso]|
 |31|Bosque Lluvioso montano [Templado - Muy Lluvioso]|
 
-
-
-# Instrumental variables
-
-In this sections we detail the specifics of each INFyS variable.  All of them were sampled in conglomerates of the national inventory grid. To produce a map of these variables over Mexican territory we did an extrapolation modelling using random forests and cubist....   In the table we present a summary of the general quality of our wall to wall products  **TODO: JULS**  
-
- 
-## Quality
-
-
-
-
-## Variable names
-
-### AlturaTotal_media
-
-### AlturaTotal_mediana
-
-### AlturaFusteLimpio_media
-
-### AlturaFusteLimpio_mediana
-
-### DiametroCopa_media
-
-### AlturaTotal_desvest
-
-### DiametroNormal_media
-
-### AlturaFusteLimpio_desvest
-
-### AlturaTotal_desvabs
-
-### ntree_fixed
-
-### AlturaFusteLimpio_desvabs
-
-### DiametroCopa_mediana
-
-### DiametroNormal_desvest
-
-### DiametroNormal_desvabs
-
-### DiametroNormal_mediana
-
-### DiametroCopa_desvabs
-
-### DiametroCopa_desvest
