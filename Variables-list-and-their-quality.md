@@ -59,18 +59,30 @@ _Probability of litter 2004_
 
 The Terra/MODIS Gross Primary Productivity (GPP) product (MOD17A2) is a cumulative composite of GPP values based on the radiation-use efficiency concept that is potentially used as inputs to data models to calculate terrestrial energy, carbon, water cycle processes, and biogeochemistry of vegetation.  MOD17A2 is an 8-day composite at 1-km spatial resolution delivered as a gridded level-4 product.
 
-It consists of three Science data sets:
-|<sub>HDF Layers|<sub>Unites |<sub>BIT Type (o-e)|
-|------|---------:|------:|-------:|----:|
+It consists of three science data sets:
+
+|<sub>HDF Layers|<sub>Unites |<sub>BIT Type|
+|------|---------:|------:|
 |<sub>Gpp_1km: Gross Primary Production|<sub>kg_C/m2|<sub>16-bit signed integer|
 |<sub>PsnNet_1km: Net Photosynthesis (GPP – maintenance respiration)|<sub>kg_C/m2|<sub>16-bit signed integer|
 |<sub>PSN_QC_1km: QC for GPP/PSN|<sub>Bit|<sub>8-bit unsigned integer|
 
-Science Data Sets (HDF Layers) (3)	UNITS	BIT TYPE	FILL	VALID RANGE	SCALE FACTOR
-	kg_C/m2	16-bit signed integer	32761–32767	0–30000	0.0001
-	kg_C/m2	16-bit signed integer	32761–32767	-30000–30000	0.00
+In the same manner as remote sensing covariates for INFyS maps were produced, composites based on pixel-wise means and standard deviations were generated for periods of three years (year of interest +- 1 year). Full years, wet and dry seasons.
 
-# Context variables
+Filtered QC bits bad quality values: -1,2,3,255.
+
+_Average GPP_
+![Average GPP 2004](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/average_gpp_2004.png)
+
+**MAD-Mex land cover based variables**
+
+Medium resolution (30m) MAD-Mex land cover classification maps were used to generate coarse resolution proportion of cover maps at 1km. First the original MAD-Mex scheme was aggregated to IPCC classes, with the difference that forest and shrubland was separated. Then these 30m resolution classification maps were overlayed on a 1km grid and the proportion of each class contained in each 1km pixel was calculated thus generating an additional continuous map at 1km spatial resolution for each class.
+
+_Proportion (%) of agriculture per pixel, MAD-Mex 2003_
+![Proportion of agriculture 2003](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/agriculture_madmex_2003.png)
+
+
+**Context variables**
 
 ## Holdridge life zones
 
@@ -109,4 +121,3 @@ Science Data Sets (HDF Layers) (3)	UNITS	BIT TYPE	FILL	VALID RANGE	SCALE FACTOR
 |29|Bosque Lluvioso montano bajo [Templado - Muy Lluvioso]|
 |30|Bosque Lluvioso montano [Cálido - Muy Lluvioso]|
 |31|Bosque Lluvioso montano [Templado - Muy Lluvioso]|
-
