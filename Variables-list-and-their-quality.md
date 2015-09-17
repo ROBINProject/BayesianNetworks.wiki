@@ -71,7 +71,7 @@ In the same manner as remote sensing covariates for INFyS maps were produced, co
 
 Filtered QC bits bad quality values: -1,2,3,255.
 
-_Average GPP_
+_Average GPP 2004_
 
 ![Average GPP 2004](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/average_gpp_2004.png)
 
