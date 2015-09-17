@@ -11,11 +11,11 @@ All variables (maps) mantain the same metadata:
 |Projection|Lambert_Conformal_Conic_2SP|
 |Extent|850000, 250000: 4150000, 2410000|
 
-**INFyS based maps: **
+**INFyS based maps:** 
 
 Mexican National Forestry and Soil Inventory (INFyS) measurements take place in cycles consisting in the sampling of over 22,000 plots over a period of 5 years. These plots are located on a regular grid with a spacing of 5 km, although certain types of locations can have a farther spacing; for example plots on arid and semi-arid communities have a distance of 20 km between them. INFyS includes the recollection of 152 variables on each plot. 39 of these are at a tree level; for example tree height, tree condition (alive, dead but standing or stump) and presence of insect plagues (descortezadores, defoliadores, barrenadores), etc.
 
-Seventeen continuous variables were interpolated to produce wall-to-wall maps. Tree level variables were aggregated at plot level using different functions to generate training data (e.g. mean, media, standard deviation and absolute deviation of tree height per plot). These training points were were associated to several covariates which are available wall-to-wall over Mexico. The first batch of covariates are remote sensing based, derived from MODIS Terra 16-day Vegetation Indices at 1 km resolution (MOD1342) and MODIS 16-day Nadir BRDF-Adjusted Reflectance at 1 km resolution (MCD43B4). For each of the layers of these MODIS products composites were based on different functions pixelwise applied to the image time series: mean, standard deviation, coefficient of variation, median, P20, P35, P65, P80, P95 and the same for dry and wet seasons (grouping by months: January, Febuary, March, April and December and by the remaining months respectively). In the case of the MOD1342 product only pixels with good (=0) and marginal (=1) reliability were processed. Finally there is an overlap in the layers included in the MOD1342 and MCD43B4 products so only reflectance bands 4,5 and 6 of MCD43B4 were included in the model building process. The second batch of covariates are climatic and topographic in nature: maximum, minimum and total precipitation monthly surfaces based on data comprising the period 1910-2009 which were resampled to 1 km using the nearest neighbor method as they originally have an 30 arc resolution. A Digital Elevation Model was also introduced to form a total of 281 covariates which entered each predictive model building exercise. It should be noted that for each remote sensing composite, a period of three years centered on the year of interest was used. For example, for the maps corresponding to the year 2004, composites include data from the years 2003 and 2005 as well. Random Forest Regression models were trained on these data sets yielding the following accuracies:
+Seventeen continuous variables were interpolated to produce wall-to-wall maps. Tree level variables were aggregated at plot level using different functions to generate training data (e.g. mean, media, standard deviation and absolute deviation of tree height per plot). These training points were were associated to several covariates which are available wall-to-wall over Mexico. The first batch of covariates are remote sensing based, derived from MODIS Terra 16-day Vegetation Indices at 1 km resolution (MOD1342) and MODIS 16-day Nadir BRDF-Adjusted Reflectance at 1 km resolution (MCD43B4). For each of the layers of these MODIS products composites were based on different functions pixelwise applied to the image time series: mean, standard deviation, coefficient of variation, median, P20, P35, P65, P80, P95 and the same for dry and wet seasons (grouping by months: January, Febuary, March, April and December and by the remaining months respectively). In the case of the MOD1342 product only pixels with good (=0) and marginal (=1) reliability were processed. Finally there is an overlap in the layers included in the MOD1342 and MCD43B4 products so only reflectance bands 4,5 and 6 of MCD43B4 were included in the model building process. The second batch of covariates are climatic and topographic in nature: maximum, minimum and total precipitation monthly surfaces based on data comprising the period 1910-2009 which were resampled to 1 km using the nearest neighbor method as they originally have an 30 arc resolution. A Digital Elevation Model was also introduced to form a total of 281 covariates which entered each predictive model building exercise. It should be noted that for each remote sensing composite, a period of three years centered on the year of interest was used. For example, for the maps corresponding to the year 2004, composites include data from the years 2003 and 2005 as well. Random Forest Regression models (1000 trees) were trained on these data sets yielding the following accuracies:
 
 |<sub>Variable|<sub>correlation (o-e)|<sub>rootMSE (o-e)|<sub>averageAbsError (o-e)|
 |------|---------:|------:|-------:|----:|
@@ -37,8 +37,23 @@ Seventeen continuous variables were interpolated to produce wall-to-wall maps. T
 |<sub>DiametroCopa_desvabs|<sub>**0.657**|<sub>0.488|<sub>0.347|
 |<sub>DiametroCopa_desvest|<sub>**0.656**|<sub>0.625|<sub>0.443|
 
+
 _Average tree height 2004_
 ![Average tree height 2004](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/average_tree_height_2004.png)
+
+
+As mentioned, categorical variables are also sampled at INFyS plots. Three of these were chosen to produce wall-to-wall maps over Mexico. The covariates for the models are the same as those used in the regression case but all models are now binary classifiers. For example, to produce probability of standing dead trees maps every plot with at least one count of a standing dead tree was labeled presence of standing dead trees, absence otherwise. To produce probability of insects on trees maps, a plot with at least one tree with insects was labeled presence of insects, absence otherwise and so on and so forth. From here, Random Forest classifiers were trained with the peculiarity of being grown on balanced trees. For each tree of the forest, it's bootstrap sample is balanced, meaning there is the same amount of "class 1" as there is of "class 0" (70% of the size of the smallest class). Final models consist of RFCs with 1000 trees. Usually, individual tree predictions are aggregated by means of a majority vote; however, instead of producing a hard classification by means of votes, the proportion of votes for the class “presence” was used to generate probability of presence maps. Taking a majority vote (classification threshold = 50%) classification accuracies are as follows:
+
+|<sub>Variable|<sub>Overall classification error (o-e)|
+|------|---------:|------:|-------:|----:|
+|<sub>Probability of insects on trees|<sub>**0.74**|
+|<sub>Probability standing dead trees|<sub>**0.73**|
+|<sub>Probability de litter|<sub>**0.75**|
+
+
+_Probability of litter 2004_
+![Probability of litter 2004](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/probability_of_litter_2004.png)
+
 
 **Projections data**
 
