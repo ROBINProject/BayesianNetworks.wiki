@@ -1,5 +1,5 @@
-Ecosystem services
+**Ecosystem services**
 
-Ecosystem services are defined as the benefits that people obtain from ecosystems and are basic to human life. Using Bayesian networks it is possible to link some of the instrumental variables that accounts for integrity in terms of ecosystem services (such as carbon capture and storage, water provision and disease regulation, for instance). Given the capacity of Bayesian networks to make inference in both “mapping” directions, we can evaluate relationships between ecosystem services and ecosystem integrity. Indirectly, we can have an estimate of the human wellbeing that could be associated with the management of these ecosystems.
-
-In this sense, figure..
+Ecosystem services are defined as the benefits that people obtain from ecosystems. Bayesian networks allow us to link some of the instrumental variables that accounts for integrity in terms of ecosystem services (such as carbon capture and storage, water provision and disease regulation, for instance). Given the capacity of Bayesian networks to make inference in both “mapping” directions, it is possible to evaluate relationships between ecosystem services and ecosystem integrity. In this sense, the following figure shows the structure of the ecosystem integrity network that accounts for carbon storage. The node **diametroNormal_media** could be use as a proxy of carbon storage.
+  
+![](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/Stage2_EI_TAN_zvh31_con_medias_EM%20-%20boosted_2_CV_C_net.png)
