@@ -72,6 +72,7 @@ In the same manner as remote sensing covariates for INFyS maps were produced, co
 Filtered QC bits bad quality values: -1,2,3,255.
 
 _Average GPP_
+
 ![Average GPP 2004](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/average_gpp_2004.png)
 
 **MAD-Mex land cover based variables**
@@ -79,6 +80,8 @@ _Average GPP_
 Medium resolution (30m) MAD-Mex land cover classification maps were used to generate coarse resolution proportion of cover maps at 1km. First the original MAD-Mex scheme was aggregated to IPCC classes, with the difference that forest and shrubland was separated. Then these 30m resolution classification maps were overlayed on a 1km grid and the proportion of each class contained in each 1km pixel was calculated thus generating an additional continuous map at 1km spatial resolution for each class.
 
 _Proportion (%) of agriculture per pixel, MAD-Mex 2003_
+
+
 ![Proportion of agriculture 2003](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/agriculture_madmex_2003.png)
 
 
