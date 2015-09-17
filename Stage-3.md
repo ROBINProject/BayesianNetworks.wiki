@@ -1,5 +1,5 @@
 
-After testing the approach of spatial cross validation attempting to optimize the networks we found that it was not producing satisfactory results.  The networks were fitting poorly the target variable "zz_delt_vp".  So we turn into training the networks with a random sample of 70% of the dataset and used 30% for testing it performance with the remaining 30%.  We particularly look into the correlation of the trained networks output with the target variable.  The results are shown in the following table.
+After testing the approach of training the networks only on INFyS plots, 10-fold cross validation and visual inspection of resulting maps proved these to be unsatisfactory. An explanatory analysis of the constrast between the INFyS based sample and the entirety of the Mexican territory confirmed the INFyS plots don't account for enough variation on the target variable "zz_delt_vp" and some covariates to produce a solid IE map.  We then turned to training the networks with a random sample of 70% of the whole dataset and used the remaining 30% for testing its performance.  We particularly looked into the correlation and of the trained networks output with the target variable.  The results are shown in the following table.
 
 
 |                  var|       cor|
