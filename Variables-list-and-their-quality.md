@@ -37,6 +37,7 @@ Seventeen continuous variables were interpolated to produce wall-to-wall maps. T
 |<sub>DiametroCopa_desvabs|<sub>**0.657**|<sub>0.488|<sub>0.347|
 |<sub>DiametroCopa_desvest|<sub>**0.656**|<sub>0.625|<sub>0.443|
 
+_Average tree height 2004_
 ![Average tree height 2004](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/average_tree_height_2004.png)
 
 **Projections data**
