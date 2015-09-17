@@ -15,7 +15,27 @@ All variables (maps) mantain the same metadata:
 
 Mexican National Forestry and Soil Inventory (INFyS) measurements take place in cycles consisting in the sampling of over 22,000 plots over a period of 5 years. These plots are located on a regular grid with a spacing of 5 km, although certain types of locations can have a farther spacing; for example plots on arid and semi-arid communities have a distance of 20 km between them. INFyS includes the recollection of 152 variables on each plot. 39 of these are at a tree level; for example tree height, tree condition (alive, dead but standing or stump) and presence of insect plagues (descortezadores, defoliadores, barrenadores), etc.
 
-Seventeen continuous variables were interpolated to produce wall-to-wall maps. Tree level variables were aggregated at plot level using different functions to generate training data (e.g. mean, media, standard deviation and absolute deviation of tree height per plot). These training points were were associated to several covariates which are available wall-to-wall over Mexico. The first batch of covariates are remote sensing based, derived from MODIS Terra 16-day Vegetation Indices at 1 km resolution (MOD1342) and MODIS 16-day Nadir BRDF-Adjusted Reflectance at 1 km resolution (MCD43B4). For each of the layers of these MODIS products composites were produced for the span of years 2004 to 2009 based on different functions pixelwise applied to the image time series: mean, standard deviation, coefficient of variation, median, P20, P35, P65, P80, P95 and the same for dry and wet seasons (grouping by months: January, Febuary, March, April and December and by the remaining months respectively). In the case of the MOD1342 product only pixels with good (=0) and marginal (=1) reliability were processed. Finally there is an overlap in the layers included in the MOD1342 and MCD43B4 products so only reflectance bands 4,5 and 6 of MCD43B4 were included in the model building process. The second batch of covariates are climatic and topographic in nature: maximum, minimum and total precipitation monthly surfaces based on data comprising the period 1910-2009 which were resampled to 1 km using the nearest neighbor method as they originally have an 30 arc resolution. A Digital Elevation Model was also introduced to form a total of 281 covariates which entered each predictive model building exercise. It should be noted that for each remote sensing composite, a period of three years centered on the year of interest was produced. For example, for the maps corresponding to the year 2004, composites include data from the years 2003 and 2005 as well. Random Forest Regression models were trained on these data sets yielding the following accuracies
+Seventeen continuous variables were interpolated to produce wall-to-wall maps. Tree level variables were aggregated at plot level using different functions to generate training data (e.g. mean, media, standard deviation and absolute deviation of tree height per plot). These training points were were associated to several covariates which are available wall-to-wall over Mexico. The first batch of covariates are remote sensing based, derived from MODIS Terra 16-day Vegetation Indices at 1 km resolution (MOD1342) and MODIS 16-day Nadir BRDF-Adjusted Reflectance at 1 km resolution (MCD43B4). For each of the layers of these MODIS products composites were produced for the span of years 2004 to 2009 based on different functions pixelwise applied to the image time series: mean, standard deviation, coefficient of variation, median, P20, P35, P65, P80, P95 and the same for dry and wet seasons (grouping by months: January, Febuary, March, April and December and by the remaining months respectively). In the case of the MOD1342 product only pixels with good (=0) and marginal (=1) reliability were processed. Finally there is an overlap in the layers included in the MOD1342 and MCD43B4 products so only reflectance bands 4,5 and 6 of MCD43B4 were included in the model building process. The second batch of covariates are climatic and topographic in nature: maximum, minimum and total precipitation monthly surfaces based on data comprising the period 1910-2009 which were resampled to 1 km using the nearest neighbor method as they originally have an 30 arc resolution. A Digital Elevation Model was also introduced to form a total of 281 covariates which entered each predictive model building exercise. It should be noted that for each remote sensing composite, a period of three years centered on the year of interest was used. For example, for the maps corresponding to the year 2004, composites include data from the years 2003 and 2005 as well. Random Forest Regression models were trained on these data sets yielding the following accuracies:
+
+|<sub>Variable|<sub>correlation (o-e)|<sub>rootMSE (o-e)|<sub>averageAbsError (o-e)|
+|------|---------:|------:|-------:|----:|
+|<sub>[AlturaTotal_media](#alturatotal_media)|<sub>**0.835**|<sub>2.079|<sub>1.401|
+|<sub>AlturaTotal_mediana|<sub>**0.811**|<sub>2.186|<sub>1.421|
+|<sub>AlturaFusteLimpio_media|<sub>**0.788**|<sub>1.306|<sub>0.820|
+|<sub>AlturaFusteLimpio_mediana|<sub>**0.757**|<sub>1.362|<sub>0.811|
+|<sub>DiametroCopa_media|<sub>**0.743**|<sub>1.133|<sub>0.805|
+|<sub>AlturaTotal_desvest|<sub>**0.737**|<sub>1.259|<sub>0.841|
+|<sub>DiametroNormal_media|<sub>**0.734**|<sub>5.361|<sub>3.397|
+|<sub>AlturaFusteLimpio_desvest|<sub>**0.729**|<sub>0.881|<sub>0.569|
+|<sub>AlturaTotal_desvabs|<sub>**0.727**|<sub>1.033|<sub>0.682|
+|<sub>ntree_fixed|<sub>**0.725**|<sub>273.335|<sub>198.676|
+|<sub>AlturaFusteLimpio_desvabs|<sub>**0.717**|<sub>0.722|<sub>0.457|
+|<sub>DiametroCopa_mediana|<sub>**0.709**|<sub>1.166|<sub>0.813|
+|<sub>DiametroNormal_desvest|<sub>**0.689**|<sub>3.444|<sub>2.384|
+|<sub>DiametroNormal_desvabs|<sub>**0.681**|<sub>2.731|<sub>1.873|
+|<sub>DiametroNormal_mediana|<sub>**0.666**|<sub>5.606|<sub>3.437|
+|<sub>DiametroCopa_desvabs|<sub>**0.657**|<sub>0.488|<sub>0.347|
+|<sub>DiametroCopa_desvest|<sub>**0.656**|<sub>0.625|<sub>0.443|
 
 **Projections data**
 
@@ -74,25 +94,7 @@ In this sections we detail the specifics of each INFyS variable.  All of them we
  
 ## Quality
 
-|<sub>Variable|<sub>correlation (o-e)|<sub>rootMSE (o-e)|<sub>averageAbsError (o-e)|<sub>mean_of_variable|
-|------|---------:|------:|-------:|----:|
-|<sub>[AlturaTotal_media](#alturatotal_media)|<sub>**0.835**|<sub>2.079|<sub>1.401|<sub>6.958|
-|<sub>AlturaTotal_mediana|<sub>**0.811**|<sub>2.186|<sub>1.421|<sub>6.699|
-|<sub>AlturaFusteLimpio_media|<sub>**0.788**|<sub>1.306|<sub>0.820|<sub>2.957|
-|<sub>AlturaFusteLimpio_mediana|<sub>**0.757**|<sub>1.362|<sub>0.811|<sub>2.712|
-|<sub>DiametroCopa_media|<sub>**0.743**|<sub>1.133|<sub>0.805|<sub>3.231|
-|<sub>AlturaTotal_desvest|<sub>**0.737**|<sub>1.259|<sub>0.841|<sub>2.435|
-|<sub>DiametroNormal_media|<sub>**0.734**|<sub>5.361|<sub>3.397|<sub>15.049|
-|<sub>AlturaFusteLimpio_desvest|<sub>**0.729**|<sub>0.881|<sub>0.569|<sub>1.605|
-|<sub>AlturaTotal_desvabs|<sub>**0.727**|<sub>1.033|<sub>0.682|<sub>1.871|
-|<sub>ntree_fixed|<sub>**0.725**|<sub>273.335|<sub>198.676|<sub>444.336|
-|<sub>AlturaFusteLimpio_desvabs|<sub>**0.717**|<sub>0.722|<sub>0.457|<sub>1.238|
-|<sub>DiametroCopa_mediana|<sub>**0.709**|<sub>1.166|<sub>0.813|<sub>3.007|
-|<sub>DiametroNormal_desvest|<sub>**0.689**|<sub>3.444|<sub>2.384|<sub>7.103|
-|<sub>DiametroNormal_desvabs|<sub>**0.681**|<sub>2.731|<sub>1.873|<sub>5.295|
-|<sub>DiametroNormal_mediana|<sub>**0.666**|<sub>5.606|<sub>3.437|<sub>13.207|
-|<sub>DiametroCopa_desvabs|<sub>**0.657**|<sub>0.488|<sub>0.347|<sub>1.017|
-|<sub>DiametroCopa_desvest|<sub>**0.656**|<sub>0.625|<sub>0.443|<sub>1.344|
+
 
 
 ## Variable names
