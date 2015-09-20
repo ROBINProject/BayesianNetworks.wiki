@@ -12,8 +12,60 @@ After the exploration conducted in Stage 3, we opted by a final model that inclu
 |Final with zvh to delt_vp |0.7762057|
 |Final |0.7616943|
 
+
+##### Final_net_Scores
+
 ![Final_net_Scores](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/Final_net_Scores.png)
 
 ![Final_net_Scores_net](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/Final_net_Scores_net.png)
+
+
+
+
+```javascript 
+{"Final_net_Scores":{
+"Description": "Poner aquí la descripción del modelo en cuestión",
+"Training_data_set": "train70_20150915.csv' referred to these nodes not in Bayes net 'Final_net':",
+"Results": [
+    {"Absolute error (rms)": "3.247"},
+    {"Error rate (%)": "45.25"},
+    {"Logarithmic loss": "1.408"},
+    {"Quadratic loss": "0.6163"},
+    {"Spherical payoff": "0.614"}
+      ],
+"Variables (variance reduction) on zz_delt_vp": [
+    {"zz_delt_vp": "33.09"},
+    {"proporcion_agricultura": "4.602"},
+    {"proporcion_pastizal": "1.619"},
+    {"proporcion_bosques": "0.7444"},
+    {"Gpp_1km_wetstd": "0.3434"},
+    {"Gpp_1km_mean": "0.3394"},
+    {"proporcion_asentamientos": "0.3232"},
+    {"prob_hojarasca": "0.2971"},
+    {"PsnNet_1km_wetstd": "0.2822"},
+    {"PsnNet_1km_mean": "0.2641"},
+    {"proporcion_matorrales": "0.2286"},
+    {"PsnNet_1km_std": "0.2204"},
+    {"ntree_fixed": "0.2132"},
+    {"PsnNet_1km_drymean": "0.1431"},
+    {"prob_arip_pie": "0.09579"},
+    {"PsnNet_1km_drystd": "0.07436"},
+    {"DiametroNormal_media": "0.06785"},
+    {"DiametroNormal_desvest": "0.04813"},
+    {"DiametroCopa_media": "0.0461"},
+    {"DiametroCopa_desvest": "0.04406"},
+    {"AlturaTotal_desvest": "0.04321"},
+    {"AlturaTotal_media": "0.03758"},
+    {"AlturaFusteLimpio_media": "0.03015"},
+    {"prob_plaga": "0.004571"},
+    {"zvh_31": "0"},
+    {"dem30_sd1000": "0"},
+    {"dem30_mean1000": "0"},
+    {"dem30_mean1000": "0"}
+      ]
+ }
+}
+```
+
 
 
