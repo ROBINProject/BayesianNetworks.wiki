@@ -9,8 +9,8 @@ After the exploration conducted in Stage 3, we opted by a final model that inclu
 |CV_C_Scores |0.7414700|
 |full_naive_EM |0.5653273|
 |full_naive_scores |0.5672241|
-|New with zvh to delt_vp |0.7762057|
-|New |0.7616943|
+|Final with zvh to delt_vp |0.7762057|
+|Final |0.7616943|
 
 ![Final_net_Scores](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/Final_net_Scores.png)
 
