@@ -1,4 +1,6 @@
-## CV_B_from stage_2_with_zvh_to_delt_vp
+The following bayesian networks are based on previous Bayesian networks fitted with Netica, the difference is that the conditional probability table for the node zz_dellta_vp is modified through a local model. 
+
+![Map model](https://dl.dropboxusercontent.com/u/1351973/conabio/estimaciones_con_zvh.png)## CV_B_from stage_2_with_zvh_to_delt_vp
 
 The conditional probability table for the node delta_vp is made of 96875 distinct parameters, these were estimated in Netica using a Bayesian method based on the counts on each of the 96875 cells, some of the cells have very few observations leading to some noisy estimations, and therefore inconsitencies in the inference problem. Therefore we tried an alternative estimation procedure that requires fewer parameters, in particular we fitted a regularized logistic multinomial model. 
 
@@ -21,4 +23,7 @@ in the formula above *I(a : b)* represents an interaction between variables *a* 
 For the model fitting we used the regularized regression method of elasticnet.
 
 ### Map
+
+![Map](https://dl.dropboxusercontent.com/u/1351973/conabio/estimaciones_con_zvh.png)
+
 
