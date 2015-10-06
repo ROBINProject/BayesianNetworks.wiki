@@ -31,4 +31,12 @@ For the model fitting we used the regularized regression method of elasticnet.
 
 In this model, the number of parameters involved in the node zz_delt_vp reduces to 59375; nevertheless, we explore the alternative of fitting a local model.
 
+### Model
+We tried a very simple model, perhaps there is need of some interactions:
+
+    zz_delta_vp = proporcion_asentamientos + proporcion_agricultura + 
+        proporcion_bosques + proporcion_matorrales + proporcion_pastizal + e
+
 ### Map
+
+![Map](https://dl.dropboxusercontent.com/u/1351973/conabio/estimaciones_sin_zvh.png)
