@@ -75,7 +75,8 @@ For the model fitting we used the regularized regression method of elasticnet.
 }
 ```
 
-Comparing the results with the original net (before modeling the node zz_delt_vp) we see that the performance is slightly worse; the rms increases from 3.24 to 3.29, and the error rates goes from 45.16% to 45.61%. One must take into account that the current model was fitted using only a small proportion of the sampled used for the original net, we used only 3% of the training sample.
+The results above were computed using the test sample made of 30% of the data; when comparing with the original net (before modeling the node zz_delt_vp) we see that the performance is slightly worse; the rms increases from 3.24 to 3.29, and the error rates goes from 45.16% to 45.61%. One must take into account that the current model was fitted using only a small proportion of the sampled used for the original net, we used only 3% of the training sample. 
+Finally, correlation between test sample and estimations (based on expected class) is 0.757 for this net, compared to 0.766 in the original net.
 
 ## CV_B_from_stage_2
 
@@ -140,4 +141,4 @@ We tried a very simple model, perhaps there is need of some interactions:
 }
 ```
 
-Once again we have a slightly poorer performancs: rms increases from 3.4 a 3.5 and the error rate from 49.3% to 49.9%.
+Once again we have a slightly poorer performance: rms increases from 3.4 a 3.5 and the error rate from 49.3% to 49.9%. This model could be further improved by adding interactions, this model oversimplifies the relationship between delta_vp and its parents.
