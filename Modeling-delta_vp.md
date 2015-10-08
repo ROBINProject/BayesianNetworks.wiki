@@ -40,3 +40,59 @@ We tried a very simple model, perhaps there is need of some interactions:
 ### Map
 
 ![Map](https://dl.dropboxusercontent.com/u/1351973/conabio/estimaciones_sin_zvh.png)
+
+##### EI_TAN_zvh31_con_medias_EM - boosted_2
+
+![EI_TAN_zvh31_con_medias.95_EM - boosted_2](https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_TAN_zvh31_con_medias_EM%20-%20boosted_2.png)
+
+```javascript 
+{"CV_B_from_stage_2_EM_modelo":{
+"Description **no cambio**": 
+"Structure: TAN modified."  
+"Nodes: discretized to 10 states."  
+"Context conditions: Holdridge Live Zones with 31 classes, Mean and standard deviation of elevation"  
+"In case of chains of nodes, only the context's nodes were linked to the first nodes in the chain"  
+"Some nodes were deleted"  
+"Training_data_set": "bn_train_20150830_sin_NA_Boosted.csv",
+"Results": [
+    {"Absolute error (rms)": "3.5"},
+    {"Error rate (%)": "49.95"},
+    {"Logarithmic loss": "1.597"},
+    {"Quadratic loss": "0.6559"},
+    {"Spherical payoff": "0.5768"}
+      ],
+"Variables (variance reduction)": [
+    {"ntree_fixed": "0.005471"},
+    {"PsnNet_1km_std": "0.05406"},
+    {"DiametroNormal_desvabs": "0.01482"},
+    {"zvh_31": "0"},
+    {"Gpp_1km_mean": "0.1277"},
+    {"PsnNet_1km_mean": "0.04215"},
+    {"zz_delt_vp": "22.58"},
+    {"proporcion_pastizal": "2.301"},
+    {"PsnNet_1km_wetstd": "0.04026"},
+    {"prob_plaga": "0.00052"},
+    {"proporcion_agricultura": "0"},
+    {"Gpp_1km_wetstd": "0.1151"},
+    {"dem30_sd1000": "0"},
+    {"PsnNet_1km_drystd": "0.0287"},
+    {"DiametroCopa_media": "0.00387"},
+    {"dem30_mean1000": "0"},
+    {"DiametroNormal_desvest": "0.0219"},
+    {"AlturaFusteLimpio_desvab": "0.03768"},
+    {"proporcion_matorrales": "0.1948"},
+    {"proporcion_asentamientos": "0"},
+    {"prob_arip_pie": "0.001555"},
+    {"AlturaTotal_desvest": "0.0219"},
+    {"PsnNet_1km_drymean": "0.06926"},
+    {"prob_hojarasca": "0.2915"},
+    {"AlturaFusteLimpio_media": "0.058"},
+    {"proporcion_bosques": "0"},
+    {"DiametroCopa_desvest": "0.007625"}
+      ]
+ }
+}
+```
+
+El desempeño es ligeramente inferior a la red que no toma en cuenta el modelo: rms aumenta de 
+3.4 a 3.5 y la tasa de error de 49.3% a 49.9%.
