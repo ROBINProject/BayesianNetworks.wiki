@@ -26,6 +26,56 @@ For the model fitting we used the regularized regression method of elasticnet.
 
 ![Map](https://dl.dropboxusercontent.com/u/1351973/conabio/estimaciones_con_zvh.png)
 
+```javascript 
+{"CV_B_from_stage_2_with_zvh_to_delt_vp_modelo":{
+"Description **no cambio**": 
+"Structure: TAN modified."  
+"Nodes: discretized to 10 states."  
+"Context conditions: Holdridge Live Zones with 31 classes, Mean and standard deviation of elevation"  
+"In case of chains of nodes, only the context's nodes were linked to the first nodes in the chain"  
+"Some nodes were deleted"  
+"Training_data_set": "bn_train_20150830_sin_NA_Boosted.csv",
+"Results": [
+    {"Absolute error (rms)": "3."},
+    {"Error rate (%)": "45.61"},
+    {"Logarithmic loss": "1.414"},
+    {"Quadratic loss": "0.6121"},
+    {"Spherical payoff": "0.6102"}
+      ],
+"Variables (variance reduction)": [
+    {"ntree_fixed": "0.005471"},
+    {"PsnNet_1km_std": "0.05406"},
+    {"DiametroNormal_desvabs": "0.01482"},
+    {"zvh_31": "0"},
+    {"Gpp_1km_mean": "0.1277"},
+    {"PsnNet_1km_mean": "0.04215"},
+    {"zz_delt_vp": "22.58"},
+    {"proporcion_pastizal": "2.301"},
+    {"PsnNet_1km_wetstd": "0.04026"},
+    {"prob_plaga": "0.00052"},
+    {"proporcion_agricultura": "0"},
+    {"Gpp_1km_wetstd": "0.1151"},
+    {"dem30_sd1000": "0"},
+    {"PsnNet_1km_drystd": "0.0287"},
+    {"DiametroCopa_media": "0.00387"},
+    {"dem30_mean1000": "0"},
+    {"DiametroNormal_desvest": "0.0219"},
+    {"AlturaFusteLimpio_desvab": "0.03768"},
+    {"proporcion_matorrales": "0.1948"},
+    {"proporcion_asentamientos": "0"},
+    {"prob_arip_pie": "0.001555"},
+    {"AlturaTotal_desvest": "0.0219"},
+    {"PsnNet_1km_drymean": "0.06926"},
+    {"prob_hojarasca": "0.2915"},
+    {"AlturaFusteLimpio_media": "0.058"},
+    {"proporcion_bosques": "0"},
+    {"DiametroCopa_desvest": "0.007625"}
+      ]
+ }
+}
+```
+
+Comparing the results with the original net (before modeling the node zz_delt_vp) we see that the performance is slightly worse; the rms increases from 3.24 to 3.29, and the error rates goes from 45.16% to 45.61%. One must take into account that the current model was fitted using only a small proportion of the sampled used for the original net, we used only 3% of the training sample.
 
 ## CV_B_from_stage_2
 
@@ -94,5 +144,4 @@ We tried a very simple model, perhaps there is need of some interactions:
 }
 ```
 
-El desempeño es ligeramente inferior a la red que no toma en cuenta el modelo: rms aumenta de 
-3.4 a 3.5 y la tasa de error de 49.3% a 49.9%.
+Once again we have a slightly poorer performancs: rms increases from 3.4 a 3.5 and the error rate from 49.3% to 49.9%.
