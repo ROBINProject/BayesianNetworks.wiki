@@ -2,10 +2,10 @@ The following bayesian networks are based on previous Bayesian networks fitted w
 
 ## CV_B_from stage_2_with_zvh_to_delt_vp
 
-The conditional probability table for the node delta_vp is made of 1840625 distinct parameters, these were estimated in Netica using a Bayesian method based on the counts on each of the 1840625 cells, some of the cells have very few observations leading to some noisy estimations, and therefore inconsitencies in the inference problem. Therefore we tried an alternative estimation procedure that requires fewer parameters, in particular we fitted a regularized logistic multinomial model. 
+The conditional probability table for the node delta_vp is made of 1840625 distinct parameters, these were estimated in Netica using a Bayesian method based on the counts on each of the 1840625 cells, some of the cells have very few observations leading to some noisy estimations, and therefore proneness to inconsistencies in the inference. Therefore, we tried an alternative estimation procedure that requires fewer parameters, in particular we fitted a regularized logistic multinomial model. 
 
 #### Data preparation
-There are 3 unobserved levels in the node zvh_31, however, these are considered in the Bayesian Network, thus in order to have an estimation from the model we created *fake* observations by taking a sample of size 10 of observations from a *similar* class, for example, there were no observations in the class *Desierto alvar [Cálido - Muy Lluvioso]*, so we sampled 10 observations from *Desierto alvar [Templado - Muy Lluvioso]* and labeled them as the former.
+There are 3 unobserved levels in the node zvh_31, however, these are considered in the Bayesian Network; thus, in order to have an estimation for the model we created *dummy* observations by taking a sample of size 10 of observations from a *similar* class, for example, there were no observations in the class *Desierto alvar [Cálido - Muy Lluvioso]*, so we sampled 10 observations from *Desierto alvar [Templado - Muy Lluvioso]* and labeled them as the former.
 
 Fitting the model with 70% of the data was too slow, thus we used a sample from the training set of size 46000 (only 3% of the original training sample), when selecting the sample we made sure we had observations in all levels of delta_vp and zvh_31.
 
