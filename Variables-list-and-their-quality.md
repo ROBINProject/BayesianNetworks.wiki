@@ -19,7 +19,7 @@ Seventeen continuous variables were interpolated to produce wall-to-wall maps. T
 
 |<sub>Variable|<sub>correlation (o-e)|<sub>rootMSE (o-e)|<sub>averageAbsError (o-e)|
 |------|---------:|------:|-------:|----:|
-|<sub>[AlturaTotal_media](#alturatotal_media)|<sub>**0.835**|<sub>2.079|<sub>1.401|
+|<sub>[AlturaTotal_media]|<sub>**0.835**|<sub>2.079|<sub>1.401|
 |<sub>AlturaTotal_mediana|<sub>**0.811**|<sub>2.186|<sub>1.421|
 |<sub>AlturaFusteLimpio_media|<sub>**0.788**|<sub>1.306|<sub>0.820|
 |<sub>AlturaFusteLimpio_mediana|<sub>**0.757**|<sub>1.362|<sub>0.811|
