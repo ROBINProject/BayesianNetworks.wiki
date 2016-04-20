@@ -1,5 +1,5 @@
 # Bayesian Network Nodes
-Covariates (Nodes) for inference on and prediction of EI (hidden tier) come from four different sources. The first block of covariates are produced by interpolating INFyS in situ measurements (instrumental tier). The second block are simply MODIS products distributed by NASA (instrumental tier). The third are based on MAD-Mex land cover classification maps (preconditions). The fourth are Holdridge life zones (contextual tier).
+Covariates (Nodes) for inference on and prediction of EI (hidden tier) come from four different sources. The first block of covariates are produced by interpolating INFyS in situ measurements (instrumental tier). The second block are simply MODIS products distributed by NASA (instrumental tier). The third are based on MAD-Mex land cover classification maps (preconditions). The fourth are Holdridge life zones and a digital elevation model (contextual tier).
 
 All variables (maps) mantain the same metadata: 
 
