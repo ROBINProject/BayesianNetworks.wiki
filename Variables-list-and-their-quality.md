@@ -93,34 +93,34 @@ _Proportion (%) of agriculture per pixel, MAD-Mex 2003_
 
 |id|Holdridge life zones|
 |---|:---:|
-|1|Desierto alvar [Templado - Lluvioso]|
-|2|Desierto alvar [Templado - Muy Lluvioso]|
-|3|Desierto alvar [Cálido - Muy Lluvioso]|
-|4|Desierto Templado Cálido [Templado - Seco]|
-|5|Desierto Subtropical [Cálido - Seco]|
-|6|Tundra Húmeda subalpina [Templado - Lluvioso]|
-|7|Tundra Húmeda alpina [Templado - Subhúmedo]|
-|8|Estepa Espinosa prermontana [Templado - Seco]|
-|9|Estepa montana [Templado - Seco]|
-|10|Matorral Desértico [Cálido - Seco]|
-|11|Matorral Desértico premontano [Cálido - Seco]|
-|12|Matorral Desértico montano bajo [Templado - Seco]|
-|13|Bosque Espinoso [Cálido - Seco]|
-|14|Bosque Muy Seco [Cálido - Subhúmedo]|
-|15|Bosque Seco premontano [Cálido - Subhúmedo]|
-|16|Bosque Seco montano bajo [Templado - Subhúmedo]|
-|17|Bosque Subhúmedo [Cálido - Lluvioso]|
-|18|Bosque Subhúmedo premontano [Cálido - Lluvioso]|
-|19|Bosque Subhúmedo montano [Templado - Subhúmedo]|
-|20|Bosque Subhúmedo subalpino [Templado - Seco]|
-|21|Bosque Subhúmedo subalpino [Templado - Subhúmedo]|
-|22|Bosque Húmedo premontano [Cálido - Lluvioso]|
-|23|Bosque Húmedo montano bajo [Templado - Lluvioso]|
-|24|Bosque Húmedo montano [Templado - Lluvioso]|
-|25|Bosque Húmedo subalpino [Templado - Lluvioso]|
-|26|Bosque Lluvioso [Cálido - Muy Lluvioso]|
-|27|Bosque Lluvioso premontano [Cálido - Muy Lluvioso]|
-|28|Bosque Lluvioso montano bajo [Cálido - Muy Lluvioso]|
-|29|Bosque Lluvioso montano bajo [Templado - Muy Lluvioso]|
-|30|Bosque Lluvioso montano [Cálido - Muy Lluvioso]|
-|31|Bosque Lluvioso montano [Templado - Muy Lluvioso]|
+|1|Alvar desert humid|
+|2|Alvar desert perhumid|
+|3|Alvar desert superhumid|
+|4|Lower montane desert|
+|5|Premontane desert|
+|6|Alpine wet tundra|
+|7|Alpine moist tundra|
+|8|Premontane thorn steppe|
+|9|Montane steppe|
+|10|Lower montane desert scrub|
+|11|Premontane desert scrub|
+|12|Montane desert scrub|
+|13|Premontane thorn woodland|
+|14|Tropical very dry forest|
+|15|Premontane dry forest|
+|16|Lower montane dry forest|
+|17|Tropical moist forest|
+|18|Premontane moist forest|
+|19|Montane moist forest|
+|20|Subalpine dry scrub forest|
+|21|Subalpine moist forest|
+|22|Premontane wet forest|
+|23|Lower montane wet forest|
+|24|Montane wet forest|
+|25|Subalpine wet forest|
+|26|Tropical rain forest|
+|27|Premontane rain forest|
+|28|Lower montane subtropical rain forest|
+|29|Lower montane rain forest|
+|30|Montane rain forest|
+|31|Subalpine rain forest|
