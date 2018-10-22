@@ -179,6 +179,7 @@ Following this preliminary analysis we selected the combination of conditioning 
 
 ##### EI_TAN_zvh31_con_medias_EM - boosted_1
 
+
 ![EI_TAN_zvh31_con_medias_EM - boosted_1]
 (https://github.com/ROBINProject/BayesianNetworks/blob/master/Figures/EI_TAN_zvh31_con_medias_EM%20-%20boosted_1.png)
 
